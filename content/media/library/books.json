@@ -6920,6 +6920,16 @@
         "uuid": "67458b06-f017-4021-b277-343bf1233d70"
     },
     {
+        "id": 873.0,
+        "author_sort": "Clair, Kassia St.",
+        "title": "The Golden Thread: How Fabric Changed History",
+        "isbn": 9781631494802.0,
+        "identifiers": "isbn:9781631494802,goodreads:44669686,google:VweLDwAAQBAJ,barnesnoble:w/the-golden-thread-kassia-st-clair/1130711191,mobi-asin:B07P8BHCYR,amazon:1631494805",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "10d922ae-0cda-4430-aa31-7ebea1b2d60a"
+    },
+    {
         "id": 874.0,
         "author_sort": "Postrel, Virginia",
         "title": "The Fabric of Civilization: How Textiles Made the World",
@@ -7960,6 +7970,16 @@
         "uuid": "30307182-9e33-41ce-bf28-6bc39fd03d94"
     },
     {
+        "id": 1027.0,
+        "author_sort": "Seaver, Nick",
+        "title": "Computing Taste: Algorithms and the Makers of Music Recommendation",
+        "isbn": 9780226822969.0,
+        "identifiers": "google:rVGVEAAAQBAJ,barnesnoble:1141114786,amazon:0226822974,isbn:9780226822969,goodreads:60557009",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "d7c70b64-2bd7-4e27-a915-4bdacf343404"
+    },
+    {
         "id": 1029.0,
         "author_sort": "Forster, E. M.",
         "title": "A Room With a View",
@@ -8490,6 +8510,16 @@
         "uuid": "601de950-bc23-40ed-b4a8-2f9f9c7c7f86"
     },
     {
+        "id": 1128.0,
+        "author_sort": "Eno, Brian & Adriaanse, Bette",
+        "title": "What Art Does: An Unfinished Theory",
+        "isbn": 9780571395514.0,
+        "identifiers": "barnesnoble:1146468968,google:XOHx0AEACAAJ,goodreads:220857122,isbn:9780571395514",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "d0465866-0ed5-49c1-b684-1e2044fba4e8"
+    },
+    {
         "id": 1135.0,
         "author_sort": "Portis, Charles",
         "title": "True Grit",
@@ -8810,6 +8840,16 @@
         "uuid": "4b3aa9bd-1dbd-4f55-8d22-9b39197ab80e"
     },
     {
+        "id": 1238.0,
+        "author_sort": "Callard, Agnes",
+        "title": "Open Socrates: The Case for a Philosophical Life",
+        "isbn": 9781631498473.0,
+        "identifiers": "isbn:9781631498473,google:GtsIEQAAQBAJ,goodreads:216021978",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "a5b4511e-0333-48c7-b1a2-3f873900ddcc"
+    },
+    {
         "id": 1240.0,
         "author_sort": "Martine, Arkady",
         "title": "Rose/House",
@@ -8898,6 +8938,16 @@
         "series": null,
         "series_index": 1.0,
         "uuid": "738d6e17-631c-4e11-a6eb-2b233b9d6be1"
+    },
+    {
+        "id": 1254.0,
+        "author_sort": "Barnes, Djuna",
+        "title": "I Am Alien to Life: Selected Stories",
+        "isbn": 9781961341234.0,
+        "identifiers": "google:ZODyEAAAQBAJ,isbn:9781961341234,goodreads:207300409",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "fcad5f73-5321-4557-9db6-84d74debcdfe"
     },
     {
         "id": 1255.0,
@@ -9068,5 +9118,35 @@
         "series": null,
         "series_index": 1.0,
         "uuid": "fa8b27fe-cff4-4cef-84b4-55df93df43ca"
+    },
+    {
+        "id": 1318.0,
+        "author_sort": "Madrigal, Alexis",
+        "title": "The Pacific Circuit: A Globalized Account of the Battle for the Soul of an American City",
+        "isbn": 9780374159405.0,
+        "identifiers": "isbn:9780374159405,goodreads:211934947",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "11297ff4-68c4-4abf-9b56-bc107e69391a"
+    },
+    {
+        "id": 1322.0,
+        "author_sort": "Hon, Adrian",
+        "title": "You've Been Played: How Corporations, Governments, and Schools Use Games to Control Us All",
+        "isbn": 9781668611760.0,
+        "identifiers": "goodreads:60021166,isbn:9781668611760",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "1227b28d-b0a8-4563-8e3a-9234c5ec3e47"
+    },
+    {
+        "id": 1325.0,
+        "author_sort": "Marx, W. David",
+        "title": "Blank Space: A Cultural History of the Twenty-First Century",
+        "isbn": 9780593833995.0,
+        "identifiers": "goodreads:228142774,isbn:9780593833995,google:hR1TEQAAQBAJ",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "60ca3b84-c49a-4fdf-87e3-79a8dee1839a"
     }
 ]
