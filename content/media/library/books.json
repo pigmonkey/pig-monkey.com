@@ -9148,5 +9148,35 @@
         "series": null,
         "series_index": 1.0,
         "uuid": "60ca3b84-c49a-4fdf-87e3-79a8dee1839a"
+    },
+    {
+        "id": 1326.0,
+        "author_sort": "Brand, Stewart",
+        "title": "Maintenance of Everything: Part One",
+        "isbn": 9781953953513.0,
+        "identifiers": "google:5KeJEQAAQBAJ,isbn:9781953953513",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "e3107540-9c81-4cd5-8af9-ef255cd41e65"
+    },
+    {
+        "id": 1327.0,
+        "author_sort": "Liu, Ken",
+        "title": "All That We See or Seem",
+        "isbn": 9781668083192.0,
+        "identifiers": "isbn:9781668083192,google:4n5FEQAAQBAJ",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "7248315d-cdfe-4c95-8e65-77aed8758da8"
+    },
+    {
+        "id": 1328.0,
+        "author_sort": "Hesse, Hermann & Beals, Kurt",
+        "title": "The Steppenwolf",
+        "isbn": 9781324036821.0,
+        "identifiers": "google:g35wEAAAQBAJ,isbn:9781324036821,goodreads:61089494",
+        "series": null,
+        "series_index": 1.0,
+        "uuid": "066316ce-2c48-428f-9d69-1d1da94ec109"
     }
 ]
