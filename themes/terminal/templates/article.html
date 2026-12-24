@@ -3,7 +3,7 @@
 {% block title %}{{ article.title|striptags }} | {{ SITENAME }}{% endblock %}
 
 {% block content %}
-    <div data-pagefind-body>
+    <div{% if article.status == 'published' %} data-pagefind-body{% endif %}>
         {% include 'includes/article.html' %}
     </div>
 {% endblock content %}
