@@ -148,10 +148,14 @@ nav ul {
 .query {
     font-weight: bold;
 }
-.tipue_search_result {
+.search-result {
     margin-top: var(--gap);
 }
-#tipue_search_foot_boxes li {
+.search-result mark {
+    background: none;
+    color: inherit;
+}
+#search-pages li {
     display: inline;
     margin-right: var(--gap);
 }

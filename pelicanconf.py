@@ -47,7 +47,7 @@ FEED_MAX_ITEMS = DEFAULT_PAGINATION * 2
 PLUGIN_PATHS = [
     "plugins",
 ]
-PLUGINS = ["tipue_search", "tag_cloud"]
+PLUGINS = ["tag_cloud"]
 
 # Generation
 PATH = "content"

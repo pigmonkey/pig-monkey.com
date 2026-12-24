@@ -5,8 +5,8 @@
 {% block body_id %}page-{{ page.slug }}{% endblock %}
 
 {% block content %}
-    <article class="entry">
-        <header>
+    <article class="entry"{% if page.status == 'published' %} data-pagefind-body{% endif %}>
+        <header data-pagefind-ignore>
             <h1 class="entry-title">
                 {{ page.title }}
             </h1>

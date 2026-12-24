@@ -9,26 +9,16 @@
         </h1>
     </header>
 
-    <form action="{{ SITE_URL }}/search.html">
-        <input type="text" name="q" id="tipue_search_input" autocomplete="off" required>
+    <form action="{{ SITEURL }}/search.html">
+        <input type="search" name="q" id="search-input" aria-label="Search" autocomplete="off" required>
     </form>
 
-    <div id="tipue_search_content"></div>
+    <div id="search-status" role="status"></div>
+    <div id="search-results"></div>
+    <div role="navigation" aria-label="Search results"><ul id="search-pages"></ul></div>
 {% endblock %}
 
 {% block js %}
     {{ super() }}
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/jquery-3.3.1.min.js"></script>
-    <script src="{{ SITEURL }}/tipuesearch_content.js"></script>
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/tipuesearch/tipuesearch_set.js"></script>
-    <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/tipuesearch/tipuesearch.min.js"></script>
-    <script>
-        $(document).ready(function() {
-            $('#tipue_search_input').tipuesearch({
-                'show': {{ DEFAULT_PAGINATION }},
-                'showURL': false,
-                'imageZoom': false,
-            });
-        });
-    </script>
+    <script type="module" src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/search.js" data-page-size="{{ DEFAULT_PAGINATION }}" id="search-script"></script>
 {% endblock %}
