@@ -6,7 +6,7 @@ Slug: patina
 
 High carbon steels have a tendency to rust without proper care. This is especially true of knives made from O1 tool steel, such as my <a href="http://pig-monkey.com/2008/11/15/bcnw-o1-bushcraft-knife/">BCNW-O1</a>.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3422178895/" title="Patina by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3659/3422178895_232887982b.jpg" width="500" height="375" alt="Patina" /></a>
+<a href="https://photos.pig-monkey.com/20090405_124454/"><img src="https://images.pig-monkey.com/20090405_124454/800.webp" srcset="https://images.pig-monkey.com/20090405_124454/400.webp 400w, https://images.pig-monkey.com/20090405_124454/800.webp 800w, https://images.pig-monkey.com/20090405_124454/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Patina"></a>
 
 A <a href="http://en.wikipedia.org/wiki/Patina">patina</a> is a thin film that develops on some metals due to oxidation. It is a type of rust, but a good one, that protects the blade rather than corroding and eating away at the metal. Over time, most knives will develop a patina, regardless of the material that they're made from. Many people are attracted to the <a href="http://mlknives.com/blog/2009/02/03/patina-a-beautiful-thing/">distinctive and aged look</a> that a patina imparts onto a knife, and will make an effort to force a patina onto their blades. The easiest way to do so is to use the knife to prepare acidic foods: potatoes, onions, tomatoes, pickles, and the like all work well. Some people will soak a rag in vinegar and wrap it around the blade, or coat the blade with mustard and leave it overnight.
 
@@ -24,6 +24,6 @@ Usually after the sharpening the knife, I coat it in camellia oil, which was use
 
 Using a fine-grit Japanese water stone with a nagura stone to sharpen the blade creates a slightly abrasive cleaner that can be purposefully rubbed into the blade to clean off the beginnings of a patina, if one so desires. I do not do this on purpose, but I have sharpened my knife multiple times since applying the patina and, as a result, the bevel of the blade is much shinier and less-rusted than the upper part.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3422982570/" title="Patina on the Spine by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3564/3422982570_1d353b8275.jpg" width="500" height="375" alt="Patina on the Spine" /></a>
+<a href="https://photos.pig-monkey.com/20090405_124426/"><img src="https://images.pig-monkey.com/20090405_124426/800.webp" srcset="https://images.pig-monkey.com/20090405_124426/400.webp 400w, https://images.pig-monkey.com/20090405_124426/800.webp 800w, https://images.pig-monkey.com/20090405_124426/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Patina on the Spine"></a>
 
-You can tell this patina is forced, because it terminates at the handle (I couldn't stab it into the potato any deeper!) of the BCNW-O1. The exposed part of the tang is shiny clean, like <a href="http://www.flickr.com/photos/pigmonkey/3033849536/in/set-72157609164378887/">new</a>.
+You can tell this patina is forced, because it terminates at the handle (I couldn't stab it into the potato any deeper!) of the BCNW-O1. The exposed part of the tang is shiny clean, like <a href="https://photos.pig-monkey.com/20081115_142125/">new</a>.

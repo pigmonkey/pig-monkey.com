@@ -8,4 +8,4 @@ I've [previously mentioned my fondness for kukicha](/2018/12/kukicha/). *Kuki* m
 
 ChaTo also sent me away with a sample of their [Houjicha Shizuoka](https://www.sfchato.com/product-page/houjicha), which is lighter in taste (but darker in color) and very sweet. I like it as a cold tea, but the sweetness of the tea tastes wrong to me when brewed hot. I recommend sticking to the sumibi.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51490361897/in/dateposted/" title="Sumibi Hojicha, Hojicha Shizuoka, Eden Kukicha"><img src="https://live.staticflickr.com/65535/51490361897_e6d67cd2ce_c.jpg" width="800" height="533" alt="Sumibi Hojicha, Hojicha Shizuoka, Eden Kukicha"></a>
+<a href="https://photos.pig-monkey.com/20210918_202533/"><img src="https://images.pig-monkey.com/20210918_202533/800.webp" srcset="https://images.pig-monkey.com/20210918_202533/400.webp 400w, https://images.pig-monkey.com/20210918_202533/800.webp 800w, https://images.pig-monkey.com/20210918_202533/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Sumibi Hojicha, Hojicha Shizuoka, Eden Kukicha"></a>

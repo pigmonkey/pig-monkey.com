@@ -12,6 +12,6 @@ To cook the eggs, I put one cup of water in the pressure cooker, drop in a steam
 
 After the pressure has been released, the eggs are placed in cold water to cool.
 
-<a href="https://www.flickr.com/photos/pigmonkey/32607001068/in/dateposted/" title="Pressurized Eggs"><img src="https://farm5.staticflickr.com/4905/32607001068_bf429a49d5_c.jpg" width="800" height="450" alt="Pressurized Eggs"></a>
+<a href="https://photos.pig-monkey.com/20181226_163842_1/"><img src="https://images.pig-monkey.com/20181226_163842_1/800.webp" srcset="https://images.pig-monkey.com/20181226_163842_1/400.webp 400w, https://images.pig-monkey.com/20181226_163842_1/800.webp 800w, https://images.pig-monkey.com/20181226_163842_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Pressurized Eggs"></a>
 
 I use a [stainless steel steamer basket](https://www.amazon.com/Steamer-Stainless-Vegetable-Folding-Expandable/dp/B06Y4MCKFM/) for this, rather than the [Instant Pot Silicone Steam Rack](https://instantpot.com/portfolio-item/silicone-steam-rack/) that I use to make rice. The basket makes it easier to remove the eggs and steamer from the pot while they are still hot.

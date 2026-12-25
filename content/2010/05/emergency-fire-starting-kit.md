@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: fire, survival, inner-tube, gear, bushcraft
 Slug: emergency-fire-starting-kit
 
-<a href="http://www.flickr.com/photos/pigmonkey/4609824717/" title="Emergency Fire Starting Kit by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1354/4609824717_a5a9cfa849_m.jpg" class="right" width="180" height="240" alt="Emergency Fire Starting Kit" /></a>
+<a href="https://photos.pig-monkey.com/20100515_120424/"><img src="https://images.pig-monkey.com/20100515_120424/400.webp" srcset="https://images.pig-monkey.com/20100515_120424/400.webp 300w, https://images.pig-monkey.com/20100515_120424/800.webp 600w" sizes="(max-width: 300px) 100vw, 300px" width="300" height="400" alt="Emergency Fire Starting Kit" class="right"></a>
 
 This kit is kept in the lid of my rucksack, which also functions as a man-purse for short trips away from camp. It is intended for emergencies only, and so is secondary (or even tertiary) to my normal fire starting equipment: <a href="http://pig-monkey.com/2009/12/06/simple-ferrocerium-rods/">ferro rod(s)</a>, <a href="http://pig-monkey.com/2009/11/28/rubberized-bic-lighter/">rubberized BIC lighter</a>, <a href="http://pig-monkey.com/2009/12/02/k-m-match-case/">matches</a>, and a fair amount of cotton balls covered in petroleum jelly. The kit here is to be used only when these other methods of starting fire have for some reason failed.
 
@@ -21,7 +21,7 @@ It is quite simple and is probably nothing unique. Everything is kept together a
 	<li><a href="http://pig-monkey.com/2009/11/28/rubberized-bic-lighter/">Rubberized</a> BIC lighter</li>
 </ul>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4609784875/" title="Emergency Fire Starting Kit Contents by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4015/4609784875_19b3ecfe5a.jpg" width="500" height="375" alt="Emergency Fire Starting Kit Contents" /></a>
+<a href="https://photos.pig-monkey.com/20100515_121333/"><img src="https://images.pig-monkey.com/20100515_121333/800.webp" srcset="https://images.pig-monkey.com/20100515_121333/400.webp 400w, https://images.pig-monkey.com/20100515_121333/800.webp 800w, https://images.pig-monkey.com/20100515_121333/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Emergency Fire Starting Kit Contents"></a>
 
 That's a whole lot of fires that I can start with just this small kit, and I don't even have to start messing around with natural tinder or making char-cloth yet!
 
@@ -30,11 +30,11 @@ Previously the envelope held a small ferrocerium rod and striker in lieu of the 
 I decided to remove the ferro rod and add the Spark-Lite to this kit because I figure that I have enough ferro rods stashed here-and-there (including at least one tethered to my body) that the chances of me losing <em>all</em> of them are very slim. (I would be more likely to lose this kit, which is kept in my pack, not on my body.) I should never have to depend on whatever spark-making tool I keep in the envelope, but by opting to make that tool a Spark-Lite, I do give myself the possibility of one-handed fire making (without depending on lighters or trying to light a match held in my teeth). <a href="http://www.equipped.org/firestrt.htm">Doug Ritter would be proud</a>.
 
 <ul class="thumbs">
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4610382312/" title="Emergency Fire Starting Kit Contents: Tinder Quik by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4068/4610382312_3197b33800_t.jpg" width="100" height="75" alt="Emergency Fire Starting Kit Contents: Tinder Quik" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4610384504/" title="Emergency Fire Starting Kit Contents: WetFire Cubes by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1110/4610384504_5fe709b6a5_t.jpg" width="100" height="75" alt="Emergency Fire Starting Kit Contents: WetFire Cubes" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4609777999/" title="Emergency Fire Starting Kit Contents: Matches and Striker by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1080/4609777999_91de1bd2b6_t.jpg" width="100" height="75" alt="Emergency Fire Starting Kit Contents: Matches and Striker" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4609782485/" title="Emergency Fire Starting Kit Contents: Spark-Lite by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4059/4609782485_30e9f3c2df_t.jpg" width="100" height="75" alt="Emergency Fire Starting Kit Contents: Spark-Lite" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4610389530/" title="Emergency Fire Starting Kit Contents: Rubberized Bic Lighter by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1286/4610389530_a0eb644be5_t.jpg" width="100" height="75" alt="Emergency Fire Starting Kit Contents: Rubberized Bic Lighter" /></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100515_120606/"><img src="https://images.pig-monkey.com/20100515_120606/400.webp" srcset="https://images.pig-monkey.com/20100515_120606/400.webp 400w, https://images.pig-monkey.com/20100515_120606/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Emergency Fire Starting Kit Contents: Tinder Quik"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100515_120642/"><img src="https://images.pig-monkey.com/20100515_120642/400.webp" srcset="https://images.pig-monkey.com/20100515_120642/400.webp 400w, https://images.pig-monkey.com/20100515_120642/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Emergency Fire Starting Kit Contents: WetFire Cubes"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100515_120723/"><img src="https://images.pig-monkey.com/20100515_120723/400.webp" srcset="https://images.pig-monkey.com/20100515_120723/400.webp 400w, https://images.pig-monkey.com/20100515_120723/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Emergency Fire Starting Kit Contents: Matches and Striker"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100515_120829/"><img src="https://images.pig-monkey.com/20100515_120829/400.webp" srcset="https://images.pig-monkey.com/20100515_120829/400.webp 400w, https://images.pig-monkey.com/20100515_120829/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Emergency Fire Starting Kit Contents: Spark-Lite"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100515_120815/"><img src="https://images.pig-monkey.com/20100515_120815/400.webp" srcset="https://images.pig-monkey.com/20100515_120815/400.webp 400w, https://images.pig-monkey.com/20100515_120815/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Emergency Fire Starting Kit Contents: Rubberized Bic Lighter"></a></li>
 </ul>
 
 

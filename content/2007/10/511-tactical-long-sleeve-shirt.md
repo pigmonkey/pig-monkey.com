@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: review, gear, shirt
 Slug: 511-tactical-long-sleeve-shirt
 
-<img src="http://farm3.static.flickr.com/2133/1974127463_fb277175ac.jpg" style="float: right; margin-left: 10px;" alt="5.11 Shirt" />
+<img src="https://images.pig-monkey.com/20071111_165955/400.webp" srcset="https://images.pig-monkey.com/20071111_165955/400.webp 188w, https://images.pig-monkey.com/20071111_165955/800.webp 230w" sizes="(max-width: 188px) 100vw, 188px" width="188" height="400" alt="5.11 Shirt" style="float: right; margin-left: 10px;">
 
 The <a href="http://www.511tactical.com/All-Products/Shirts/Tactical-Shirts/511-Tactical-Shirt-Long-Sleeve-Cotton.html">5.11 Tactical Long Sleeve shirt</a> is your average button up uniform shirt, overclocked for the more demanding user. There's nothing to scream "shoot me first", but one can rest assured that some measure of toughness was put into its construction, and some thought into its design.
 

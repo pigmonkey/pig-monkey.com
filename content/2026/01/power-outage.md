@@ -11,7 +11,7 @@ Two weeks ago I [lost power](https://sfstandard.com/2025/12/22/san-francisco-bla
 
 It was just another Saturday afternoon.
 
-<a href="https://www.flickr.com/photos/pigmonkey/55028213606/in/dateposted/" title="Power Outage Leg Day"><img src="https://live.staticflickr.com/65535/55028213606_1d717ca9b2_c.jpg" width="800" height="600" alt="Power Outage Leg Day"/></a>
+<a href="https://photos.pig-monkey.com/20251220_183349_v1/"><img src="https://images.pig-monkey.com/20251220_183349_v1/800.webp" srcset="https://images.pig-monkey.com/20251220_183349_v1/400.webp 400w, https://images.pig-monkey.com/20251220_183349_v1/800.webp 800w, https://images.pig-monkey.com/20251220_183349_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Power Outage Leg Day"></a>
 
 > I threw Lee and Brian at judo today. Lee is 14, and Brian is 13 but taller and heavier.
 > 

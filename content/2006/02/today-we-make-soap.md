@@ -8,7 +8,7 @@ Tags: ablution
 
 Today was my Soap Alchemy class. We made cold process soap with palm oil, coconut oil, and olive pomace oil. One batch we put in lavender, the other peppermint. Right now, the soap looks like this:
 
-<a href="http://www.flickr.com/photos/pigmonkey/1865593389/" title="Photo Sharing"><img src="http://farm3.static.flickr.com/2022/1865593389_46ae55d39d.jpg" width="500" height="375" alt="00001" /></a>
+<a href="https://photos.pig-monkey.com/20060218_143545/"><img src="https://images.pig-monkey.com/20060218_143545/800.webp" srcset="https://images.pig-monkey.com/20060218_143545/400.webp 400w, https://images.pig-monkey.com/20060218_143545/800.webp 800w, https://images.pig-monkey.com/20060218_143545/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="00001"></a>
 
 In 48 hours it will harden and I'll take it out of the mold (paper cup). Then, in 30 days, the lye will have completed mixing with the oils and I'll have soap.
 

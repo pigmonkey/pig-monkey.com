@@ -2,7 +2,7 @@ Title: Import Export Snowmobile
 Date: 2019-09-06
 Tags: quote, conflict, blogroll
 
-<a href="https://www.flickr.com/photos/pigmonkey/48691377202/in/dateposted/" title="Oblique Strategies"><img src="https://live.staticflickr.com/65535/48691377202_481295a9a8_c.jpg" width="800" height="450" alt="Oblique Strategies"></a>
+<a href="https://photos.pig-monkey.com/20190906_093849_1/"><img src="https://images.pig-monkey.com/20190906_093849_1/800.webp" srcset="https://images.pig-monkey.com/20190906_093849_1/400.webp 400w, https://images.pig-monkey.com/20190906_093849_1/800.webp 800w, https://images.pig-monkey.com/20190906_093849_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Oblique Strategies"></a>
 
 [Austin Kleon highlighted a Brian Eno quote](https://austinkleon.com/2019/05/30/off-the-road-and-back-at-it/) on why he stopped touring:
 

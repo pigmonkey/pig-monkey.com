@@ -14,7 +14,7 @@ For all my Carolina Morning Designs pillows, I purchase their [removable](https:
 
 Sitting on a zafu utilizes core and back muscles. For times when you want to be especially lazy, a chair with a back is preferred. The best option I have found is the [HIHIP Floor Chair](https://www.amazon.com/HIHIP-Correction-Orthopedic-Adjustments-Meditation/dp/B09M83S2RM). This is extremely comfortable. Unlike many floor chairs, it folds, and thus stores (somewhat) compactly. This is actually the only chair I use at home. All other sitting tools or either pillows or stools.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53378947563/in/dateposted/" title="Battle Station"><img src="https://live.staticflickr.com/65535/53378947563_92502d610d_c.jpg" width="800" height="533" alt="Battle Station"/></a>
+<a href="https://photos.pig-monkey.com/20230102_175821/"><img src="https://images.pig-monkey.com/20230102_175821/800.webp" srcset="https://images.pig-monkey.com/20230102_175821/400.webp 400w, https://images.pig-monkey.com/20230102_175821/800.webp 800w, https://images.pig-monkey.com/20230102_175821/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Battle Station"></a>
 
 After trying a number of floor tables over the years, I've whittled my collection down to two. The [Nnewvante Floor Table](https://newvante.com/products/click-image-to-open-expanded-view-large-size-laptop-tray-desk-nnewvante-foldable-bed-table-tray-adjustable-coffee-tv-desk-100-bamboo-breakfast-servi) and the [Cooper Desk Pro](https://www.coopercases.com/products/cooper-desk-pro-leather-folding-laptop-desk-with-adjustable-height-tilt-angles).
 

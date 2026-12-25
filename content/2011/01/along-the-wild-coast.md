@@ -10,29 +10,29 @@ High tide had been at 11:30 AM. It is still high enough to make beach-walking di
 
 I spend an hour in the woods. The tide is low enough now that I can make my way down to the beach, exchanging thick trees for wet sand. Occasionally I have to run up the beach and jump on top of driftwood to escape from the occasional wave, but for the most part the way is easy going between Rialto and Hole-in-the-Wall.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5382870185/" title="Rialto Beach by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5130/5382870185_96c044d44b_z.jpg" width="640" height="480" alt="Rialto Beach" /></a>
+<a href="https://photos.pig-monkey.com/20110119_142512/"><img src="https://images.pig-monkey.com/20110119_142512/800.webp" srcset="https://images.pig-monkey.com/20110119_142512/400.webp 400w, https://images.pig-monkey.com/20110119_142512/800.webp 800w, https://images.pig-monkey.com/20110119_142512/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Rialto Beach"></a>
 
 <!--more-->
 
 The area is thick with Bald Eagles. Every 15 minutes or so I spot one in a tree, or landing on a sea stack, or one flying over the ocean. At one point I see two eagles eating on a large fish head that had washed up on the beach. (I don't know what kind of fish, but the head was close to the size of a football.) The two are eating just on the other side of a large boulder. We don't notice each other until I come around the rock, at which point they jump and fly off. At a distance of about 10 feet, that's the closest I have ever been to an eagle.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383477826/" title="Bald Eagle by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5006/5383477826_00c4b20867_z.jpg" width="640" height="480" alt="Bald Eagle" /></a>
+<a href="https://photos.pig-monkey.com/20110119_144351/"><img src="https://images.pig-monkey.com/20110119_144351/800.webp" srcset="https://images.pig-monkey.com/20110119_144351/400.webp 400w, https://images.pig-monkey.com/20110119_144351/800.webp 800w, https://images.pig-monkey.com/20110119_144351/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Bald Eagle"></a>
 
 At Hole-in-the-Wall, the sandy beach comes to an end for a good while. Now begins the obstacle course that defines a walk along the wild coast. Piles of driftwood, tide pools, slippery rocks, and tall headlands all present a much different challenge from the steady plodding that characterizes walking in the mountains. The various balancing tricks, pull ups and push ups that are required make one thankful for a well packed backpack.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383494198/" title="Tide Carved Rocks by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5089/5383494198_a1cb2219d7_z.jpg" width="640" height="480" alt="Tide Carved Rocks" /></a>
+<a href="https://photos.pig-monkey.com/20110119_151006/"><img src="https://images.pig-monkey.com/20110119_151006/800.webp" srcset="https://images.pig-monkey.com/20110119_151006/400.webp 400w, https://images.pig-monkey.com/20110119_151006/800.webp 800w, https://images.pig-monkey.com/20110119_151006/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Tide Carved Rocks"></a>
 
 After rounding one headland I come upon two deer, out looking for whatever seafood it is that deer fancy. They don't seem too concerned about me, but eventually bound up the steep cliff as I close in.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383497104/" title="Deer on the Beach by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5289/5383497104_499d75ee54_z.jpg" width="640" height="480" alt="Deer on the Beach" /></a>
+<a href="https://photos.pig-monkey.com/20110119_151331/"><img src="https://images.pig-monkey.com/20110119_151331/800.webp" srcset="https://images.pig-monkey.com/20110119_151331/400.webp 400w, https://images.pig-monkey.com/20110119_151331/800.webp 800w, https://images.pig-monkey.com/20110119_151331/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Deer on the Beach"></a>
 
 Around the next headland there's an octopus lying in the sand. It has been partially eaten by something.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5382903125/" title="Octopus by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5048/5382903125_cc61c4385e_z.jpg" width="640" height="480" alt="Octopus" /></a>
+<a href="https://photos.pig-monkey.com/20110119_154926/"><img src="https://images.pig-monkey.com/20110119_154926/800.webp" srcset="https://images.pig-monkey.com/20110119_154926/400.webp 400w, https://images.pig-monkey.com/20110119_154926/800.webp 800w, https://images.pig-monkey.com/20110119_154926/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Octopus"></a>
 
 The tide is out now. I walk blissfully along a rare sandy stretch of beach that doesn't require much attention, and find myself surprised by a dark brown spot ahead of me. My first thought is Marmot, but they belong in the mountains, not the coast. Then I think Badger, but the tail is wrong and they also had no business on the coast. An Otter! I couldn't identify it at first, as I had no experience to link it to. This was the first time I had seen an Otter -- leastwise, on land and in the wild.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383520124/" title="Sea Otter by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5049/5383520124_72f1317484_z.jpg" width="640" height="480" alt="Sea Otter" /></a>
+<a href="https://photos.pig-monkey.com/20110119_155514/"><img src="https://images.pig-monkey.com/20110119_155514/800.webp" srcset="https://images.pig-monkey.com/20110119_155514/400.webp 400w, https://images.pig-monkey.com/20110119_155514/800.webp 800w, https://images.pig-monkey.com/20110119_155514/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sea Otter"></a>
 
 The Otter is slowly flopping down the beach, throwing his front arms forward and then pulling along the rest of his body. His legs wiggle a bit but are clearly useless on land. I approach slowly. He turns his head and looks at me, slows and then finally stops as I approach. I don't know if he isn't concerned by my presence, or if he is tired from inefficient land movement. Perhaps he thinks the best course of action is to play (sorta) dead.
 <ul class="thumbs">
@@ -44,13 +44,13 @@ The Otter is slowly flopping down the beach, throwing his front arms forward and
 
 I'm able to get within four feet of the Otter, where I stop to admire his fur and watch his whiskers twitch as he sniffs me. It would be easy to approach close enough to touch him -- a tempting thought -- but I don't think he'll appreciate that. Instead I try to make conversation. "Hey, you're a mammal. I'm a mammal. We both have nipples." At this the Otter's concern seems to grow, so I leave him and continue around the next headland. I don't want him to have to cut short his time on the beach on my account.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383529828/" title="Sea Otter by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5284/5383529828_b5972ae38c_z.jpg" width="640" height="480" alt="Sea Otter" /></a>
+<a href="https://photos.pig-monkey.com/20110119_155627/"><img src="https://images.pig-monkey.com/20110119_155627/800.webp" srcset="https://images.pig-monkey.com/20110119_155627/400.webp 400w, https://images.pig-monkey.com/20110119_155627/800.webp 800w, https://images.pig-monkey.com/20110119_155627/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sea Otter"></a>
 
 My tide chart has sunset scheduled for 5:00 PM, which is drawing near. I'm still in an area with the ocean on my left and sharp cliffs on my right. The map shows that it is a long way to the next suitable camp spot. I resign myself to hiking for a short while in the dark. At least the tide won't be coming in till 7:00 PM.
 
 I walk along, and watch the sun set over the edge of the world.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5383541984/" title="Sunset over the Pacific by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5005/5383541984_dfcb67a8c0_z.jpg" width="640" height="480" alt="Sunset over the Pacific" /></a>
+<a href="https://photos.pig-monkey.com/20110119_181046/"><img src="https://images.pig-monkey.com/20110119_181046/800.webp" srcset="https://images.pig-monkey.com/20110119_181046/400.webp 400w, https://images.pig-monkey.com/20110119_181046/800.webp 800w, https://images.pig-monkey.com/20110119_181046/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sunset over the Pacific"></a>
 
 At 6:00 PM I come to an area where the cliffs on my right give way to a clump of trees. I make my way inside and find a spot to pitch the tarp. After dinner in the dark, I crawl into my bag and go to sleep. The roaring of the tide wakes me once around midnight, but, unlike the last time I spent the night out here, my camp tonight is well above the high tide mark.
 
@@ -64,7 +64,7 @@ The gray morning turns into a gray afternoon, which passes without difference. I
 
 The rain continues into the next morning. I breakfast on the westernmost point in the contiguous US, turn south, and retrace my steps for a couple days back to Rialto Beach.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5382932013/" title="Tidepools and Headlands by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5010/5382932013_e96d40c17d_z.jpg" width="640" height="480" alt="Tidepools and Headlands" /></a>
+<a href="https://photos.pig-monkey.com/20110119_170503/"><img src="https://images.pig-monkey.com/20110119_170503/800.webp" srcset="https://images.pig-monkey.com/20110119_170503/400.webp 400w, https://images.pig-monkey.com/20110119_170503/800.webp 800w, https://images.pig-monkey.com/20110119_170503/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Tidepools and Headlands"></a>
 
 <blockquote>"In the static mode an observer may unify the pieces of a puzzle, but only as a blueprint -- kinetics adds the third dimension of depth, and the fourth of history. The motion, however, must be on the human scale, which happens also to be that of birds, waves, and clouds. Were a bullet to be made sentient, it still would see or hear or smell or feel nothing in land or water or air except its target. So, too, with a passenger in any machine that goes faster than a Model A. As speed increases, reality thing and becomes at the pace of a jet airplane no more substantial than a computer readout."
 
@@ -73,5 +73,5 @@ The rain continues into the next morning. I breakfast on the westernmost point i
 <h2>Sundry</h2>
 
 <ul>
-<li><a href="http://www.flickr.com/photos/pigmonkey/sets/72157625892282984/">More photos (and video)</a>!</li>
+<li><a href="https://photos.pig-monkey.com/albums/along-the-wild-coast/">More photos (and video)</a>!</li>
 </ul>

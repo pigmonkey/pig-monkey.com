@@ -8,7 +8,7 @@ Being a member of the genetically defective, it's hard to find eyewear that both
 
 This dilemma led me, after some time, to choosing the <a href="http://www.revisioneyewear.com/sawfly.html">Revision Sawfly Military Eyewear System</a>.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157603035562908/" title="Photo Sharing"><img src="http://farm3.static.flickr.com/2154/1936861120_a11fe93dcf.jpg" width="500" height="375" alt="Sawfly with Rx carrier" /></a>
+<a href="https://photos.pig-monkey.com/albums/revision-sawfly/"><img src="https://images.pig-monkey.com/20070602_155632/800.webp" srcset="https://images.pig-monkey.com/20070602_155632/400.webp 400w, https://images.pig-monkey.com/20070602_155632/800.webp 800w, https://images.pig-monkey.com/20070602_155632/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sawfly with Rx carrier"></a>
 
 At first, I thought the glasses had a definite I'm-going-to-kill-your-family look to them, but now I'm telling my self it's just <span class="removed_link">cyberpunk</span>. (No word yet if Revision is planning to make mirror-shades.)
 

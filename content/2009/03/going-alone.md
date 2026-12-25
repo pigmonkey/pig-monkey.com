@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: quote, camp, the road
 Slug: going-alone
 
-<a href="http://www.flickr.com/photos/pigmonkey/3400160401/" title="Walking by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3595/3400160401_6660027f08.jpg" width="500" height="375" alt="Walking" /></a>
+<a href="https://photos.pig-monkey.com/20090327_142453/"><img src="https://images.pig-monkey.com/20090327_142453/800.webp" srcset="https://images.pig-monkey.com/20090327_142453/400.webp 400w, https://images.pig-monkey.com/20090327_142453/800.webp 800w, https://images.pig-monkey.com/20090327_142453/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Walking"></a>
 
 <blockquote>
 To the multitude, whether city or country bred, the bare idea of faring alone in the wilds for days or weeks at a time is eerie and fantastic: it makes their flesh creep. He who does so is certainly an eccentric, probably a misanthrope, possible a fugitive from justice, or, likely enough, some moonstruck fellow whom the authorities would do well to follow up and watch.
@@ -22,4 +22,4 @@ When twilight falls, and shadows merge in the darkness, the single-handed camper
 - Horace Kephart, Camping and Woodcraft
 </blockquote>
 
-<a href="http://www.flickr.com/photos/pigmonkey/3400140191/" title="Stealth Camp by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3647/3400140191_9b165fe386.jpg" width="500" height="375" alt="Stealth Camp" /></a>
+<a href="https://photos.pig-monkey.com/20090326_163642/"><img src="https://images.pig-monkey.com/20090326_163642/800.webp" srcset="https://images.pig-monkey.com/20090326_163642/400.webp 400w, https://images.pig-monkey.com/20090326_163642/800.webp 800w, https://images.pig-monkey.com/20090326_163642/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Stealth Camp"></a>

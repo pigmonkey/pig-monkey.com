@@ -6,7 +6,7 @@ Slug: kitchen-herbs
 
 A friend asked me which herbs I have in my kitchen right now.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2939875943/" title="Kitchen Herbs by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3280/2939875943_f9ae5c4812.jpg" width="500" height="400" alt="Kitchen Herbs" /></a>
+<a href="https://photos.pig-monkey.com/20081013_192156/"><img src="https://images.pig-monkey.com/20081013_192156/800.webp" srcset="https://images.pig-monkey.com/20081013_192156/400.webp 400w, https://images.pig-monkey.com/20081013_192156/800.webp 800w, https://images.pig-monkey.com/20081013_192156/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="640" alt="Kitchen Herbs"></a>
 
 <ul>
 <li>Chamomile (<em>Matricaria recutita</em>)</li>

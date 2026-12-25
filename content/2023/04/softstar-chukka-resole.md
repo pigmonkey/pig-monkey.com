@@ -8,10 +8,10 @@ This past February I decided it was time to resole the brown pair. They had begu
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/52685468111/in/album-72177720305962135/" title="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"><img src="https://live.staticflickr.com/65535/52685468111_687da834c7_w.jpg" width="400" height="267" alt="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"/></a>
+        <a href="https://photos.pig-monkey.com/20230206_211255/"><img src="https://images.pig-monkey.com/20230206_211255/400.webp" srcset="https://images.pig-monkey.com/20230206_211255/400.webp 400w, https://images.pig-monkey.com/20230206_211255/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/52685967978/in/album-72177720305962135/" title="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"><img src="https://live.staticflickr.com/65535/52685967978_31f20a8376_w.jpg" width="400" height="267" alt="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"/></a>
+        <a href="https://photos.pig-monkey.com/20230206_211324/"><img src="https://images.pig-monkey.com/20230206_211324/400.webp" srcset="https://images.pig-monkey.com/20230206_211324/400.webp 400w, https://images.pig-monkey.com/20230206_211324/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Soft Star Hawthorne Chukka: Original Vibram Super Newflex Sole"></a>
     </li>
 </ul>
 
@@ -21,7 +21,7 @@ Newflex is denser and a bit stiffer than Super Newflex, with a classic herringbo
 
 The resoled chukkas are probably a few grams heavier than they would be with Super Newflex rubber, and perhaps ever-so-slightly stiffer, but when wearing them I do not notice a difference in either department. With a fresh coat of Obenauf's oil I think the refreshed shoe looks great.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52685749909/in/album-72177720305962135/" title="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"><img src="https://live.staticflickr.com/65535/52685749909_0f8a43f884_c.jpg" width="800" height="533" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"/></a>
+<a href="https://photos.pig-monkey.com/20230212_140042/"><img src="https://images.pig-monkey.com/20230212_140042/800.webp" srcset="https://images.pig-monkey.com/20230212_140042/400.webp 400w, https://images.pig-monkey.com/20230212_140042/800.webp 800w, https://images.pig-monkey.com/20230212_140042/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"></a>
 
 I liked the Newflex sole enough that I went back to the cobbler 6 weeks later and had him resole my black chukkas. These weren't as worn down as my brown pair, but were still worn smooth on the balls of the foot ([there is a pattern here](/2012/11/wear-pattern-my-running-shoes-indicates-good-form/)).
 
@@ -29,9 +29,9 @@ Resoled leather footwear is better than new. You get fresh tread, but keep your 
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/52685750444/in/album-72177720305962135/" title="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"><img src="https://live.staticflickr.com/65535/52685750444_5d588f02c2_w.jpg" width="400" height="267" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"/></a>
+        <a href="https://photos.pig-monkey.com/20230212_140109/"><img src="https://images.pig-monkey.com/20230212_140109/400.webp" srcset="https://images.pig-monkey.com/20230212_140109/400.webp 400w, https://images.pig-monkey.com/20230212_140109/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/52685466436/in/album-72177720305962135/" title="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"><img src="https://live.staticflickr.com/65535/52685466436_77fbb02343_w.jpg" width="400" height="267" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"/></a>
+        <a href="https://photos.pig-monkey.com/20230212_140022/"><img src="https://images.pig-monkey.com/20230212_140022/400.webp" srcset="https://images.pig-monkey.com/20230212_140022/400.webp 400w, https://images.pig-monkey.com/20230212_140022/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Soft Star Hawthorne Chukka: Replacement Vibram Newflex Sole"></a>
     </li>
 </ul>

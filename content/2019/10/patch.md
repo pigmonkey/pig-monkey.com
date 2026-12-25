@@ -9,7 +9,7 @@ I build my own patch kits, consisting of a small re-sealable bag which holds:
 * 4x [Rema Tip Top Vulcanizing 16mm Patch](http://www.rematiptop.com/products/automotive/tube-repair-vulcanizing-patches.html)
 * 4x [Park Tool Pre-Glued Patches](https://www.parktool.com/product/super-patch-kit-gp-2)
 
-<a href="https://www.flickr.com/photos/pigmonkey/48945384737/in/dateposted/" title="DIY Patch Kit"><img src="https://live.staticflickr.com/65535/48945384737_bcbe12544d_c.jpg" width="800" height="450" alt="DIY Patch Kit"></a>
+<a href="https://photos.pig-monkey.com/20191022_124855_1/"><img src="https://images.pig-monkey.com/20191022_124855_1/800.webp" srcset="https://images.pig-monkey.com/20191022_124855_1/400.webp 400w, https://images.pig-monkey.com/20191022_124855_1/800.webp 800w, https://images.pig-monkey.com/20191022_124855_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="DIY Patch Kit"></a>
 
 This is stored in [my EDC toolkit](/2018/04/screw/) which, as previously mentioned also includes two [reifenflicken](https://www.parktool.com/product/emergency-tire-boot-tb-2) and [tire levers](https://store.fixitsticks.com/products/replaceable-edition-tire-lever?variant=29081073933). Because these patch kits are so small, I also keep one in the [tube roll underneath my saddle](/2019/04/tube-roll/).
 

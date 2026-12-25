@@ -6,4 +6,4 @@ Slug: i-reviewed-hill-people-gear-kit-bag-its-tactical
 
 [Read the review](http://www.itstactical.com/gearcom/packs/hill-people-gear-kit-bag-concealed-carry-in-the-backcountry/) and then go give your money to [Hill People Gear](http://hillpeoplegear.com/).
 
-<a href="http://www.flickr.com/photos/pigmonkey/8193741979/" title="Kit Bag: Docked by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8059/8193741979_ff70657c4f_c.jpg" width="800" height="534" alt="Kit Bag: Docked"></a>
+<a href="https://photos.pig-monkey.com/20120804_135710/"><img src="https://images.pig-monkey.com/20120804_135710/800.webp" srcset="https://images.pig-monkey.com/20120804_135710/400.webp 400w, https://images.pig-monkey.com/20120804_135710/800.webp 800w, https://images.pig-monkey.com/20120804_135710/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Kit Bag: Docked"></a>

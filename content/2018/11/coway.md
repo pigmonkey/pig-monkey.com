@@ -6,7 +6,7 @@ Another year, and California is burning.
 
 After [Napa burned to the ground last year](https://en.wikipedia.org/wiki/October_2017_Northern_California_wildfires#Air_pollution) I decided to invest in an air filter. I ended up with a [Coway AP-1512HH](https://www.amazon.com/Coway-AP-1512HH-Mighty-Purifier-True/dp/B01728NLRG), which seemed like the right size for my small apartment, and came with a [good recommendation from The Wirecutter](https://thewirecutter.com/reviews/best-air-purifier/).
 
-<a href="https://www.flickr.com/photos/pigmonkey/31983440568/in/dateposted/" title="Coway AP-1512HH"><img src="https://farm5.staticflickr.com/4849/31983440568_36ce4bcd97_c.jpg" width="800" height="450" alt="Coway AP-1512HH"></a>
+<a href="https://photos.pig-monkey.com/20181112_192128_1/"><img src="https://images.pig-monkey.com/20181112_192128_1/800.webp" srcset="https://images.pig-monkey.com/20181112_192128_1/400.webp 400w, https://images.pig-monkey.com/20181112_192128_1/800.webp 800w, https://images.pig-monkey.com/20181112_192128_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Coway AP-1512HH"></a>
 
 The unit has three different filters: a pre-filter intended for large dust particles, hair, and the like; a carbon filter to remove odors; and a HEPA filter that does the heavy lifting.
 
@@ -18,7 +18,7 @@ The Coway is supposed to light an LED when the HEPA filter needs replacing. My u
 
 The filter detects pollution and, when placed in automatic mode, adjusts the fan speed appropriately. The current pollution level is indicated by a ridiculously bright LED that can light up a whole room. I've placed a piece of tape over this. This is necessary if the unit is in the same room that you sleep in.
 
-<a href="https://www.flickr.com/photos/pigmonkey/45129936514/in/dateposted/" title="Coway AP-1512HH Control Panel"><img src="https://farm2.staticflickr.com/1928/45129936514_095f461324_c.jpg" width="800" height="450" alt="Coway AP-1512HH Control Panel"></a>
+<a href="https://photos.pig-monkey.com/20181112_192045_1/"><img src="https://images.pig-monkey.com/20181112_192045_1/800.webp" srcset="https://images.pig-monkey.com/20181112_192045_1/400.webp 400w, https://images.pig-monkey.com/20181112_192045_1/800.webp 800w, https://images.pig-monkey.com/20181112_192045_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Coway AP-1512HH Control Panel"></a>
 
 I've enjoyed using the filter throughout the year. It takes care of cooking smells, so that I'm not smelling my dinner all night. I assume the copious dust I clean out of its pre-filter would otherwise end up in my lungs. At its lowest two settings it is quiet enough to leave on overnight, providing pleasant airflow even if I don't need the filtering. During the cooler months when I don't want the extra airflow, I keep the unit in "eco" mode, which disables the fan module when no pollution has been detected for 30 minutes.
 

@@ -12,7 +12,7 @@ But the Camelbak's durability comes at a price. My 100oz Omega Reservoir (includ
 
 Of course, the low weight of the Platypus system also comes at a price. The small opening makes the bladder less convenient to fill. The tube is uninsulated, and so inappropriate for much cold weather use. The bite valve has a low flow rate and is prone to leaking. The bite valve cover is cumbersome and difficult to close. And the bladder itself is made of a much thinner and less durable plastic than the Camelbaks. Still, I have been very happy overall with the 2L Platypus bottle. I have not touched the Camelbak once since making the conversion.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4552775612/" title="Leaky Platypus by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3558/4552775612_c7eb804333.jpg" width="500" height="375" alt="Leaky Platypus" /></a>
+<a href="https://photos.pig-monkey.com/20100425_154824/"><img src="https://images.pig-monkey.com/20100425_154824/800.webp" srcset="https://images.pig-monkey.com/20100425_154824/400.webp 400w, https://images.pig-monkey.com/20100425_154824/800.webp 800w, https://images.pig-monkey.com/20100425_154824/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Leaky Platypus"></a>
 
 But now my Platypus has begun to leak. I've patched it with Gorilla Tape, which seems to be an effective fix, but it is only temporary. I need to replace the bottle. Nowadays, all the rage seems to be for the <a href="http://www.cascadedesigns.com/platypus/handheld-hydration/softbottle/product">new bottles</a> with their <a href="http://www.geartalkwithjasonklass.com/2010/03/designer-backpacking-gear.html">ugly colors</a>. The largest of these is 1 liter, and so not an option for me.
 

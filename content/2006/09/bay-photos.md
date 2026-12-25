@@ -5,4 +5,4 @@ Slug: bay-photos
 
 Past couple nights I've been riding along the bay at sunset, snapping a few photos here and there.
 
-<a href="http://www.flickr.com/search/?w=17680393@N03&q=bay+AND+bellingham&m=tags">For your viewing pleasure</a>.
+<a href="https://photos.pig-monkey.com/search/?q=bay+bellingham">For your viewing pleasure</a>.

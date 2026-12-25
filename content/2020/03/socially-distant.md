@@ -4,4 +4,4 @@ tags: micro
 
 This may be my moment.
 
-<a href="https://www.flickr.com/photos/pigmonkey/49663896407/in/dateposted/" title="COVID-19 Occupied Union Square, San Francisco"><img src="https://live.staticflickr.com/65535/49663896407_659cb56392_c.jpg" width="800" height="450" alt="COVID-19 Occupied Union Square, San Francisco"></a>
+<a href="https://photos.pig-monkey.com/20200315_131534_1/"><img src="https://images.pig-monkey.com/20200315_131534_1/800.webp" srcset="https://images.pig-monkey.com/20200315_131534_1/400.webp 400w, https://images.pig-monkey.com/20200315_131534_1/800.webp 800w, https://images.pig-monkey.com/20200315_131534_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="COVID-19 Occupied Union Square, San Francisco"></a>

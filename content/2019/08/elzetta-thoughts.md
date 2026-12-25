@@ -8,10 +8,10 @@ In 2014 Elzetta released the single cell Alpha model, which offered the same bui
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/48547954456/" title="Elzetta Lights"><img src="https://live.staticflickr.com/65535/48547954456_69f18c7046_n.jpg" width="320" height="180" alt="Elzetta Lights"></a>
+        <a href="https://photos.pig-monkey.com/20190815_183209_1/"><img src="https://images.pig-monkey.com/20190815_183209_1/400.webp" srcset="https://images.pig-monkey.com/20190815_183209_1/400.webp 400w, https://images.pig-monkey.com/20190815_183209_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="Elzetta Lights"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/48548102817/" title="Elzetta Lights"><img src="https://live.staticflickr.com/65535/48548102817_5dfdb38305_n.jpg" width="320" height="180" alt="Elzetta Lights"></a>
+        <a href="https://photos.pig-monkey.com/20190815_183100_1/"><img src="https://images.pig-monkey.com/20190815_183100_1/400.webp" srcset="https://images.pig-monkey.com/20190815_183100_1/400.webp 400w, https://images.pig-monkey.com/20190815_183100_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="Elzetta Lights"></a>
     </li>
 </ul>
 
@@ -35,7 +35,7 @@ I bought the Alpha with the [flood lens](https://www.elzetta.com/product/alpha-f
 
 I included the standard lens in my recent purchase of the standard bezel ring and forced myself to use it for a while. It confirmed my suspicions about the best lens for me, and I was quick to move back to the flood lens. The modular design once again proves its worth by allowing me to easily switch between the two lenses.
 
-<a href="https://www.flickr.com/photos/pigmonkey/48547953566/" title="Elzetta Lenses"><img src="https://live.staticflickr.com/65535/48547953566_7883039681_c.jpg" width="800" height="450" alt="Elzetta Lenses"></a>
+<a href="https://photos.pig-monkey.com/20190815_183706_1/"><img src="https://images.pig-monkey.com/20190815_183706_1/800.webp" srcset="https://images.pig-monkey.com/20190815_183706_1/400.webp 400w, https://images.pig-monkey.com/20190815_183706_1/800.webp 800w, https://images.pig-monkey.com/20190815_183706_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Elzetta Lenses"></a>
 
 
 ## Tailcap
@@ -49,11 +49,11 @@ There are a number of pocket clips compatible with Elzetta lights. Elzetta offer
 
 For the first two years I carried the Alpha on my belt with the [Prometheus Lights Titanium Pocket Clip](https://darksucks.com/collections/titanium-pocket-clips-1/products/surefire-titanium-clip). This clip is cool because it is titanium, and everything titanium is cool. Functionally, it works fine, but there's nothing special about it beyond the material.
 
-<a href="https://www.flickr.com/photos/pigmonkey/15694607861/" title="Cash Drawer Opened with EDC Tools"><img src="https://live.staticflickr.com/7583/15694607861_5b48be7717_c.jpg" width="800" height="534" alt="Cash Drawer Opened with EDC Tools"></a>
+<a href="https://photos.pig-monkey.com/20141102_164339_1/"><img src="https://images.pig-monkey.com/20141102_164339_1/800.webp" srcset="https://images.pig-monkey.com/20141102_164339_1/400.webp 400w, https://images.pig-monkey.com/20141102_164339_1/800.webp 800w, https://images.pig-monkey.com/20141102_164339_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Cash Drawer Opened with EDC Tools"></a>
 
 Back in 2016 [I switched](/2016/08/raven/) to the [Raven Concealment Systems Pocket Clip](https://rcsgear.com/surefire-p-and-g-series-pocket-clip/). This has remained my preferred solution. The clip itself works great. I've used it to carry the Alpha on my belt and in my pocket without any problem. The finger O-ring allows the light to be retained while using both hands for a different task -- an ability which is particularly practical and should not be limited to the tactical light market. When not in use the finger O-ring lays flat and can be ignored. I've never had it snag or get in the way of anything.
 
-<a href="https://www.flickr.com/photos/pigmonkey/28730554192/" title="Elzetta Alpha w/ RCS Pocket Clip"><img src="https://live.staticflickr.com/8832/28730554192_cc9086e8a6_c.jpg" width="800" height="450" alt="Elzetta Alpha w/ RCS Pocket Clip"></a>
+<a href="https://photos.pig-monkey.com/20160807_154213/"><img src="https://images.pig-monkey.com/20160807_154213/800.webp" srcset="https://images.pig-monkey.com/20160807_154213/400.webp 400w, https://images.pig-monkey.com/20160807_154213/800.webp 800w, https://images.pig-monkey.com/20160807_154213/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Elzetta Alpha w/ RCS Pocket Clip"></a>
 
 The [Thyrm SwitchBack](https://thyrm.com/product/switchback-large/) and [Thyrm SwitchBack 2.0](https://thyrm.com/product/switchback-2-large-flashlight-ring/) both fit on Elzetta lights, but neither are compatible with the high-low tailcap. They prevent the tailcap from being screwed down all the way, which limits the light to only working in low output mode. I suspect both would work fine with the [click tailcap](https://www.elzetta.com/product/click-tailcap/), though possible only in momentary mode.
 

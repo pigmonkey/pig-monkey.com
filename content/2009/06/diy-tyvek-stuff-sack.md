@@ -12,35 +12,35 @@ The United States Postal Service's Priority Mail envelopes are also made out of 
 
 <!--more-->
 
-<a href="http://www.flickr.com/photos/pigmonkey/3652264681/" title="The Supplies by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2432/3652264681_7cb27d13ef.jpg" width="500" height="375" alt="The Supplies" /></a>
+<a href="https://photos.pig-monkey.com/20090621_135859/"><img src="https://images.pig-monkey.com/20090621_135859/800.webp" srcset="https://images.pig-monkey.com/20090621_135859/400.webp 400w, https://images.pig-monkey.com/20090621_135859/800.webp 800w, https://images.pig-monkey.com/20090621_135859/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="The Supplies"></a>
 
 You need only a few items for the project: a USPS Priority Mail envelope, a needle and thread (from the repair kit in your <a href="http://pig-monkey.com/2009/06/07/possibles-pouch/">trusty possibles pouch</a>, no doubt), a bit of cord, a cordlock, and a sharp object. You could make the needed cuts with a knife, but scissors are a bit easier. I use the pair on my Leatherman Juice S2, which has replaced the Charge ALX as my daily carry.
 
 The envelope can be new or used. Any post office will have new envelopes available in the lobby, free for the taking. Still, I would feel a little guilty about taking a brand new envelope just for this purpose. There's plenty enough used envelopes floating around, and it seems a waste to steal a brand new one. I lucked out in that recently someone sent me a package in a box, but, within the box, used the pictured envelope to organize the goods. So the envelope is used, but brand new.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3653071086/" title="Federal Offense by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3615/3653071086_125dddb6b8.jpg" width="500" height="375" alt="Federal Offense" /></a>
+<a href="https://photos.pig-monkey.com/20090621_144511/"><img src="https://images.pig-monkey.com/20090621_144511/800.webp" srcset="https://images.pig-monkey.com/20090621_144511/400.webp 400w, https://images.pig-monkey.com/20090621_144511/800.webp 800w, https://images.pig-monkey.com/20090621_144511/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Federal Offense"></a>
 
 This project also warrants a disclaimer: Priority Mail envelopes, whether new or used, are <em>property of the United States Postal Service</em>. They are intended solely for the use of the postal system and, contrary to logic, just because somebody paid to mail you a package in one doesn't make it yours (or theirs). So repurposing the envelope in this way is probably a federal offense. Law abiding citizens should immediately navigate away from this page and return to their cells. The rest of us can move on.
 
-The first step in the process is to <a href="http://www.flickr.com/photos/pigmonkey/3653062264/in/set-72157620193065231/">cut a little square in one corner of the open end of the envelope</a>. No need to measure. Just eyeball whatever looks good. The height of the square will determine the size of the channel which we will sew and then pass the cord through (this one happened to be about 1.5mm).
+The first step in the process is to <a href="https://photos.pig-monkey.com/20090621_140114/">cut a little square in one corner of the open end of the envelope</a>. No need to measure. Just eyeball whatever looks good. The height of the square will determine the size of the channel which we will sew and then pass the cord through (this one happened to be about 1.5mm).
 
-<a href="http://www.flickr.com/photos/pigmonkey/3652266641/" title="The Corner by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2483/3652266641_ecb5867995.jpg" width="500" height="375" alt="The Corner" /></a>
+<a href="https://photos.pig-monkey.com/20090621_140207/"><img src="https://images.pig-monkey.com/20090621_140207/800.webp" srcset="https://images.pig-monkey.com/20090621_140207/400.webp 400w, https://images.pig-monkey.com/20090621_140207/800.webp 800w, https://images.pig-monkey.com/20090621_140207/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="The Corner"></a>
 
 If you are using a brand new envelope, you'll want to cut the top bit with the sticky stuff off, so that both sides of the envelope are the same height. On a used envelope, you might have to do some trimming to achieve the same thing, depending on how you opened the envelope.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3652268055/" title="The Fold by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2470/3652268055_f272d12041.jpg" width="375" height="500" alt="The Fold" /></a>
+<a href="https://photos.pig-monkey.com/20090621_140401/"><img src="https://images.pig-monkey.com/20090621_140401/800.webp" srcset="https://images.pig-monkey.com/20090621_140401/400.webp 300w, https://images.pig-monkey.com/20090621_140401/800.webp 600w, https://images.pig-monkey.com/20090621_140401/1600.webp 1200w" sizes="(max-width: 600px) 100vw, 600px" width="600" height="800" alt="The Fold"></a>
 
 After the square is cut, fold down the rim of the envelope all the way around, using the height of the square to determine how much is folded. If you want, you can cut a slit in the other corner of the envelope to help fold it down. I did this on the first stuff sack. For this one, I chose not to. There's a slight bit of bunching in that corner as a result, but it's fine.
 
 Now that you have the top flap folded down all along the top of the envelope, sew it shut. This creates a channel which we may then thread a bit of cord through, using it to cinch the sack shut.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3653065960/" title="The First Stitch by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3373/3653065960_d768a18e18.jpg" width="500" height="375" alt="The First Stitch" /></a>
+<a href="https://photos.pig-monkey.com/20090621_141103/"><img src="https://images.pig-monkey.com/20090621_141103/800.webp" srcset="https://images.pig-monkey.com/20090621_141103/400.webp 400w, https://images.pig-monkey.com/20090621_141103/800.webp 800w, https://images.pig-monkey.com/20090621_141103/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="The First Stitch"></a>
 
 I start my stitching on the inside of the envelope, poke the needle through, and pull all the thread through except for a tag of about 3". Then I poke the needle back through in another hole, pull all the thread through back to the inside, and use the tag end of the thread to tie a square knot, thus securing my first stitch.
 
-After that, <a href="http://www.flickr.com/photos/pigmonkey/3652270255/in/set-72157620193065231/">stitch your way around</a> till the channel is sewn shut and <a href="http://www.flickr.com/photos/pigmonkey/3652271297/in/set-72157620193065231/">tie off the end of the thread in whatever way you see fit</a>. I'm a pretty poor sewer and am physically and mentally challenged when it comes to knots, which always makes for an interesting end to my stitches.
+After that, <a href="https://photos.pig-monkey.com/20090621_141735/">stitch your way around</a> till the channel is sewn shut and <a href="https://photos.pig-monkey.com/20090621_144257/">tie off the end of the thread in whatever way you see fit</a>. I'm a pretty poor sewer and am physically and mentally challenged when it comes to knots, which always makes for an interesting end to my stitches.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3653069638/" title="The Finished Stitching by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3643/3653069638_11235e18a2.jpg" width="500" height="375" alt="The Finished Stitching" /></a>
+<a href="https://photos.pig-monkey.com/20090621_144336/"><img src="https://images.pig-monkey.com/20090621_144336/800.webp" srcset="https://images.pig-monkey.com/20090621_144336/400.webp 400w, https://images.pig-monkey.com/20090621_144336/800.webp 800w, https://images.pig-monkey.com/20090621_144336/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="The Finished Stitching"></a>
 
 With the sewing done, now would be a good time for the camera battery to die. Curse a little, perhaps shed a tear, then decide that your audience is intelligent enough to struggle through the next steps without pictures.
 

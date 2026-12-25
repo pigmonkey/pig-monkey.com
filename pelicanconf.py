@@ -12,7 +12,7 @@ AUTHOR = "Pig Monkey"
 SITENAME = "pig-monkey.com"
 THEME = "themes/terminal"
 DEFAULT_LANG = "en"
-MENUITEMS = [("Blog", "/")]
+MENUITEMS = [("Blog", "/"), ("Photos", "https://photos.pig-monkey.com/")]
 DEFAULT_CATEGORY = "general"
 
 # Pagination

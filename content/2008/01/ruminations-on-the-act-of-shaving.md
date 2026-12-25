@@ -16,7 +16,7 @@ I was worried about cuts and burns a good deal at first, having heard many horro
 
 The process, detailed below, takes me roughly 20 minutes. Certainly much longer than an electric shave, but adds to the act a sort of timelessness -- though the double edged razor was only invented a century ago -- and elevates it to ritual. It is an act of meditation, an escape from the mundane -- the repetitive, brain-dead, electronic processes of our time. It is moment unto itself, not merely a pause or interlude till the next scene. Instead, something to be planned for, to be appreciated, and to look forward to, and that, in the end, is what truly matters.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2210629642/" title="Ruminations on the Act of Shaving by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2290/2210629642_f372bc3a2f.jpg" width="500" height="354" alt="Ruminations on the Act of Shaving" /></a>
+<a href="https://photos.pig-monkey.com/20080121_140335/"><img src="https://images.pig-monkey.com/20080121_140335/800.webp" srcset="https://images.pig-monkey.com/20080121_140335/400.webp 400w, https://images.pig-monkey.com/20080121_140335/800.webp 800w, https://images.pig-monkey.com/20080121_140335/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="567" alt="Ruminations on the Act of Shaving"></a>
 
 <h2>Procedures for the Operation of a Double Edged Safety Razor</h2>
 (It is assumed that the following is completed after stepping out of the shower, as a face soaked in warm water is the first requirement.)

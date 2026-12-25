@@ -9,7 +9,7 @@ My favorite performance of the whole festival was the <a href="http://www.hobogo
 
 As far as music, there wasn't really a schedule, so I have no idea who I was seeing and who I liked. I can say that the Combustion stage (mostly psytrance) and the Ambient Room (who's geo-dome Tina and I setup) were my favorite places. Dragontech was good, too.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157602948340255/">Pictures are up here</a>. I didn't take a lot, since during the night it was too dark and I think flashes ruin the vibe. There is a bit of video, though.
+<a href="https://photos.pig-monkey.com/albums/phoenixfest-2005/">Pictures are up here</a>. I didn't take a lot, since during the night it was too dark and I think flashes ruin the vibe. There is a bit of video, though.
 It's all PG. If you want to see topless women lighting their breasts on fire, you'll have to go next year.
 
 A lot of the burners there seemed to think that PhoenixFest was superior to Burning Man because it was smaller and calmer -- more of a community. I was hoping for a little more visual art from Phoenix Fest, like you see in pictures of Burning Man, but Phoenix ended up being mostly a five day rave.

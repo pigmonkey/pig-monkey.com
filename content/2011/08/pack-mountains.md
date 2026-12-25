@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: quote
 Slug: pack-mountains
 
-<a href="http://www.flickr.com/photos/pigmonkey/6019297688/" title="A Pack for the Mountains by Pig Monkey, on Flickr"><img src="http://farm7.static.flickr.com/6022/6019297688_41e52e778e_b.jpg" width="800" height="533" alt="A Pack for the Mountains"></a>
+<a href="https://photos.pig-monkey.com/20110805_162057/"><img src="https://images.pig-monkey.com/20110805_162057/800.webp" srcset="https://images.pig-monkey.com/20110805_162057/400.webp 400w, https://images.pig-monkey.com/20110805_162057/800.webp 800w, https://images.pig-monkey.com/20110805_162057/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="A Pack for the Mountains"></a>
 
 > We have packed everything we need for the trip in a backpack. If the backpack is light, we will walk more easily. With a heavy pack, we walk with bended knees, and a slower pace.
 > 

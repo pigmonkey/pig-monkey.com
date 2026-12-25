@@ -4,26 +4,26 @@ Tags: micro, medical
 
 I recommend not crashing your plane into San Francisco Bay. The life rafts leak.
 
-<a href="https://www.flickr.com/photos/pigmonkey/44792448741/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1841/44792448741_3e0a814b53_c.jpg" width="800" height="450" alt="SFO Water Crash Exercise 2018"></a>
+<a href="https://photos.pig-monkey.com/20180919_095243/"><img src="https://images.pig-monkey.com/20180919_095243/800.webp" srcset="https://images.pig-monkey.com/20180919_095243/400.webp 400w, https://images.pig-monkey.com/20180919_095243/800.webp 800w, https://images.pig-monkey.com/20180919_095243/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="SFO Water Crash Exercise 2018"></a>
 
 <ul class="thumbs">
     <li>
-    <a href="https://www.flickr.com/photos/pigmonkey/44792418731/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1876/44792418731_d955ca22cc_n.jpg" width="320" height="180" alt="SFO Water Crash Exercise 2018"></a>
+    <a href="https://photos.pig-monkey.com/20180919_100440/"><img src="https://images.pig-monkey.com/20180919_100440/400.webp" srcset="https://images.pig-monkey.com/20180919_100440/400.webp 400w, https://images.pig-monkey.com/20180919_100440/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SFO Water Crash Exercise 2018"></a>
     </li>
     <li>
-    <a href="https://www.flickr.com/photos/pigmonkey/44072929374/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1867/44072929374_ff8866bbac_n.jpg" width="320" height="180" alt="SFO Water Crash Exercise 2018"></a>
+    <a href="https://photos.pig-monkey.com/20180919_100533/"><img src="https://images.pig-monkey.com/20180919_100533/400.webp" srcset="https://images.pig-monkey.com/20180919_100533/400.webp 400w, https://images.pig-monkey.com/20180919_100533/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SFO Water Crash Exercise 2018"></a>
     </li>
 </ul>
 
-<a href="https://www.flickr.com/photos/pigmonkey/43882416595/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1864/43882416595_ba6b2cf34e_c.jpg" width="800" height="450" alt="SFO Water Crash Exercise 2018"></a>
+<a href="https://photos.pig-monkey.com/20180919_104722/"><img src="https://images.pig-monkey.com/20180919_104722/800.webp" srcset="https://images.pig-monkey.com/20180919_104722/400.webp 400w, https://images.pig-monkey.com/20180919_104722/800.webp 800w, https://images.pig-monkey.com/20180919_104722/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="SFO Water Crash Exercise 2018"></a>
 
 <ul class="thumbs">
     <li>
-    <a data-flickr-embed="true"  href="https://www.flickr.com/photos/pigmonkey/29856036577/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1872/29856036577_db0210d505_n.jpg" width="320" height="180" alt="SFO Water Crash Exercise 2018"></a>
+    <a href="https://photos.pig-monkey.com/20180919_100839/"><img src="https://images.pig-monkey.com/20180919_100839/400.webp" srcset="https://images.pig-monkey.com/20180919_100839/400.webp 400w, https://images.pig-monkey.com/20180919_100839/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SFO Water Crash Exercise 2018"></a>
     </li>
     <li>
-    <a href="https://www.flickr.com/photos/pigmonkey/43882413955/in/dateposted/" title="SFO Water Crash Exercise 2018"><img src="https://farm2.staticflickr.com/1859/43882413955_e64bbb49b1_n.jpg" width="320" height="180" alt="SFO Water Crash Exercise 2018"></a>
+    <a href="https://photos.pig-monkey.com/20180919_104745/"><img src="https://images.pig-monkey.com/20180919_104745/400.webp" srcset="https://images.pig-monkey.com/20180919_104745/400.webp 400w, https://images.pig-monkey.com/20180919_104745/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SFO Water Crash Exercise 2018"></a>
     </li>
 </ul>
 
-[etc](https://www.flickr.com/photos/pigmonkey/albums/72157695679039200)
+[etc](https://photos.pig-monkey.com/albums/sfo-water-crash-exercise-2018/)

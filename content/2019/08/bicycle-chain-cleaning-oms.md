@@ -4,7 +4,7 @@ Tags: bicycle, ablution
 
 I clean my bike chain with [odorless mineral spirits](https://en.wikipedia.org/wiki/White_spirit).
 
-<a href="https://www.flickr.com/photos/pigmonkey/48589952157/in/dateposted/" title="Drivetrain Cleaning Tools"><img src="https://live.staticflickr.com/65535/48589952157_c51d11ed0d_c.jpg" width="800" height="450" alt="Drivetrain Cleaning Tools"></a>
+<a href="https://photos.pig-monkey.com/20190820_213305_1/"><img src="https://images.pig-monkey.com/20190820_213305_1/800.webp" srcset="https://images.pig-monkey.com/20190820_213305_1/400.webp 400w, https://images.pig-monkey.com/20190820_213305_1/800.webp 800w, https://images.pig-monkey.com/20190820_213305_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Drivetrain Cleaning Tools"></a>
 
 I've been doing this for about eight years now, after a handful of years of [using water and dish soap](/2010/07/bicycle-chain-cleaning/). The disadvantage of a water-based solvent is that you have to be careful to dry the chain thoroughly, including the area between the links. After cleaning a chain with mineral spirits, the chain can be wiped mostly dry. What's left after that will mostly evaporate. What's left after that can just be ignored. Mineral spirits are often used as one of the ingredients in home made chain lubricants; the small amount of residue left over after cleaning isn't going to hurt anything.
 

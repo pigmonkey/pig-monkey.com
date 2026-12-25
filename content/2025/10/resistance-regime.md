@@ -27,9 +27,9 @@ Two months ago I bought the discontinued [Travel Plate](https://harambesystem.co
 
 <ul class="thumbs">
     <li>
-    <a href="https://www.flickr.com/photos/pigmonkey/54875081837/in/dateposted/" title="Harambe Bench Press: Stacked Plates"><img src="https://live.staticflickr.com/65535/54875081837_2b80c1307d_w.jpg" width="400" height="300" alt="Harambe Bench Press: Stacked Plates"/></a>
+    <a href="https://photos.pig-monkey.com/20250905_164945_v1/"><img src="https://images.pig-monkey.com/20250905_164945_v1/400.webp" srcset="https://images.pig-monkey.com/20250905_164945_v1/400.webp 400w, https://images.pig-monkey.com/20250905_164945_v1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Harambe Bench Press: Stacked Plates"></a>
     </li>
     <li>
-    <a href="https://www.flickr.com/photos/pigmonkey/54876193044/in/dateposted/" title="Harambe Deadlift: Stacked Plates"><img src="https://live.staticflickr.com/65535/54876193044_04b3439416_w.jpg" width="400" height="300" alt="Harambe Deadlift: Stacked Plates"/></a>
+    <a href="https://photos.pig-monkey.com/20250905_165634_v1/"><img src="https://images.pig-monkey.com/20250905_165634_v1/400.webp" srcset="https://images.pig-monkey.com/20250905_165634_v1/400.webp 400w, https://images.pig-monkey.com/20250905_165634_v1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Harambe Deadlift: Stacked Plates"></a>
     </li>
 </ul>

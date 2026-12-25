@@ -4,4 +4,4 @@ Modified: 2012-09-15
 Tags: gear, stationery, shaving
 Slug: weapons
 
-<a href="http://www.flickr.com/photos/pigmonkey/2310899809/" title="Weapons by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3099/2310899809_b9b88fd9fd.jpg" width="500" height="375" alt="Weapons" /></a>
+<a href="https://photos.pig-monkey.com/20080304_183113/"><img src="https://images.pig-monkey.com/20080304_183113/800.webp" srcset="https://images.pig-monkey.com/20080304_183113/400.webp 400w, https://images.pig-monkey.com/20080304_183113/800.webp 800w, https://images.pig-monkey.com/20080304_183113/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Weapons"></a>

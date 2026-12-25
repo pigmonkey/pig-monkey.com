@@ -4,7 +4,7 @@ Modified: 2013-03-30
 Tags: quote, bicycle
 Slug: empty-road-and-mountains-ahead
 
-<p><a href="http://www.flickr.com/photos/pigmonkey/8605274240/" title="WA-530 N by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8115/8605274240_56eb218b67_c.jpg" width="800" height="534" alt="WA-530 N"></a></p>
+<p><a href="https://photos.pig-monkey.com/20130328_090802/"><img src="https://images.pig-monkey.com/20130328_090802/800.webp" srcset="https://images.pig-monkey.com/20130328_090802/400.webp 400w, https://images.pig-monkey.com/20130328_090802/800.webp 800w, https://images.pig-monkey.com/20130328_090802/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="WA-530 N"></a></p>
 
 <blockquote>
 <p>Even if your night&#8217;s shelter is uncertain<br />

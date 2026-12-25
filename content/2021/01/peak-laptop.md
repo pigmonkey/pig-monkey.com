@@ -10,7 +10,7 @@ My plan for the X270 is to put it in storage with my old [ThinkPad T430s](https:
 
 The X260 and X270 both represent Peak Laptop to me. Not because I can't imagine ways to make them better, but because, since their release, no laptop manufacturer (including Lenovo) seems to have been able to release anything as good, much less better. These machines are everything I need a laptop to be, and I've yet to feel limited by their performance. While the X260 shows no signs of its age, I'm happy to have the X270 staged for transition if it ever becomes necessary. Perhaps in another five or ten years the industry will have figured out how to improve on these machines and I'll feel a desire to upgrade. Until then [I'm done buying new laptops](https://solar.lowtechmagazine.com/2020/12/how-and-why-i-stopped-buying-new-laptops.html).
 
-<a href="https://www.flickr.com/photos/pigmonkey/50815553741/" title="Peak Laptop"><img src="https://live.staticflickr.com/65535/50815553741_7be1aae435_c.jpg" width="800" height="533" alt="Peak Laptop"></a>
+<a href="https://photos.pig-monkey.com/20210108_164802/"><img src="https://images.pig-monkey.com/20210108_164802/800.webp" srcset="https://images.pig-monkey.com/20210108_164802/400.webp 400w, https://images.pig-monkey.com/20210108_164802/800.webp 800w, https://images.pig-monkey.com/20210108_164802/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Peak Laptop"></a>
 
 The X270 came with two 6-cell batteries. Combined with my existing batteries, I believe my collection is now complete. The original battery from 2016 is still healthy, which I think can be largely attributed to [TLP's battery charge thresholds](https://linrunner.de/tlp/settings/battery.html).
 

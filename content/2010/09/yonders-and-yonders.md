@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: quote, wilderness
 Slug: yonders-and-yonders
 
-<a href="http://www.flickr.com/photos/pigmonkey/4813257981/" title="Avagdu and Sloan Peak by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4078/4813257981_8245a785b0_z.jpg" width="640" height="480" alt="Avagdu and Sloan Peak" /></a>
+<a href="https://photos.pig-monkey.com/20100716_170331/"><img src="https://images.pig-monkey.com/20100716_170331/800.webp" srcset="https://images.pig-monkey.com/20100716_170331/400.webp 400w, https://images.pig-monkey.com/20100716_170331/800.webp 800w, https://images.pig-monkey.com/20100716_170331/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu and Sloan Peak"></a>
 
 <blockquote>"Anyhow, let's get down to it, Hig," Mack went on. "I don't understand. What is it that really tempts you? What's the trouble with there?"
 

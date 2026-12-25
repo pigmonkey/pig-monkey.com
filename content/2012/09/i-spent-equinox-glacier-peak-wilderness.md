@@ -8,4 +8,4 @@ A few days. Me and a pack and some mountains.
 
 Goodbye summer, hello fall.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8017947730/" title="Ruck by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8180/8017947730_c35c58d247_c.jpg" width="800" height="534" alt="Ruck"></a>
+<a href="https://photos.pig-monkey.com/20120921_130700/"><img src="https://images.pig-monkey.com/20120921_130700/800.webp" srcset="https://images.pig-monkey.com/20120921_130700/400.webp 400w, https://images.pig-monkey.com/20120921_130700/800.webp 800w, https://images.pig-monkey.com/20120921_130700/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Ruck"></a>

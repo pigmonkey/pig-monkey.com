@@ -6,8 +6,8 @@ Slug: every-day-carry
 
 I took a break during today's bike ride to dump out all the gear I had on me and snap a few photos. For the most part, this is representative of what I have on me every single day. There were a couple items in my pack that aren't normally in there, but I noted those on the Flickr photo page.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3863584064/" title="Urban EDC Level 1: Worn by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2486/3863584064_d434a942a2.jpg" width="500" height="375" alt="Urban EDC Level 1: Worn" /></a>
+<a href="https://photos.pig-monkey.com/20090827_134657/"><img src="https://images.pig-monkey.com/20090827_134657/800.webp" srcset="https://images.pig-monkey.com/20090827_134657/400.webp 400w, https://images.pig-monkey.com/20090827_134657/800.webp 800w, https://images.pig-monkey.com/20090827_134657/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Urban EDC Level 1: Worn"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/3863588194/" title="Urban EDC Level 2: Carried by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2585/3863588194_88bcd72976.jpg" width="500" height="375" alt="Urban EDC Level 2: Carried" /></a>
+<a href="https://photos.pig-monkey.com/20090827_135559/"><img src="https://images.pig-monkey.com/20090827_135559/800.webp" srcset="https://images.pig-monkey.com/20090827_135559/400.webp 400w, https://images.pig-monkey.com/20090827_135559/800.webp 800w, https://images.pig-monkey.com/20090827_135559/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Urban EDC Level 2: Carried"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/3863589776/" title="Urban EDC Level 3: Vehicle by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3511/3863589776_4e3fd478d9.jpg" width="500" height="375" alt="Urban EDC Level 3: Vehicle" /></a>
+<a href="https://photos.pig-monkey.com/20090827_140514/"><img src="https://images.pig-monkey.com/20090827_140514/800.webp" srcset="https://images.pig-monkey.com/20090827_140514/400.webp 400w, https://images.pig-monkey.com/20090827_140514/800.webp 800w, https://images.pig-monkey.com/20090827_140514/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Urban EDC Level 3: Vehicle"></a>

@@ -4,4 +4,4 @@ Tags: micro, tea, books
 
 Living the dream.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52603611606/in/dateposted/" title="Coltrane, Miller, Pu-erh"><img src="https://live.staticflickr.com/65535/52603611606_5d296b332f_c.jpg" width="800" height="533" alt="Coltrane, Miller, Pu-erh"></a>
+<a href="https://photos.pig-monkey.com/20230102_181415/"><img src="https://images.pig-monkey.com/20230102_181415/800.webp" srcset="https://images.pig-monkey.com/20230102_181415/400.webp 400w, https://images.pig-monkey.com/20230102_181415/800.webp 800w, https://images.pig-monkey.com/20230102_181415/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Coltrane, Miller, Pu-erh"></a>

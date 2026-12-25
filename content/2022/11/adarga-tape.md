@@ -6,7 +6,7 @@ Often I find that the human-machine interface is an area where investments pay d
 
 Global Cycling Supply claims that their [Adarga Leather Handlebar Tape](https://www.adarga.net/) is "the finest leather handlebar tape on the planet." It is my first leather handlebar tape, so while I cannot compare it to other offerings, I can say that I have been extremely happy with it over the past 10 months. It is an improvement over the discontinued synthetic [Fizik](https://www.fizik.com/) tape I previously preferred.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52498720693/in/dateposted/" title="Adarga Leather Handlebar Tape"><img src="https://live.staticflickr.com/65535/52498720693_168ec7e1af_c.jpg" width="800" height="600" alt="Adarga Leather Handlebar Tape"></a>
+<a href="https://photos.pig-monkey.com/20221030_155125_v1/"><img src="https://images.pig-monkey.com/20221030_155125_v1/800.webp" srcset="https://images.pig-monkey.com/20221030_155125_v1/400.webp 400w, https://images.pig-monkey.com/20221030_155125_v1/800.webp 800w, https://images.pig-monkey.com/20221030_155125_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Adarga Leather Handlebar Tape"></a>
 
 The feel of the tape is very pleasant, both when riding with gloves and gloveless. It has held up well across all the seasons, on pavement and on dirt. It offers comfort, grip and purchase; whether conditions are hot, dry and dusty, or cool, grey and wet.
 
@@ -18,4 +18,4 @@ Global Cycling Supply is the side-hustle of the owner of [Law Tanning](https://l
 
 With synthetic bar tape, I find that after 10 months of use the tape is still perfectly functional but has signs of wear. The Adarga leather tape still looks like new. I expect it will provide many years of service.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52497680807/in/dateposted/" title="Break"><img src="https://live.staticflickr.com/65535/52497680807_049c58bde1_c.jpg" width="800" height="600" alt="Break"></a>
+<a href="https://photos.pig-monkey.com/20221112_133143_v1/"><img src="https://images.pig-monkey.com/20221112_133143_v1/800.webp" srcset="https://images.pig-monkey.com/20221112_133143_v1/400.webp 400w, https://images.pig-monkey.com/20221112_133143_v1/800.webp 800w, https://images.pig-monkey.com/20221112_133143_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Break"></a>

@@ -4,11 +4,11 @@ Modified: 2013-07-29
 Tags: micro, wilderness
 Slug: north-fork-sky
 
-I refer to this area as [a confluence of Wilderness](/2011/09/confluence-wilderness/). The [Wild Sky Wilderness](http://en.wikipedia.org/wiki/Wild_Sky_Wilderness), [Henry M. Jackson Wilderness](http://en.wikipedia.org/wiki/Henry_M._Jackson_Wilderness), and [Glacier Peak Wilderness](http://en.wikipedia.org/wiki/Glacier_Peak_Wilderness) all meet here. This trip was spent [on and around Cady Ridge](http://www.flickr.com/photos/pigmonkey/sets/72157634830835595), field testing the [Hill People Gear Ute](http://www.hillpeoplegear.com/Products/InDetail/UtePack/tabid/926/Default.aspx).
+I refer to this area as [a confluence of Wilderness](/2011/09/confluence-wilderness/). The [Wild Sky Wilderness](http://en.wikipedia.org/wiki/Wild_Sky_Wilderness), [Henry M. Jackson Wilderness](http://en.wikipedia.org/wiki/Henry_M._Jackson_Wilderness), and [Glacier Peak Wilderness](http://en.wikipedia.org/wiki/Glacier_Peak_Wilderness) all meet here. This trip was spent [on and around Cady Ridge](https://photos.pig-monkey.com/albums/cady-ridge-traverse/), field testing the [Hill People Gear Ute](http://www.hillpeoplegear.com/Products/InDetail/UtePack/tabid/926/Default.aspx).
 
-<a href="http://www.flickr.com/photos/pigmonkey/9388768624/" title="Toward Benchmark by Pig Monkey, on Flickr"><img src="http://farm4.staticflickr.com/3761/9388768624_851f88c41a_c.jpg" width="800" height="534" alt="Toward Benchmark"></a>
+<a href="https://photos.pig-monkey.com/20130727_151741_1/"><img src="https://images.pig-monkey.com/20130727_151741_1/800.webp" srcset="https://images.pig-monkey.com/20130727_151741_1/400.webp 400w, https://images.pig-monkey.com/20130727_151741_1/800.webp 800w, https://images.pig-monkey.com/20130727_151741_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Toward Benchmark"></a>
 
 <ul class="thumbs">
-<li><a href="http://www.flickr.com/photos/pigmonkey/9386000961/" title="West Cady Ridge by Pig Monkey, on Flickr"><img src="http://farm6.staticflickr.com/5526/9386000961_56533b3e50_n.jpg" width="320" height="213" alt="West Cady Ridge"></a></li>
-<li><a href="http://www.flickr.com/photos/pigmonkey/9386028939/" title="Mountain Valleys by Pig Monkey, on Flickr"><img src="http://farm3.staticflickr.com/2856/9386028939_7f6ec8f3f0_n.jpg" width="320" height="213" alt="Mountain Valleys"></a></li>
+<li><a href="https://photos.pig-monkey.com/20130727_155423_1/"><img src="https://images.pig-monkey.com/20130727_155423_1/400.webp" srcset="https://images.pig-monkey.com/20130727_155423_1/400.webp 400w, https://images.pig-monkey.com/20130727_155423_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="West Cady Ridge"></a></li>
+<li><a href="https://photos.pig-monkey.com/20130727_170512_1/"><img src="https://images.pig-monkey.com/20130727_170512_1/400.webp" srcset="https://images.pig-monkey.com/20130727_170512_1/400.webp 400w, https://images.pig-monkey.com/20130727_170512_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Mountain Valleys"></a></li>
 </ul>

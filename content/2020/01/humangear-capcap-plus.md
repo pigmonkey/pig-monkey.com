@@ -8,11 +8,11 @@ Recently I was made aware of a new model: the [humangear capCAP+](https://www.hu
 
 I like to live dangerously, so I bought the new model anyway. For a couple weeks now I've been using it on the same [Klean Kanteen Wide 27oz](https://www.kleankanteen.com/products/wide-mouth-water-bottle-27oz) bottle used in the previous review. Despite humangear's warning, I have had nary a drop leak out from the cap. I have tried to make the lid leak by filling the bottle and storing it on its side, and by balancing the bottle upside down on the cap, but no water has escaped.
 
-<a href="https://www.flickr.com/photos/pigmonkey/49382974997/in/dateposted/" title="humangear capCap+"><img src="https://live.staticflickr.com/65535/49382974997_f662528fe8_c.jpg" width="800" height="450" alt="humangear capCap+"></a>
+<a href="https://photos.pig-monkey.com/20200111_094946_1/"><img src="https://images.pig-monkey.com/20200111_094946_1/800.webp" srcset="https://images.pig-monkey.com/20200111_094946_1/400.webp 400w, https://images.pig-monkey.com/20200111_094946_1/800.webp 800w, https://images.pig-monkey.com/20200111_094946_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="humangear capCap+"></a>
 
 Other changes in the new model include redesigned grip cutouts, which I find to have made no practical change to the functionality of the cap, and a cap retention thing that I thought would be kind of a gimmick but is actually surprisingly useful. (I will point out that the full name of this feature is the "humangear capCAP+ CapKeeper". Someone at this brand hates English.)
 
-<a href="https://www.flickr.com/photos/pigmonkey/49382780706/in/dateposted/" title="humangear capCap+"><img src="https://live.staticflickr.com/65535/49382780706_87cb3aedbd_c.jpg" width="800" height="450" alt="humangear capCap+"></a>
+<a href="https://photos.pig-monkey.com/20200109_140634_1/"><img src="https://images.pig-monkey.com/20200109_140634_1/800.webp" srcset="https://images.pig-monkey.com/20200109_140634_1/400.webp 400w, https://images.pig-monkey.com/20200109_140634_1/800.webp 800w, https://images.pig-monkey.com/20200109_140634_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="humangear capCap+"></a>
 
 The new model weighs 56 grams (2 oz), which is 20 grams (0.7 oz) more than the original capCAP.
 

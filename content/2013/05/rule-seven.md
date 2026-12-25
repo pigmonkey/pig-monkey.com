@@ -6,4 +6,4 @@ Slug: rule-seven
 
 Six hours, 85 miles, two [very sharp lines](http://www.velominati.com/the-rules/#7).
 
-<a href="http://www.flickr.com/photos/pigmonkey/8716649748/" title="To Index by Pig Monkey, on Flickr"><img src="https://farm8.staticflickr.com/7337/8716649748_d66587bfa9_c.jpg" width="800" height="534" alt="To Index"></a>
+<a href="https://photos.pig-monkey.com/20130505_131412/"><img src="https://images.pig-monkey.com/20130505_131412/800.webp" srcset="https://images.pig-monkey.com/20130505_131412/400.webp 400w, https://images.pig-monkey.com/20130505_131412/800.webp 800w, https://images.pig-monkey.com/20130505_131412/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="To Index"></a>

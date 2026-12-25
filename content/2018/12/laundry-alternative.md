@@ -10,7 +10,7 @@ I also find the smaller capacity of the Wonder Wash to be useful when washing wa
 
 My apartment has an electric washer and dryer in the building, but not in my unit. I use it maybe once every 3 months, when I've neglected laundry and have enough dirty things that I would need 3+ loads of the Wonder Wash to clean it. If I had an electric washer and dryer in the unit I think I would still favor the Wonder Wash.
 
-<a href="https://www.flickr.com/photos/pigmonkey/46295236912/in/dateposted/" title="Laundry Alternative Wonder Wash"><img src="https://farm5.staticflickr.com/4885/46295236912_e25a7407e9_c.jpg" width="800" height="450" alt="Laundry Alternative Wonder Wash"></a>
+<a href="https://photos.pig-monkey.com/20181216_141448_1/"><img src="https://images.pig-monkey.com/20181216_141448_1/800.webp" srcset="https://images.pig-monkey.com/20181216_141448_1/400.webp 400w, https://images.pig-monkey.com/20181216_141448_1/800.webp 800w, https://images.pig-monkey.com/20181216_141448_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Laundry Alternative Wonder Wash"></a>
 
 ## Use
 
@@ -24,7 +24,7 @@ The process of using the Wonder Wash is pretty simple.
 
 The washing and rinsing part of the process take at most 4 minutes. The most time consuming part is filling the machine with water.
 
-<a href="https://www.flickr.com/photos/pigmonkey/45433126215/in/dateposted/" title="Laundry Alternative Wonder Wash"><img src="https://farm5.staticflickr.com/4840/45433126215_cfae12809f_c.jpg" width="800" height="450" alt="Laundry Alternative Wonder Wash"></a>
+<a href="https://photos.pig-monkey.com/20181216_141302_1/"><img src="https://images.pig-monkey.com/20181216_141302_1/800.webp" srcset="https://images.pig-monkey.com/20181216_141302_1/400.webp 400w, https://images.pig-monkey.com/20181216_141302_1/800.webp 800w, https://images.pig-monkey.com/20181216_141302_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Laundry Alternative Wonder Wash"></a>
 
 
 ## Soap
@@ -40,7 +40,7 @@ For the rinse cycle I'll add about two tablespoons of distilled white vinegar, w
 
 Without an additional tool, any time saved by using the Wonder Wash instead of an electric washing machine will be lost after all the wringing required. Laundry removed from the Wonder Wash and placed directly on a drying rack will take days to dry. If electricity is available, the best solution to this is an electric spin dryer. Mine is a discontinued model made by the Laundry Alternative, but [they have other models available](https://laundry-alternative.com/collections/drying). These dryers are simply steel drums that spin the clothes really fast to remove the water. It's similar to the final cycle of an electric washing machine, except they spin much faster (around 1800 RPM). No heat is involved, so they do not shorten the service life of your clothing like a normal heat dryer.
 
-<a href="https://www.flickr.com/photos/pigmonkey/45433124755/in/dateposted/" title="Laundry Alternative Electric Spin Dryer"><img src="https://farm5.staticflickr.com/4911/45433124755_e19a514540_c.jpg" width="800" height="450" alt="Laundry Alternative Electric Spin Dryer"></a>
+<a href="https://photos.pig-monkey.com/20181216_143613_1/"><img src="https://images.pig-monkey.com/20181216_143613_1/800.webp" srcset="https://images.pig-monkey.com/20181216_143613_1/400.webp 400w, https://images.pig-monkey.com/20181216_143613_1/800.webp 800w, https://images.pig-monkey.com/20181216_143613_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Laundry Alternative Electric Spin Dryer"></a>
 
 I run the spin dryer until water stops coming out the drain spout, which tends to be around 90-120 seconds. After this cycle, clothing is still damp, but it is impossible to wring any moisture out of it. Something light and quick drying like a Merino wool t-shirt could be worn immediately and dried out with body heat in maybe half an hour, but I move everything from the spin dryer to a [drying rack](https://www.lehmans.com/product/premium-floor-clothes-dryers-large/). Anything I wash will dry on the rack within a couple hours. I usually end up doing laundry at night and leaving it on the rack overnight.
 

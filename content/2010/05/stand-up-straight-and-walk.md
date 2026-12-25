@@ -8,4 +8,4 @@ Slug: stand-up-straight-and-walk
 
 -Edward Abbey, Desert Solitaire</blockquote>
 
-<a href="http://www.flickr.com/photos/pigmonkey/3400160401/" title="Walking by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3595/3400160401_6660027f08.jpg" width="500" height="375" alt="Walking" /></a>
+<a href="https://photos.pig-monkey.com/20090327_142453/"><img src="https://images.pig-monkey.com/20090327_142453/800.webp" srcset="https://images.pig-monkey.com/20090327_142453/400.webp 400w, https://images.pig-monkey.com/20090327_142453/800.webp 800w, https://images.pig-monkey.com/20090327_142453/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Walking"></a>

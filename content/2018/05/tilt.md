@@ -8,13 +8,13 @@ The HUGE can be made even more comfortable by tilting it. This elevates the ball
 
 When the feet arrived I attached them with [hook and loop squares](https://www.amazon.com/Velcro-Sticky-Back-Square-Fasteners-Strips/dp/B071Z1Z1YX/) so that I could expriment with different positions and take them off if I didn't like them. The position that I've settled on provides a comfortable angle, and the trackball still remains stable during use. I think it's a great improvement. If you own a HUGE, it's worth picking up a couple feet to elevate your ball.
 
-<a href="https://www.flickr.com/photos/pigmonkey/27159972667/in/dateposted/" title="Battle Station"><img src="https://farm1.staticflickr.com/943/27159972667_cca9edfbdd_c.jpg" width="800" height="450" alt="Battle Station"></a>
+<a href="https://photos.pig-monkey.com/20180510_144419_1/"><img src="https://images.pig-monkey.com/20180510_144419_1/800.webp" srcset="https://images.pig-monkey.com/20180510_144419_1/400.webp 400w, https://images.pig-monkey.com/20180510_144419_1/800.webp 800w, https://images.pig-monkey.com/20180510_144419_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Battle Station"></a>
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/27159969827/in/dateposted/" title="Feet Placement"><img src="https://farm1.staticflickr.com/947/27159969827_9f0779f612_n.jpg" width="320" height="180" alt="Feet Placement"></a>
+        <a href="https://photos.pig-monkey.com/20180510_144430_1/"><img src="https://images.pig-monkey.com/20180510_144430_1/400.webp" srcset="https://images.pig-monkey.com/20180510_144430_1/400.webp 400w, https://images.pig-monkey.com/20180510_144430_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="Feet Placement"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/28157004818/in/dateposted/" title="Tilted HUGE"><img src="https://farm1.staticflickr.com/982/28157004818_6dc6f29b8d_n.jpg" width="320" height="180" alt="Tilted HUGE"></a>
+        <a href="https://photos.pig-monkey.com/20180510_144528_1/"><img src="https://images.pig-monkey.com/20180510_144528_1/400.webp" srcset="https://images.pig-monkey.com/20180510_144528_1/400.webp 400w, https://images.pig-monkey.com/20180510_144528_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="Tilted HUGE"></a>
     </li>
 </ul>

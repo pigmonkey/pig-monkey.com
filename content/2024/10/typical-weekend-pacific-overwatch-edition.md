@@ -6,6 +6,6 @@ Tags: bicycle, tea
 2. Brew premium oolong.
 3. Engage in staring contest with the Pacific.
 
-    <a href="https://www.flickr.com/photos/pigmonkey/54081998868/in/dateposted/" title="The Pig Monkey in His Natural Habitat"><img src="https://live.staticflickr.com/65535/54081998868_8f57538196_c.jpg" width="800" height="533" alt="The Pig Monkey in His Natural Habitat"/></a>
+    <a href="https://photos.pig-monkey.com/20241020_141031/"><img src="https://images.pig-monkey.com/20241020_141031/800.webp" srcset="https://images.pig-monkey.com/20241020_141031/400.webp 400w, https://images.pig-monkey.com/20241020_141031/800.webp 800w, https://images.pig-monkey.com/20241020_141031/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="The Pig Monkey in His Natural Habitat"></a>
 
 4. There is no step 4.

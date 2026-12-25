@@ -6,4 +6,4 @@ tags: quote, books, influencer
 
 J. K. Huysmans, [Against Nature (À rebours)](https://en.wikipedia.org/wiki/À_rebours), translated by Robert Baldick
 
-<a href="https://www.flickr.com/photos/pigmonkey/54791742377/in/dateposted/" title="Luncheon with Huysmans"><img src="https://live.staticflickr.com/65535/54791742377_1083ba55cd_c.jpg" width="800" height="600" alt="Luncheon with Huysmans"/></a>
+<a href="https://photos.pig-monkey.com/20250916_133407/"><img src="https://images.pig-monkey.com/20250916_133407/800.webp" srcset="https://images.pig-monkey.com/20250916_133407/400.webp 400w, https://images.pig-monkey.com/20250916_133407/800.webp 800w, https://images.pig-monkey.com/20250916_133407/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Luncheon with Huysmans"></a>

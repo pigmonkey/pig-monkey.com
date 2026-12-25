@@ -18,4 +18,4 @@ From the 21st of June till the 1st of July, I walked, taking a day off in Pamplo
 
 I continue my pilgrimage elsewhere.
 
-<a href="http://flickr.com/photos/pigmonkey/sets/72157606125091312/" title="IMG_1716 by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2199/2661192273_8d6382e266.jpg" width="500" height="375" alt="IMG_1716" /></a>
+<a href="https://photos.pig-monkey.com/albums/camino-de-santiago/"><img src="https://images.pig-monkey.com/20080625_222913/800.webp" srcset="https://images.pig-monkey.com/20080625_222913/400.webp 400w, https://images.pig-monkey.com/20080625_222913/800.webp 800w, https://images.pig-monkey.com/20080625_222913/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="IMG_1716"></a>

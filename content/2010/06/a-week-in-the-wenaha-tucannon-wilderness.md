@@ -18,15 +18,15 @@ Sunday morning I awoke to a light sprinkle. No matter. I thought it'd be good to
 
 That proved a good choice. Just as I was finishing my noodles the rain stopped. I took advantage of the lull to quickly break camp and get on my way. Most of the day's walk was along high meadows that should have provided good views to either side, but everything was covered in cloud and I was unable to see more than a hundred feet or so in any direction for all the mist.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691910764/" title="Misty Meadow by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4049/4691910764_252c037689.jpg" width="500" height="375" alt="Misty Meadow" /></a>
+<a href="https://photos.pig-monkey.com/20100606_105408/"><img src="https://images.pig-monkey.com/20100606_105408/800.webp" srcset="https://images.pig-monkey.com/20100606_105408/400.webp 400w, https://images.pig-monkey.com/20100606_105408/800.webp 800w, https://images.pig-monkey.com/20100606_105408/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Misty Meadow"></a>
 
 Occasional small breaks in the cloud provided a hint of the country I was traveling through and I did manage to spot a herd of seven elk having breakfast further down the meadow.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691907486/" title="Meadow on a Cloudy Day by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4018/4691907486_bf7329b093.jpg" width="500" height="375" alt="Meadow on a Cloudy Day" /></a>
+<a href="https://photos.pig-monkey.com/20100606_103217/"><img src="https://images.pig-monkey.com/20100606_103217/800.webp" srcset="https://images.pig-monkey.com/20100606_103217/400.webp 400w, https://images.pig-monkey.com/20100606_103217/800.webp 800w, https://images.pig-monkey.com/20100606_103217/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Meadow on a Cloudy Day"></a>
 
 The trail was gaining elevation and started to enter a few trees. Snow covered the ground. It was only a few inches deep and pretty crusty so I didn't sink in, but it obscured the trail. I was looking around trying to decide where the trail might have gone when I spotted a pair of really big bear tracks. "Aha," I thought. "Those are heading in the right direction. I'll follow them." The tracks led on through the trees and I followed (hoping not to meet the fellow who left the tracks). Eventually the tracks led out of the trees and deposited me on the trail at exactly where I wanted to be: the aptly named Bear Wallow Spring.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691913384/" title="Bear Wallow Spring by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1283/4691913384_3cf67ed94a.jpg" width="500" height="375" alt="Bear Wallow Spring" /></a>
+<a href="https://photos.pig-monkey.com/20100606_120301/"><img src="https://images.pig-monkey.com/20100606_120301/800.webp" srcset="https://images.pig-monkey.com/20100606_120301/400.webp 400w, https://images.pig-monkey.com/20100606_120301/800.webp 800w, https://images.pig-monkey.com/20100606_120301/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Bear Wallow Spring"></a>
 
 From then on whenever I lost the trail in the snow I would just follow the tracks of bear or elk. They always seem to know where they're going and tend to take the most efficient route to get there.
 
@@ -34,7 +34,7 @@ The trail continued east along the ridge, with a steep drop-off on the south sid
 
 As I slowly (very slowly) lost elevation I began to get underneath the clouds and started to see a bit more of the country. Lots of canyons all around, and somewhere down there to the south the <a href="http://en.wikipedia.org/wiki/Wenaha_River">Wenaha River</a>. Oregon Trail country. (Briefly, I relived childhood fears of <a href="http://knowyourmeme.com/memes/you-have-died-of-dysentery">dying of dysentery</a>.)
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691917960/" title="View South of Diamond Spring by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4002/4691917960_bb44b5e912.jpg" width="500" height="375" alt="View South of Diamond Spring" /></a>
+<a href="https://photos.pig-monkey.com/20100606_153606/"><img src="https://images.pig-monkey.com/20100606_153606/800.webp" srcset="https://images.pig-monkey.com/20100606_153606/400.webp 400w, https://images.pig-monkey.com/20100606_153606/800.webp 800w, https://images.pig-monkey.com/20100606_153606/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="View South of Diamond Spring"></a>
 
 At one point I misplaced my foot and starting to slide down the slope to my right. Throwing out my left hand I was able to stop myself but scraped up the palm of my hand in the process. Right where I fell was a patch of yarrow, which I grabbed and put on my palm as a poultice. After walking for another half hour or so I found a good spot to stop and properly clean and bandage the wound.
 
@@ -42,7 +42,7 @@ Continuing on, the trail finally finished its descent into the canyon and met up
 
 Another few miles down the trail and I finally arrived at the confluence of Melton Creek and Crooked Creek, where I intended to camp. After filling up my water supply and cleaning the pot from dinner, I pitched my tarp and crawled right in. It was a little after 9PM. I had walked around 17 miles that day.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691292189/" title="Camp by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1307/4691292189_969675bab1.jpg" width="500" height="375" alt="Camp" /></a>
+<a href="https://photos.pig-monkey.com/20100607_101812/"><img src="https://images.pig-monkey.com/20100607_101812/800.webp" srcset="https://images.pig-monkey.com/20100607_101812/400.webp 400w, https://images.pig-monkey.com/20100607_101812/800.webp 800w, https://images.pig-monkey.com/20100607_101812/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Camp"></a>
 
 Monday morning it was raining. It was to be a short day -- I had only about 7 miles to go -- so I decided I would wait it out. The rain fell for a good while as I killed time in the tarp.
 
@@ -54,19 +54,19 @@ When I got to it, First Creek proved to be a bit deeper and very fast moving. Ha
 
 The creek was waist deep. I made it across with no more trouble than frozen privates -- which was trouble enough -- but the creek also proved to be the boundary between winter and summer. Just as I got to the other side the sun popped out and the temperatures were soon in the mid-70F degrees. A bit downstream from the crossing was an old cabin and horse corral. I headed over there to cook up a brunch and dry out in the sun.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691298963/" title="Crooked Creek Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4016/4691298963_603aedc06e.jpg" width="500" height="375" alt="Crooked Creek Canyon" /></a>
+<a href="https://photos.pig-monkey.com/20100607_154601/"><img src="https://images.pig-monkey.com/20100607_154601/800.webp" srcset="https://images.pig-monkey.com/20100607_154601/400.webp 400w, https://images.pig-monkey.com/20100607_154601/800.webp 800w, https://images.pig-monkey.com/20100607_154601/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Crooked Creek Canyon"></a>
 
 Back on the trail, the bush got really thick as I headed south down the side of Crooked Creek. I might as well have been bushwhacking, but the sun was out and there wasn't a cloud in the sky so it didn't much matter. A mile or so down the "trail" I ran into a mule train. They had just packed in an <a href="http://www.thesca.org/">SCA</a> crew down at the Oregon border who would be spending the summer working on this trail. Good luck! In a couple weeks it'll be getting way to hot for me down in that canyon, but I'm glad that somebody will be working the trail. The guy at the head of the mule train seemed impressed when I told him my route -- more so because I was solo. "That's quite a walk!" he said. Before I had gotten on the trail, I was in the town of <a href="http://en.wikipedia.org/wiki/Pomeroy,_Washington">Pomeroy</a> where I ran into a couple locals. They described the Wilderness as "bumfuck nowhere" and tried to discourage me from going in by myself. Apparently people who live in the region don't venture into the Wenaha-Tucannon very often. Seems strange to me.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691304385/" title="Crooked Creek Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4027/4691304385_a79e64cbef.jpg" width="500" height="375" alt="Crooked Creek Canyon" /></a>
+<a href="https://photos.pig-monkey.com/20100607_154614/"><img src="https://images.pig-monkey.com/20100607_154614/800.webp" srcset="https://images.pig-monkey.com/20100607_154614/400.webp 400w, https://images.pig-monkey.com/20100607_154614/800.webp 800w, https://images.pig-monkey.com/20100607_154614/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Crooked Creek Canyon"></a>
 
 Soon after passing the mules I reached the Oregon border. Just off in the trees I found the trail crew having lunch. I headed over to say hello and swap stories about the SCA. Since this was their very first day, they were all still looking pretty neat and clean. One of the girls even had makeup on! I imagine they'll look a bit different come August. Anyway, I wished them good luck and continued on my way, soon reaching the point where Melton Creek drains into the Wenaha River. Here, my route turned west and headed upstream along the river.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691311907/" title="Wenaha River by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4017/4691311907_96f15855aa.jpg" width="500" height="375" alt="Wenaha River" /></a>
+<a href="https://photos.pig-monkey.com/20100607_161750/"><img src="https://images.pig-monkey.com/20100607_161750/800.webp" srcset="https://images.pig-monkey.com/20100607_161750/400.webp 400w, https://images.pig-monkey.com/20100607_161750/800.webp 800w, https://images.pig-monkey.com/20100607_161750/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Wenaha River"></a>
 
 The Wenaha River and its canyon really are beautiful. It's not the sort of area I associate with the Northwest, instead seeming like it belongs somewhere in Montana. At this point the day had warmed up till it was somewhere around 80F which seemed to please the two rattlesnakes I found hanging out in the middle of the trail.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691945876/" title="Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4060/4691945876_c71347df1d.jpg" width="500" height="375" alt="Wenaha River Canyon" /></a>
+<a href="https://photos.pig-monkey.com/20100607_161808/"><img src="https://images.pig-monkey.com/20100607_161808/800.webp" srcset="https://images.pig-monkey.com/20100607_161808/400.webp 400w, https://images.pig-monkey.com/20100607_161808/800.webp 800w, https://images.pig-monkey.com/20100607_161808/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Wenaha River Canyon"></a>
 
 I reached Fairview Bar just after 5PM and, after dropping my pack, stripped down and jumped in the river. It wasn't any warmer than the ball-freezing First Creek, but was refreshing after the hot hike. After getting out of the Wenaha I threw up the tarp and collected water while drying off in the sun. I dressed as the sun began to sink below the canyon wall. Then, laying my pad out on the ground, I had a good sit. It lasted about 3 hours. During that time I cooked up dinner and paid a little attention to my feet, which were hurting due to the new footwear I was trying out.
 
@@ -74,31 +74,31 @@ While I was digging in my food bag for dinner I came across the chocolate bar I 
 
 The next day I woke determined not to lounge around in bed that morning, but to get an early start on the day. I had a long and steep climb north out of the canyon ahead of me and wanted to get most of it done before the sun started beating down. Quickly breaking camp, I threw on my pack and started heading uphill just past 6AM. Sunrise in the Wenaha is a wonderful time. Undoubtedly, that leg of the trip had the best scenery.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691954176/" title="Sunrise Atop the Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1306/4691954176_e075551d27.jpg" width="500" height="375" alt="Sunrise Atop the Wenaha River Canyon" /></a>
+<a href="https://photos.pig-monkey.com/20100608_070427/"><img src="https://images.pig-monkey.com/20100608_070427/800.webp" srcset="https://images.pig-monkey.com/20100608_070427/400.webp 400w, https://images.pig-monkey.com/20100608_070427/800.webp 800w, https://images.pig-monkey.com/20100608_070427/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sunrise Atop the Wenaha River Canyon"></a>
 
 <ul class="thumbs">
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4691949768/" title="Sunrise Atop the Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4039/4691949768_37fea6c64d_m.jpg" width="240" height="180" alt="Sunrise Atop the Wenaha River Canyon" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4691320313/" title="Sunrise Atop the Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4067/4691320313_f9b2d114aa_m.jpg" width="240" height="180" alt="Sunrise Atop the Wenaha River Canyon" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4691955590/" title="Sunrise Atop the Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4072/4691955590_0b458ca5c2_m.jpg" width="240" height="180" alt="Sunrise Atop the Wenaha River Canyon" /></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100608_070158/"><img src="https://images.pig-monkey.com/20100608_070158/400.webp" srcset="https://images.pig-monkey.com/20100608_070158/400.webp 400w, https://images.pig-monkey.com/20100608_070158/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Sunrise Atop the Wenaha River Canyon"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100608_070422/"><img src="https://images.pig-monkey.com/20100608_070422/400.webp" srcset="https://images.pig-monkey.com/20100608_070422/400.webp 400w, https://images.pig-monkey.com/20100608_070422/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Sunrise Atop the Wenaha River Canyon"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100608_070906/"><img src="https://images.pig-monkey.com/20100608_070906/400.webp" srcset="https://images.pig-monkey.com/20100608_070906/400.webp 400w, https://images.pig-monkey.com/20100608_070906/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Sunrise Atop the Wenaha River Canyon"></a></li>
 </ul>
 
  Around 7:30AM I reached the trees and stopped to cook breakfast at the base of an old pine. I spotted two ospreys flying over head.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691951650/" title="Sunrise Atop the Wenaha River Canyon by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1285/4691951650_d6108a7a07.jpg" width="500" height="375" alt="Sunrise Atop the Wenaha River Canyon" /></a>
+<a href="https://photos.pig-monkey.com/20100608_070210/"><img src="https://images.pig-monkey.com/20100608_070210/800.webp" srcset="https://images.pig-monkey.com/20100608_070210/400.webp 400w, https://images.pig-monkey.com/20100608_070210/800.webp 800w, https://images.pig-monkey.com/20100608_070210/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sunrise Atop the Wenaha River Canyon"></a>
 
 After that, my hike was through forest. Soon I was back in Washington. I lost the trail a couple times and stumbled upon another hunting camp, but found my way up out of the trees without much trouble.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691965498/" title="Hunter's Camp by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4059/4691965498_d63cb94462.jpg" width="500" height="375" alt="Hunter's Camp" /></a>
+<a href="https://photos.pig-monkey.com/20100608_090547/"><img src="https://images.pig-monkey.com/20100608_090547/800.webp" srcset="https://images.pig-monkey.com/20100608_090547/400.webp 400w, https://images.pig-monkey.com/20100608_090547/800.webp 800w, https://images.pig-monkey.com/20100608_090547/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Hunter's Camp"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4692092906/" title="Smooth Ridge Forest by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4066/4692092906_8829021124.jpg" width="500" height="375" alt="Smooth Ridge Forest" /></a>
+<a href="https://photos.pig-monkey.com/20100608_113139/"><img src="https://images.pig-monkey.com/20100608_113139/800.webp" srcset="https://images.pig-monkey.com/20100608_113139/400.webp 400w, https://images.pig-monkey.com/20100608_113139/800.webp 800w, https://images.pig-monkey.com/20100608_113139/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Smooth Ridge Forest"></a>
 
 There are some great grassy ridges up there around Moore Flat and Smooth Ridge that demand one to at least have a sit on them, if not take a nap. I did a bit of both.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691450411/" title="Pack Below Smooth Ridge by Pig Monkey, on Flickr"><img src="http://farm2.static.flickr.com/1300/4691450411_a7877a2a47.jpg" width="500" height="375" alt="Pack Below Smooth Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100608_093920/"><img src="https://images.pig-monkey.com/20100608_093920/800.webp" srcset="https://images.pig-monkey.com/20100608_093920/400.webp 400w, https://images.pig-monkey.com/20100608_093920/800.webp 800w, https://images.pig-monkey.com/20100608_093920/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Pack Below Smooth Ridge"></a>
 
 Soon I reached the top of Weller Butte and the highest point of elevation for the day. Lodgepole Spring, where I planned to spend the night, was just another few miles north of that.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4691466761/" title="Rainbow at Smooth Ridge by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4048/4691466761_512d99914e.jpg" width="500" height="375" alt="Rainbow at Smooth Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100608_131537/"><img src="https://images.pig-monkey.com/20100608_131537/800.webp" srcset="https://images.pig-monkey.com/20100608_131537/400.webp 400w, https://images.pig-monkey.com/20100608_131537/800.webp 800w, https://images.pig-monkey.com/20100608_131537/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Rainbow at Smooth Ridge"></a>
 
 Lodgepole Spring was a bit disappointing when I got there. It was fairly muddy and finding a good spot to put the tarp was difficult. Despite the day's perfect weather, some clouds had started to move in and it was looking like rain. Eventually I found a spot a bit above the spring that was sort of flat and had a few trees around it to help protect from any wind. Most of an Elk skeleton lay beside it.
 
@@ -114,7 +114,7 @@ Originally my plan had been to spend the night at Dunlap Spring again and then h
 
 I reached the trees myself soon thereafter. Just as I left the meadow the hail stopped and the storm passed on further east. The clouds hung around and only allowed a few sun breaks the rest of the afternoon, but I was able to dry out. I continued down the trail to just a bit northeast of the trailhead and found a good spot to camp for the night. That evening the sky cleared and I was allowed a view of the awe-some golden sunset in the Tucannon Canyon.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157624129853331/">More photos on Flickr</a>
+<a href="https://photos.pig-monkey.com/albums/wenaha-tucannon-wilderness-loop/">More photos on my photo site</a>
 
 
 

@@ -4,7 +4,7 @@ Tags: gear, eyewear, edc
 
 I use an [Ultralite Sacks Trail Wallet](https://ultralitesacks.com/collections/all-products-kits/products/ultralight-minimalist-trail-wallet) to carry a few items that support my [Rudy Project Rydon eyewear](/2016/08/rudy/). I have six or eight of these simple cuben fiber zippered pouches floating around for different uses, either from Ultralite Sacks or [Zpacks](https://zpacks.com/products/wallet-zip-pouch).
 
-<a href="https://www.flickr.com/photos/pigmonkey/51412129053/in/dateposted/" title="Optical Support Kit"><img src="https://live.staticflickr.com/65535/51412129053_4053d15c56_c.jpg" width="800" height="533" alt="Optical Support Kit"></a>
+<a href="https://photos.pig-monkey.com/20210829_203809/"><img src="https://images.pig-monkey.com/20210829_203809/800.webp" srcset="https://images.pig-monkey.com/20210829_203809/400.webp 400w, https://images.pig-monkey.com/20210829_203809/800.webp 800w, https://images.pig-monkey.com/20210829_203809/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Optical Support Kit"></a>
 
 I've [previously mentioned my infatuation with the ImpactX2 Photochromic Laser Red lenses](/2018/11/laser-red/). These remain my lense of choice 99% of the time. But sometimes I want a polarized lens (such as when on water), or one with lower light transmission (such as when the sun is low during the equinox), or one with higher contrast (such as when on snow), or one that is not photochromic (such as when in an enclosed vehicle for an extended period of time). All of these conditions are satisfied by the Polar3FX brown lenses. I carry these in the wallet inside of the small microfiber lens pouch that Rudy provides.
 
@@ -18,4 +18,4 @@ The wallet can fit [a 5ml spray bottle](https://www.litesmith.com/mini-spray-bot
 
 As you may have gathered, one of my pet peeves is dirty optics. I want to protect my corneas from UV radiation and impact, but I also want vision that is high definition and high fidelity. The Rydons, coupled with this small and lightweight kit, support that objective.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51411882946/in/dateposted/" title="Optical Support Kit"><img src="https://live.staticflickr.com/65535/51411882946_b2568bb2e3_c.jpg" width="800" height="533" alt="Optical Support Kit"></a>
+<a href="https://photos.pig-monkey.com/20210829_204240/"><img src="https://images.pig-monkey.com/20210829_204240/800.webp" srcset="https://images.pig-monkey.com/20210829_204240/400.webp 400w, https://images.pig-monkey.com/20210829_204240/800.webp 800w, https://images.pig-monkey.com/20210829_204240/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Optical Support Kit"></a>

@@ -10,7 +10,7 @@ It's an nice little neck knife -- though I don't often carry it that way. I tend
 
 For when I do carry it around the neck, I replaced the chain with gutted paracord and wrapped the handle <a href="http://www.phlaunt.com/atwoodknives/16570807.php">Atwood style</a> (also with gutted paracord) to reduce the amount of cold metal touching my skin.
 
-<a href="http://www.flickr.com/photos/pigmonkey/1866399637/" title="Photo Sharing"><img src="http://farm3.static.flickr.com/2154/1866399637_02a52c35f8.jpg" width="500" height="375" alt="Unsheathed" /></a>
+<a href="https://photos.pig-monkey.com/20070401_171448/"><img src="https://images.pig-monkey.com/20070401_171448/800.webp" srcset="https://images.pig-monkey.com/20070401_171448/400.webp 400w, https://images.pig-monkey.com/20070401_171448/800.webp 800w, https://images.pig-monkey.com/20070401_171448/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Unsheathed"></a>
 
 The Kydex sheath is a tight fit. It takes a few wiggles to get the knife loose, and the blade often comes out with black specs cut from the inside of the sheath. (At least you can be assured the knife isn't going to fall out and impale you in the toe.)
 

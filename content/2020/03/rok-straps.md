@@ -4,16 +4,16 @@ Tags: gear, bicycle, review, bondage
 
 [ROK Straps](https://rokstraps.com/) are superior bungie cords. They are designed to be safe and long lasting during prolonged outdoor use. Each end of the strap consists of a sewn loop, allowing it to be securely fastened to a wide variety of frameworks without concern for scratching or marring the surface, or for a hook coming released under tension and [finding its way into an eyeball](https://www.webmd.com/eye-health/news/20000502/bungee-cords-eye-injury). Cargo secured by the ROK Strap is easily accessed via the side-release buckle. Most of the ROK Strap is simple webbing, adjustable thanks to the buckle. One side of the ROK Strap has a short segment of a durable natural rubber, giving the strap some elasticity, but not enough that unintended recoil will likely result in the strap [finding its way into an eyeball](https://pubmed.ncbi.nlm.nih.gov/9467466-bungee-cord-associated-ocular-injuries/). The rubber is contained in a polyester braid for UV protection and additional durability.
 
-<a href="https://www.flickr.com/photos/pigmonkey/49606428732/in/dateposted/" title="ROK Strap: Models"><img src="https://live.staticflickr.com/65535/49606428732_2fa34e4e44_c.jpg" width="800" height="450" alt="ROK Strap: Models"></a>
+<a href="https://photos.pig-monkey.com/20200301_123911_1/"><img src="https://images.pig-monkey.com/20200301_123911_1/800.webp" srcset="https://images.pig-monkey.com/20200301_123911_1/400.webp 400w, https://images.pig-monkey.com/20200301_123911_1/800.webp 800w, https://images.pig-monkey.com/20200301_123911_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="ROK Strap: Models"></a>
 
 For securing cargo to a bike rack, my preferred model is the Pack Strap. These expand from 12" to 42" inches. They are 5/8" wide and are rated to carry up to 55 lbs. I find this is the right size for most cargo and have used it to transport: sleeping pads, folding chairs, toilet paper restocks, a year's supply of paper towels, pizza, and takeout yakisoba.
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/49606178491/in/dateposted/" title="ROK Straps: Toilet Paper Transport"><img src="https://live.staticflickr.com/65535/49606178491_9efffd2122_n.jpg" width="320" height="180" alt="ROK Straps: Toilet Paper Transport"></a>
+        <a href="https://photos.pig-monkey.com/20191103_172240_1/"><img src="https://images.pig-monkey.com/20191103_172240_1/400.webp" srcset="https://images.pig-monkey.com/20191103_172240_1/400.webp 400w, https://images.pig-monkey.com/20191103_172240_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="ROK Straps: Toilet Paper Transport"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/49605671428/in/dateposted/" title="ROK Straps: Yakisoba Transport"><img src="https://live.staticflickr.com/65535/49605671428_6ebb62eaed_n.jpg" width="320" height="180" alt="ROK Straps: Yakisoba Transport"></a>
+        <a href="https://photos.pig-monkey.com/20200109_131612_1/"><img src="https://images.pig-monkey.com/20200109_131612_1/400.webp" srcset="https://images.pig-monkey.com/20200109_131612_1/400.webp 400w, https://images.pig-monkey.com/20200109_131612_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="ROK Straps: Yakisoba Transport"></a>
     </li>
 </ul>
 
@@ -25,6 +25,6 @@ The above measurements are of the ROK Straps when the rubber is at rest. When un
 
 The loose ends of the ROK Straps can be secured using either [VELCRO One-Wrap](https://www.velcro.com/products/ties-and-straps/900604__one-wrap-rolls/) or [ITW Web Dominators](http://na.itwnexus.com/content/web-dominator).
 
-<a href="https://www.flickr.com/photos/pigmonkey/49606179321/in/dateposted/" title="ROK Straps: One-Wrap"><img src="https://live.staticflickr.com/65535/49606179321_3917be06b2_c.jpg" width="800" height="450" alt="ROK Straps: One-Wrap"></a>
+<a href="https://photos.pig-monkey.com/20191027_143635_1/"><img src="https://images.pig-monkey.com/20191027_143635_1/800.webp" srcset="https://images.pig-monkey.com/20191027_143635_1/400.webp 400w, https://images.pig-monkey.com/20191027_143635_1/800.webp 800w, https://images.pig-monkey.com/20191027_143635_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="ROK Straps: One-Wrap"></a>
 
-<a href="https://www.flickr.com/photos/pigmonkey/49606430062/in/dateposted/" title="ROK Straps: Web Dominators"><img src="https://live.staticflickr.com/65535/49606430062_3a8d9d5b9a_c.jpg" width="800" height="450" alt="ROK Straps: Web Dominators"></a>
+<a href="https://photos.pig-monkey.com/20200229_141111_1/"><img src="https://images.pig-monkey.com/20200229_141111_1/800.webp" srcset="https://images.pig-monkey.com/20200229_141111_1/400.webp 400w, https://images.pig-monkey.com/20200229_141111_1/800.webp 800w, https://images.pig-monkey.com/20200229_141111_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="ROK Straps: Web Dominators"></a>

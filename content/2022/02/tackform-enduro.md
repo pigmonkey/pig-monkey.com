@@ -6,16 +6,16 @@ When I purchased my first smart phone in 2013, I was motivated primarily by the 
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/51897193640/in/dateposted/" title="Aduro U-Grip Plus Universal Bike Mount: Failure"><img src="https://live.staticflickr.com/65535/51897193640_970675f633_n.jpg" width="320" height="240" alt="Aduro U-Grip Plus Universal Bike Mount: Failure"></a>
+        <a href="https://photos.pig-monkey.com/20220213_130259/"><img src="https://images.pig-monkey.com/20220213_130259/400.webp" srcset="https://images.pig-monkey.com/20220213_130259/400.webp 400w, https://images.pig-monkey.com/20220213_130259/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Aduro U-Grip Plus Universal Bike Mount: Failure"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/51896542061/in/dateposted/" title="Aduro U-Grip Plus Universal Bike Mount"><img src="https://live.staticflickr.com/65535/51896542061_6159a9f7c6_n.jpg" width="320" height="240" alt="Aduro U-Grip Plus Universal Bike Mount"></a>
+        <a href="https://photos.pig-monkey.com/20220213_130235/"><img src="https://images.pig-monkey.com/20220213_130235/400.webp" srcset="https://images.pig-monkey.com/20220213_130235/400.webp 400w, https://images.pig-monkey.com/20220213_130235/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Aduro U-Grip Plus Universal Bike Mount"></a>
     </li>
 </ul>
 
 After seven years, I feel I got my money's worth out of the Aduro U-Grip, but when a tool like this fails I want to replace it with something better. Purchasing another of the same just resets the countdown to the next failure. Unfortunately, the bicycle phone mount market seems to be flooded with shit. Either they provide limited adjustability, or they require a special phone case. I have no interest in either. I was disappointed, and about to just order another Aduro U-Grip, until I happened upon [Tackform](https://www.tackform.com/). Their [Enduro Mount](https://www.tackform.com/products/motorcycle-phone-mount) was advertised for motorcycles, but I figured it ought to work on a real bike.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51896547601/in/dateposted/" title="Cockpit"><img src="https://live.staticflickr.com/65535/51896547601_fa04bcc8c4_c.jpg" width="800" height="533" alt="Cockpit"></a>
+<a href="https://photos.pig-monkey.com/20220221_144640/"><img src="https://images.pig-monkey.com/20220221_144640/800.webp" srcset="https://images.pig-monkey.com/20220221_144640/400.webp 400w, https://images.pig-monkey.com/20220221_144640/800.webp 800w, https://images.pig-monkey.com/20220221_144640/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Cockpit"></a>
 
 Tackform's offering is similar in concept to Aduro's, with a ball and socket providing complete adjustability, and phone security provided by a spring-loaded cradle and silicon band. But it raises durability to the extreme. I've had mine for just a few days. I am impressed.
 
@@ -31,6 +31,6 @@ Beyond the durability of the system, what endures me to Tackform is that their p
 
 None of Tackform's products are cheap, but they claim that their products are designed to last a lifetime. After the first 100 miles on this mount, I believe that statement will prove accurate. I suspect that the slab-format pocket terminal will be phased out and become irrelevant well before the Tackform Enduro will fail.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51896893559/in/dateposted/" title="Tackform Enduro Mount"><img src="https://live.staticflickr.com/65535/51896893559_73cda03542_c.jpg" width="800" height="533" alt="Tackform Enduro Mount"></a>
+<a href="https://photos.pig-monkey.com/20220221_144710/"><img src="https://images.pig-monkey.com/20220221_144710/800.webp" srcset="https://images.pig-monkey.com/20220221_144710/400.webp 400w, https://images.pig-monkey.com/20220221_144710/800.webp 800w, https://images.pig-monkey.com/20220221_144710/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Tackform Enduro Mount"></a>
 
 The mount is manufactured in the country of Taiwan, so get yours before China expands its beachfront property.

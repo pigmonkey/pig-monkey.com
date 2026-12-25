@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: wilderness
 Slug: late-spring-alpine-lakes-wilderness
 
-<a href="http://www.flickr.com/photos/pigmonkey/5850716605/" title="In the Alpine Lakes by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3225/5850716605_4bbec35e85_z.jpg" width="640" height="427" alt="In the Alpine Lakes"></a>
+<a href="https://photos.pig-monkey.com/20110617_161651_1/"><img src="https://images.pig-monkey.com/20110617_161651_1/800.webp" srcset="https://images.pig-monkey.com/20110617_161651_1/400.webp 400w, https://images.pig-monkey.com/20110617_161651_1/800.webp 800w, https://images.pig-monkey.com/20110617_161651_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="In the Alpine Lakes"></a>
 
 The snow is still sitting at 4,000 feet. This weekend I stayed low and enjoyed sleeping on bare ground.
 

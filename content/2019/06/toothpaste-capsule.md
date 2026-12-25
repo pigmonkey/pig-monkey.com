@@ -6,7 +6,7 @@ When travelling, I store toothpaste in a 10 gram round pill container. I [bought
 
 These containers probably wouldn't be leak-proof if they were used to store a liquid, but they are up to the challenge of securing a higher viscosity substance like toothpaste.
 
-<a href="https://www.flickr.com/photos/pigmonkey/48070639582/in/dateposted/" title="Toothpaste Capsule"><img src="https://live.staticflickr.com/65535/48070639582_ccb5893dcf_c.jpg" width="800" height="450" alt="Toothpaste Capsule"></a>
+<a href="https://photos.pig-monkey.com/20190615_201916_1/"><img src="https://images.pig-monkey.com/20190615_201916_1/800.webp" srcset="https://images.pig-monkey.com/20190615_201916_1/400.webp 400w, https://images.pig-monkey.com/20190615_201916_1/800.webp 800w, https://images.pig-monkey.com/20190615_201916_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Toothpaste Capsule"></a>
 
 After using these for a while I bought [a set of 15 gram containers](https://www.amazon.com/dp/B01FHT7GOQ/), thinking that this would allow me to carry a two week supply. They accomplish that, but the containers aren't as nice. They have fewer threads, which make me think it is possible for them to pop open in my bag (though I haven't experienced this), and their slightly greater height makes them a bit less convenient to pack. I stick with the smaller containers, which are an adequate volume for most of my travel.
 

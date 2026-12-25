@@ -4,7 +4,7 @@ tags: edc, gear, defense, review
 
 ASP recently [redesigned their Metro Defender OC sprays to include a clip](https://www.asp-usa.com/collections/pepper-spray/products/key-medium-defender?variant=36949086468). This is an excellent addition. Some years ago I had tried to find add-on pen clips that may work on [my old Defenders](/2014/11/oc/), but had no success. Previously [I used a Blue Force Gear mag pouch to keep the OC in place on my Raven Pocket Shield](/2020/04/pocket-shield-edc/). Now I can clip it to the shield directly, for less bulk in the pocket. Much speed, little drag.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54184129236/in/dateposted/" title="Raven Pocket Shield: Front"><img src="https://live.staticflickr.com/65535/54184129236_2f9188597b_c.jpg" width="800" height="600" alt="Raven Pocket Shield: Front"/></a>
+<a href="https://photos.pig-monkey.com/20241204_152322_v1/"><img src="https://images.pig-monkey.com/20241204_152322_v1/800.webp" srcset="https://images.pig-monkey.com/20241204_152322_v1/400.webp 400w, https://images.pig-monkey.com/20241204_152322_v1/800.webp 800w, https://images.pig-monkey.com/20241204_152322_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Raven Pocket Shield: Front"></a>
 
 ASP is also now including UV dye in their cartridges. This is a good thing. [The cartridge](https://www.asp-usa.com/collections/pepper-spray/products/key-defender-aerosol-cartridges) itself is identical to the old ones. The new ones with the UV dye will work in the old clipless Defenders. The old cartridges without the UV will work in the newly clipped Defenders.
 
@@ -12,7 +12,7 @@ The way the head and body thread together on the new clipped models is different
 
 The new head does have a logo on it, which is disappointing. Previously the head and body were both sterile. The pocket clip is attached to the body, which means it is below the logo on the head. The clip can be spun around freely, but given the way the safety works, if you were carrying this clipped into a shirt pocket you want the clip positioned such that the logo was facing outward. Anybody looking at you could see the thing in your shirt pocket, which otherwise looks vaguely pen-like, says ASP on it. This is a problem that I will probably eventually solve with tape or nail polish or sandpaper.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54184573340/in/dateposted/" title="Raven Pocket Shield: Rear"><img src="https://live.staticflickr.com/65535/54184573340_32306b0235_c.jpg" width="800" height="600" alt="Raven Pocket Shield: Rear"/></a>
+<a href="https://photos.pig-monkey.com/20241204_152417_v1/"><img src="https://images.pig-monkey.com/20241204_152417_v1/800.webp" srcset="https://images.pig-monkey.com/20241204_152417_v1/400.webp 400w, https://images.pig-monkey.com/20241204_152417_v1/800.webp 800w, https://images.pig-monkey.com/20241204_152417_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Raven Pocket Shield: Rear"></a>
 
 The clip (and UV dye) make a good tool better. I have been carrying the new one in my pocket for the past couple months, and have my older clipless models relegated to [applications where a clip does not matter](/2020/02/shoulder-mounted-oc/).
 

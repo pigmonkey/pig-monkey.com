@@ -4,7 +4,7 @@ Tags: review, gear, bicycle
 
 [Gevenalle CX Shifters](https://www.gevenalle.com/product/cx2/) are the best change I've ever made to my bike. I don't understand how STI brifters have any market share in the world where Gevenalle exist.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52457014666/in/dateposted/" title="When all is ready, I throw this switch"><img src="https://live.staticflickr.com/65535/52457014666_a0b51c3879_c.jpg" width="800" height="600" alt="When all is ready, I throw this switch"></a>
+<a href="https://photos.pig-monkey.com/20220206_135513_v1/"><img src="https://images.pig-monkey.com/20220206_135513_v1/800.webp" srcset="https://images.pig-monkey.com/20220206_135513_v1/400.webp 400w, https://images.pig-monkey.com/20220206_135513_v1/800.webp 800w, https://images.pig-monkey.com/20220206_135513_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="When all is ready, I throw this switch"></a>
 
 The left Gevenalle shifter is friction only. Shifting the front chain ring with friction is objectively superior to indexed. It allows me to make minute trim adjustments based on where I am in the rear cassette. This is especially useful with a triple crank (which I still run, because why wouldn't I want more gears). With indexed shifting on a triple, you often end up with some gear combinations that cause rubbing front or rear if your cable tension is not perfectly dialed. Not so with friction. Just give it a slight nudge.
 
@@ -20,6 +20,6 @@ Many of the strengths of the Gevenalle shifters could also be claimed by bar-end
 
 With Gevenalle, the brake cables run under the tape. Shift cables shoot out the side, like STI shifters of yore. When I installed them I made sure to cut my cables and housing long enough so that I had enough space to move the cables aside and shove my [rando bag](https://carradice.co.uk/shop/handlebar-bags/super-c-handlebar-bag/) or bikepacking harness between them. It hasn't been an issue. Back when STI shifters had this kind of cable routing, I [used v-brake noodles to open up space for a bag](https://thecrazyrandonneur.wordpress.com/2012/05/08/how-to-have-a-large-handlebar-bag-with-sti-shifters/). I haven't found that necessary with Gevenalle shifters.
 
-<a href="https://www.flickr.com/photos/pigmonkey/52457544743/in/dateposted/" title="Rando Ready"><img src="https://live.staticflickr.com/65535/52457544743_4968be1c6c_c.jpg" width="800" height="600" alt="Rando Ready"></a>
+<a href="https://photos.pig-monkey.com/20220206_135458_v1/"><img src="https://images.pig-monkey.com/20220206_135458_v1/800.webp" srcset="https://images.pig-monkey.com/20220206_135458_v1/400.webp 400w, https://images.pig-monkey.com/20220206_135458_v1/800.webp 800w, https://images.pig-monkey.com/20220206_135458_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Rando Ready"></a>
 
 I'm not sure that I'd ever want to use a non-Gevenalle shift setup on a drop bar bike again.

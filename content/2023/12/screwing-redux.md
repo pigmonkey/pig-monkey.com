@@ -4,7 +4,7 @@ tags: bicycle, gear, edc, repair
 
 Since [I outlined it in 2018](/2018/04/screw/), my EDC tool kit has not changed much. It is still based around the same titanium [Fix It Sticks](https://fixitsticks.com/), and intended primarily as a vehicular repair kit.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53385396363/in/dateposted/" title="Sticks of Fixing"><img src="https://live.staticflickr.com/65535/53385396363_917a218011_c.jpg" width="800" height="600" alt="Sticks of Fixing"/></a>
+<a href="https://photos.pig-monkey.com/20231208_200639/"><img src="https://images.pig-monkey.com/20231208_200639/800.webp" srcset="https://images.pig-monkey.com/20231208_200639/400.webp 400w, https://images.pig-monkey.com/20231208_200639/800.webp 800w, https://images.pig-monkey.com/20231208_200639/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sticks of Fixing"></a>
 
 It is still carried in the same cuben fiber packing cube from Mountain Laurel Designs (since discontinued and replaced by the otherwise equivalent [Ultra X 100 Packing Cubes](https://mountainlaureldesigns.com/product/cuben-fiber-packing-cubes/)), though said cube is much worse for wear. Some of the smaller bits have poked a couple holes in the bottom of the pouch. I've patched this with [Tenacious Tape](https://www.gearaid.com/products/tenacious-tape-repair) on both the inside and the outside.
 
@@ -40,4 +40,4 @@ My Pitlock key is on a [Flex-o-loc](https://luckyline.com/products/flex-o-loc/) 
 
 A small cuben fiber zip pouch holds my [patch kit](/2019/10/patch/) and one [FiberFix](https://www.peterwhitecycles.com/fiberfix.php), including that little spoke wrench that comes with the FiberFix (annoying to use, yes, but agreeably small and light).
 
-<a href="https://www.flickr.com/photos/pigmonkey/53385199601/in/dateposted/" title="EDC Toolkit"><img src="https://live.staticflickr.com/65535/53385199601_acc91ca5c2_c.jpg" width="800" height="533" alt="EDC Toolkit"/></a>
+<a href="https://photos.pig-monkey.com/20231208_131924/"><img src="https://images.pig-monkey.com/20231208_131924/800.webp" srcset="https://images.pig-monkey.com/20231208_131924/400.webp 400w, https://images.pig-monkey.com/20231208_131924/800.webp 800w, https://images.pig-monkey.com/20231208_131924/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="EDC Toolkit"></a>

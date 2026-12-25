@@ -28,4 +28,4 @@ Other fonts I have installed are: the standard [Literata](https://github.com/goo
 
 I uploaded [an archive of the fonts](/media/ereader-fonts.tar.gz).
 
-<a href="https://www.flickr.com/photos/pigmonkey/53864479635/in/dateposted/" title="Kobo Libra 2, Literata Book"><img src="https://live.staticflickr.com/65535/53864479635_bc4ed3a00f_c.jpg" width="800" height="600" alt="Kobo Libra 2, Literata Book"/></a>
+<a href="https://photos.pig-monkey.com/20240717_185021_v1/"><img src="https://images.pig-monkey.com/20240717_185021_v1/800.webp" srcset="https://images.pig-monkey.com/20240717_185021_v1/400.webp 400w, https://images.pig-monkey.com/20240717_185021_v1/800.webp 800w, https://images.pig-monkey.com/20240717_185021_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Kobo Libra 2, Literata Book"></a>

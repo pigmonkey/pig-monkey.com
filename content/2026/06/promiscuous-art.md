@@ -20,4 +20,4 @@ Anyway, I agree with his sentiment vis-a-vis disconnected snatches of Wagner, at
 
 Despite all that they played everything well, it was a great concert, and I think I like this Elim Chan.
 
-<a href="https://www.flickr.com/photos/pigmonkey/55318074201/in/dateposted/" title="Evening Detritus"><img src="https://live.staticflickr.com/65535/55318074201_a7f7956e91_c.jpg" width="800" height="533" alt="Evening Detritus"/></a>
+<a href="https://photos.pig-monkey.com/20260605_230501/"><img src="https://images.pig-monkey.com/20260605_230501/800.webp" srcset="https://images.pig-monkey.com/20260605_230501/400.webp 400w, https://images.pig-monkey.com/20260605_230501/800.webp 800w, https://images.pig-monkey.com/20260605_230501/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Evening Detritus"></a>

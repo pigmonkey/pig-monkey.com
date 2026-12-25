@@ -4,7 +4,7 @@ Modified: 2012-09-15
 Tags: rantmedia
 Slug: rantmedia-10th-anniversary
 
-I finally got around to uploading my <a href="http://flickr.com/photos/pigmonkey/sets/72157612536110152/">photos and video</a> from the <a href="http://www.rantmedia.ca/">RantMedia</a> 10th Anniversary in Vancouver over the first weekend of the new year.
+I finally got around to uploading my <a href="https://photos.pig-monkey.com/albums/rantmedia-10th-anniversary/">photos and video</a> from the <a href="http://www.rantmedia.ca/">RantMedia</a> 10th Anniversary in Vancouver over the first weekend of the new year.
 
 We had a tendency to hang out in dark places -- mostly alternating between <a href="http://www.subeez.com/">Subeez</a>, <a href="http://www.vifc.org/">Vancity Theatre</a>, and <a href="http://www.myspace.com/sanctuarypwns">Sanctuary</a> -- so none of the pictures turned out to be any kind of decent, but there you have it.
 

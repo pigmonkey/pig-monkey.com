@@ -14,4 +14,4 @@ Learn to read a map. I've never had a class in the subject, nor read a book, but
 
 Even if you're unable to triangulate your position or perform other minute calculations, you should have the confidence to read a map and have a rough idea of what that means in real life. A few weeks ago, a visitor came in to the Visitor Center in the Park while I was working. He was interested in a backcountry permit. After glancing at the map, he asked how much water he should bring. I hate giving someone like that a permit. If you're unable to read the steepness of the trail and the locations of water sources, you have no business in the backcountry. And everybody <em>should</em> have business in the backcountry. So learn to read.
 
-Pictures of my gear may be <a href="http://www.flickr.com/photos/pigmonkey/sets/72157603095200992/" >found here</a>.
+Pictures of my gear may be <a href="https://photos.pig-monkey.com/albums/navigation/" >found here</a>.

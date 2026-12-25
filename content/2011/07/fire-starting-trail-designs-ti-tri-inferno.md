@@ -16,7 +16,7 @@ So, back at camp, I thought the Inferno might help. I had never used it before s
 
 It was a success.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5988142560/" title="Inferno Fire by Pig Monkey, on Flickr"><img src="http://farm7.static.flickr.com/6018/5988142560_5484a71358_z.jpg" width="640" height="427" alt="Inferno Fire"></a>
+<a href="https://photos.pig-monkey.com/20110628_101207/"><img src="https://images.pig-monkey.com/20110628_101207/800.webp" srcset="https://images.pig-monkey.com/20110628_101207/400.webp 400w, https://images.pig-monkey.com/20110628_101207/800.webp 800w, https://images.pig-monkey.com/20110628_101207/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Inferno Fire"></a>
 
 We split a bit more wood, and did a bit more feathering. It was all still as damp as before, but shortly we achieved a small blaze inside the Inferno. From there, it was simply a matter of building the fire up and around the Inferno. With the heat put out by the cone, even the wet, unprocessed wood would dry and burn. As the fire built up, the Inferno could be pulled out with a multi-tool or a couple sticks, and packed away with the rest of the Ti-Tri, ready to cook the next meal.
 

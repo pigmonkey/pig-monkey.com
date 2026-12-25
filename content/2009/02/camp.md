@@ -10,6 +10,6 @@ Avagdu and HatterOfMaddnesz claimed that this was the longest hike that they had
 
 We spent two nights at a lake and took a hike up to a ridge that gave views of <a href="http://flickr.com/photos/forgottendepths/3292871635/">Mt. Baker to the east</a> and <a href="http://flickr.com/photos/forgottendepths/3292874419/">the San Juan Islands to the west</a>. (<a href="http://flickr.com/photos/forgottendepths/3293697296/">I took a nap.</a>) My camera battery died soon after setting up camp the first night, so pictures are sparse.
 
-<a href="http://flickr.com/photos/pigmonkey/sets/72157614006524267/" title="Avagdu and HatterOfMaddnesz on the Trail by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3338/3288827063_ab67bcb69e.jpg" width="500" height="375" alt="Avagdu and HatterOfMaddnesz on the Trail" /></a>
+<a href="https://photos.pig-monkey.com/albums/rant-camp-feb-09/"><img src="https://images.pig-monkey.com/20090214_134155/800.webp" srcset="https://images.pig-monkey.com/20090214_134155/400.webp 400w, https://images.pig-monkey.com/20090214_134155/800.webp 800w, https://images.pig-monkey.com/20090214_134155/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu and HatterOfMaddnesz on the Trail"></a>
 
 <p class="added">(Avagdu has recently <a href="http://stormthewire.blip.tv/file/3137131/">released his video</a> of this event.)</p>

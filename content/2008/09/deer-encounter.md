@@ -28,4 +28,4 @@ Eventually they ditched me, but making my way back down hill to where I dropped 
 
 Back on the trail, I encountered people dressed in their stylish reds, blues, and yellows, and was struck by how sad it was that they could never experience such an encounter while garbing themselves in such eye pollution.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2883171399/" title="Deer stalking by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3244/2883171399_3a4aab478c.jpg" width="500" height="375" alt="Deer stalking" /></a>
+<a href="https://photos.pig-monkey.com/20080923_102912/"><img src="https://images.pig-monkey.com/20080923_102912/800.webp" srcset="https://images.pig-monkey.com/20080923_102912/400.webp 400w, https://images.pig-monkey.com/20080923_102912/800.webp 800w, https://images.pig-monkey.com/20080923_102912/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Deer stalking"></a>

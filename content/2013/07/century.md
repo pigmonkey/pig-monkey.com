@@ -6,4 +6,4 @@ Slug: century
 
 On the eleventh day of my [Northwest tour](/2013/06/northwest-tour/) I rode 101.3 miles. On the final day I rode 105.4 miles -- with my touring load, through a thunder storm, over a mountain pass, in temperatures reaching the mid-90&deg;s Fahrenheit. [It never gets easier, you just go faster](http://www.velominati.com/the-rules/#10).
 
-<a href="http://www.flickr.com/photos/pigmonkey/9175013871/" title="Final Day Statistics by Pig Monkey, on Flickr"><img src="https://farm4.staticflickr.com/3828/9175013871_f3924be4ed_c.jpg" width="800" height="600" alt="Final Day Statistics"></a>
+<a href="https://photos.pig-monkey.com/20130629_183530_1/"><img src="https://images.pig-monkey.com/20130629_183530_1/800.webp" srcset="https://images.pig-monkey.com/20130629_183530_1/400.webp 400w, https://images.pig-monkey.com/20130629_183530_1/800.webp 800w, https://images.pig-monkey.com/20130629_183530_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Final Day Statistics"></a>

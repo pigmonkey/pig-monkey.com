@@ -64,7 +64,7 @@ If you have any questions or comments about the items, feel free to get in touch
 			<li>4 Durapegs, 2 Eastons, 2 X-pegs, 2 Nite-Ize Figure 9s</li>
 		</ul>
 		</li>
-		<li><a href="http://www.flickr.com/photos/pigmonkey/sets/72157604519106622/">Kifaru Paratarp</a></li>
+		<li><a href="https://photos.pig-monkey.com/albums/kifaru-camping/">Kifaru Paratarp</a></li>
 		<li><a href="http://pig-monkey.com/2010/05/16/black-diamond-alpine-carbon-cork-trekking-poles/">Black Diamond Alpine Light Carbon Cork Trekking Poles</a></li>
 		<li>Kershaw Folding Saw</li>
 		<li>Barefoot Ted custom huaraches</li>

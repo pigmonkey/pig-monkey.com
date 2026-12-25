@@ -1,7 +1,7 @@
 Title: Who
 sortorder: 30
 
-[![Portrait](/media/images/headshot.png)](http://www.flickr.com/photos/pigmonkey/4935770947/)
+[![Portrait](/media/images/headshot.png)](https://photos.pig-monkey.com/20100826_114525/)
 
 I'm just some guy, you know?
 
@@ -35,9 +35,6 @@ Session
 
 Skype
 :   pig_monkey
-
-Flickr
-:   [pigmonkey](http://www.flickr.com/people/pigmonkey)
 
 GitHub
 :   [pigmonkey](https://github.com/pigmonkey)

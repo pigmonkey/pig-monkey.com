@@ -8,14 +8,14 @@ The gloves are lightweight, synthetic, and highly dexterous. While wearing them 
 
 They are a mechanics gloves, and should be compared to things like the [Mechanix Original Covert](http://www.mechanix.com/tactical/the-original-covert-tactical-gloves). The Mechanix were my every day glove prior to purchasing my first pair of PIG Alpha Gloves in 2014. I find that the dexterity is the same in both, but the PIG Alpha Gloves are more comfortable and a bit more durable.
 
-<a href="https://www.flickr.com/photos/pigmonkey/27370039487/in/dateposted/" title="SKD PIG Alpha Glove"><img src="https://farm1.staticflickr.com/909/27370039487_3322fe8323_c.jpg" width="800" height="450" alt="SKD PIG Alpha Glove"></a>
+<a href="https://photos.pig-monkey.com/20180520_130950_1/"><img src="https://images.pig-monkey.com/20180520_130950_1/800.webp" srcset="https://images.pig-monkey.com/20180520_130950_1/400.webp 400w, https://images.pig-monkey.com/20180520_130950_1/800.webp 800w, https://images.pig-monkey.com/20180520_130950_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="SKD PIG Alpha Glove"></a>
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/41519176234/in/dateposted/" title="SKD PIG Alpha Glove"><img src="https://farm1.staticflickr.com/972/41519176234_bfb18acb5d_n.jpg" width="320" height="180" alt="SKD PIG Alpha Glove"></a>
+        <a href="https://photos.pig-monkey.com/20180510_122922/"><img src="https://images.pig-monkey.com/20180510_122922/400.webp" srcset="https://images.pig-monkey.com/20180510_122922/400.webp 400w, https://images.pig-monkey.com/20180510_122922/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SKD PIG Alpha Glove"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/42240828311/in/dateposted/" title="SKD PIG Alpha Glove"><img src="https://farm1.staticflickr.com/959/42240828311_e91f49163b_n.jpg" width="320" height="180" alt="SKD PIG Alpha Glove"></a>
+        <a href="https://photos.pig-monkey.com/20180510_122934/"><img src="https://images.pig-monkey.com/20180510_122934/400.webp" srcset="https://images.pig-monkey.com/20180510_122934/400.webp 400w, https://images.pig-monkey.com/20180510_122934/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="SKD PIG Alpha Glove"></a>
     </li>
 </ul>
 
@@ -27,7 +27,7 @@ The lightweight, synthetic materials of the PIG Alpha Gloves stay acceptably coo
 
 Paracord loops on each cuff allow the gloves to be easily secured when not in use. I cut the D-ring off of the left shoulder strap of my [Litespeed](https://tripleaughtdesign.com/shop/fast-pack-litespeed/) and replace it with an ITW Grimloc. This is where the gloves live when I'm off the bike.
 
-<a href="https://www.flickr.com/photos/pigmonkey/41519167314/in/dateposted/" title="SKD PIG Alpha Glove"><img src="https://farm1.staticflickr.com/825/41519167314_5a4d4f3039_c.jpg" width="800" height="450" alt="SKD PIG Alpha Glove"></a>
+<a href="https://photos.pig-monkey.com/20180520_130436_1/"><img src="https://images.pig-monkey.com/20180520_130436_1/800.webp" srcset="https://images.pig-monkey.com/20180520_130436_1/400.webp 400w, https://images.pig-monkey.com/20180520_130436_1/800.webp 800w, https://images.pig-monkey.com/20180520_130436_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="SKD PIG Alpha Glove"></a>
 
 The gloves do run a little small. I wear a size medium in just about every glove out there. In the PIG Alpha Gloves, size large fits me perfectly.
 

@@ -6,7 +6,7 @@ I have a rule that I am allowed to purchase certain goods whenever I both can af
 
 Recently I determined that my [zibaldoni](https://en.wikipedia.org/wiki/Zibaldone) situation was getting out of hand. I had completed notebooks in two different locations, empty notebooks in three, and accoutrements like covers and inserts all over the place. "Self," I said to myself, "This situation will not stand." But it seemed like the perfect excuse to buy another Pelican case. I trawled eBay for a week until I found a good deal on a used [yellow 1450](https://www.pelican.com/us/en/product/cases/protector/1450/?sku=1450-001-240). This now holds all notebooks, along with their directly related accessories. It sits on top of a cabinet next to my other 1450 (a previous eBay find). I figure I've got space for at least two more.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54200003782/in/dateposted/" title="Spark Joy"><img src="https://live.staticflickr.com/65535/54200003782_9df70631e0_c.jpg" width="800" height="600" alt="Spark Joy"/></a>
+<a href="https://photos.pig-monkey.com/20241212_182049/"><img src="https://images.pig-monkey.com/20241212_182049/800.webp" srcset="https://images.pig-monkey.com/20241212_182049/400.webp 400w, https://images.pig-monkey.com/20241212_182049/800.webp 800w, https://images.pig-monkey.com/20241212_182049/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Spark Joy"></a>
 
 <div id="footnotes">
     <h2>Notes</h2>

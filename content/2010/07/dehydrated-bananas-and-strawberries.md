@@ -6,7 +6,7 @@ Slug: dehydrated-bananas-and-strawberries
 
 My favorite food to toss in the dehydrator are bananas. The sugars caramelize as the slices heat up. I'll leave them in for 7-8 hours if I want them to dehydrate fully, so that the final product is like a chip. But my preference is to leave them in for only 6-7 hours, so that they're still a bit chewy, like candy. <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Starburst_%28confectionery%29">Starburst</a> doesn't have anything on these!
 
-<a href="http://www.flickr.com/photos/pigmonkey/4822191003/" title="Dehydrated Bananas and Strawberries by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4143/4822191003_0161c94a21.jpg" width="500" height="375" alt="Dehydrated Bananas and Strawberries" /></a>
+<a href="https://photos.pig-monkey.com/20100723_164634/"><img src="https://images.pig-monkey.com/20100723_164634/800.webp" srcset="https://images.pig-monkey.com/20100723_164634/400.webp 400w, https://images.pig-monkey.com/20100723_164634/800.webp 800w, https://images.pig-monkey.com/20100723_164634/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Dehydrated Bananas and Strawberries"></a>
 
 On <a href="http://pig-monkey.com/2010/07/20/a-few-days-in-the-glacier-peak-wilderness/">our recent trip</a>, Kevin mentioned how much he liked the dehydrated strawberries that he recently had. I thought I'd give them a shot.
 
@@ -15,8 +15,8 @@ I cut them up in 1/4" slices, which is the same as I do for bananas, but they tu
 No matter. They're still tasty! But the bananas remain my favorite.
 
 <ul class="thumbs">
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4822811682/" title="Dehydrated Strawberries by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4134/4822811682_6dd586d23c_m.jpg" width="240" height="180" alt="Dehydrated Strawberries" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4822809590/" title="Dehydrated Bananas by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4115/4822809590_5316710916_m.jpg" width="240" height="180" alt="Dehydrated Bananas" /></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100723_164710/"><img src="https://images.pig-monkey.com/20100723_164710/400.webp" srcset="https://images.pig-monkey.com/20100723_164710/400.webp 400w, https://images.pig-monkey.com/20100723_164710/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Dehydrated Strawberries"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100723_164655/"><img src="https://images.pig-monkey.com/20100723_164655/400.webp" srcset="https://images.pig-monkey.com/20100723_164655/400.webp 400w, https://images.pig-monkey.com/20100723_164655/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="Dehydrated Bananas"></a></li>
 </ul>
 
 

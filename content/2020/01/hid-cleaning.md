@@ -6,7 +6,7 @@ Human interface devices must be cleaned frequently to prevent them from becoming
 
 I keep the alcohol in a recycled 2 oz spray bottle. To clean, I spray the device directly and then wipe it off with a microfiber cloth. Spraying a cleaning solution directly onto any electronics is generally frowned upon, but I began cleaning things using this method 14 years ago and I've yet to experience any problems.
 
-<a href="https://www.flickr.com/photos/pigmonkey/49343328717/in/dateposted/" title="Human Interface Device Cleaning"><img src="https://live.staticflickr.com/65535/49343328717_806c8f5eea_c.jpg" width="800" height="450" alt="Human Interface Device Cleaning"></a>
+<a href="https://photos.pig-monkey.com/20200106_194441_1/"><img src="https://images.pig-monkey.com/20200106_194441_1/800.webp" srcset="https://images.pig-monkey.com/20200106_194441_1/400.webp 400w, https://images.pig-monkey.com/20200106_194441_1/800.webp 800w, https://images.pig-monkey.com/20200106_194441_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Human Interface Device Cleaning"></a>
 
 I buy the alcohol in 70% concentration, which is commonly available at any drugstore and [apparently the best for disinfection](https://blog.gotopac.com/2017/05/15/why-is-70-isopropyl-alcohol-ipa-a-better-disinfectant-than-99-isopropanol-and-what-is-ipa-used-for/):
 

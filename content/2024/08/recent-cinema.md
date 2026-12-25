@@ -46,4 +46,4 @@ Classiques du cinéma:
 
 This is a pretty decent collection, and these past 12 months have not been unusual in that regard. I had the sense that I saw fewer new films in theatres, but that appears not to be the case. I think going to a revival screening of a film I already know is just more memorable as a theatrical experience. I enjoy living in a place with a robust culture of cinema, where I can go see some IMAX spectacle one weekend and a 35MM noir the next.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53919912468/in/dateposted/" title="The Roxie"><img src="https://live.staticflickr.com/65535/53919912468_d0b918441d_c.jpg" width="800" height="600" alt="The Roxie"/></a>
+<a href="https://photos.pig-monkey.com/20240811_175729_v1/"><img src="https://images.pig-monkey.com/20240811_175729_v1/800.webp" srcset="https://images.pig-monkey.com/20240811_175729_v1/400.webp 400w, https://images.pig-monkey.com/20240811_175729_v1/800.webp 800w, https://images.pig-monkey.com/20240811_175729_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="The Roxie"></a>

@@ -7,4 +7,4 @@ Even after last night's few flakes, I didn't believe the forecaster's call for s
 
 The Farmer's Market is dwindling, about a quarter of its usual size. Most vendors have retreated to the covered areas.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2079238508/" title="A Dwindling Crowd by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2337/2079238508_8ecf1e5ca6.jpg" width="500" height="375" alt="A Dwindling Crowd" /></a>
+<a href="https://photos.pig-monkey.com/20071201_134012/"><img src="https://images.pig-monkey.com/20071201_134012/800.webp" srcset="https://images.pig-monkey.com/20071201_134012/400.webp 400w, https://images.pig-monkey.com/20071201_134012/800.webp 800w, https://images.pig-monkey.com/20071201_134012/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="A Dwindling Crowd"></a>

@@ -4,14 +4,14 @@ Tags: bicycle, gear, edc
 
 I carry a spare tube underneath my saddle.
 
-<a href="https://www.flickr.com/photos/pigmonkey/46852300154/in/dateposted/" title="The Tube Roll: Mounted"><img src="https://live.staticflickr.com/7858/46852300154_cc8e3c4fcd_c.jpg" width="800" height="450" alt="The Tube Roll: Mounted"></a>
+<a href="https://photos.pig-monkey.com/20190409_130516_1/"><img src="https://images.pig-monkey.com/20190409_130516_1/800.webp" srcset="https://images.pig-monkey.com/20190409_130516_1/400.webp 400w, https://images.pig-monkey.com/20190409_130516_1/800.webp 800w, https://images.pig-monkey.com/20190409_130516_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="The Tube Roll: Mounted"></a>
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/46852298534/in/dateposted/" title="The Tube Roll: Unrolled"><img src="https://live.staticflickr.com/7885/46852298534_e8c639f5d3_n.jpg" width="320" height="180" alt="The Tube Roll: Unrolled"></a>
+        <a href="https://photos.pig-monkey.com/20190409_191411_1/"><img src="https://images.pig-monkey.com/20190409_191411_1/400.webp" srcset="https://images.pig-monkey.com/20190409_191411_1/400.webp 400w, https://images.pig-monkey.com/20190409_191411_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="The Tube Roll: Unrolled"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/32633681407/in/dateposted/" title="The Tube Roll: Rolled"><img src="https://live.staticflickr.com/7825/32633681407_a3e9d3da05_n.jpg" width="320" height="180" alt="The Tube Roll: Rolled"></a>
+        <a href="https://photos.pig-monkey.com/20190409_191336_1/"><img src="https://images.pig-monkey.com/20190409_191336_1/400.webp" srcset="https://images.pig-monkey.com/20190409_191336_1/400.webp 400w, https://images.pig-monkey.com/20190409_191336_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="225" alt="The Tube Roll: Rolled"></a>
     </li>
 </ul>
 

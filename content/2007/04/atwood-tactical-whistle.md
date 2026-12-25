@@ -15,7 +15,7 @@ Plus, we all know stuff is better when it has "tactical" in the name.
 
 That's why I went with a Peter <a href="http://www.phlaunt.com/atwoodknives/10959716.php">Atwood Tactical Whistle</a>.
 
-<a href="http://www.flickr.com/photos/pigmonkey/1891581207/" title="Photo Sharing"><img src="http://farm3.static.flickr.com/2253/1891581207_74700e7bc6.jpg" width="500" height="375" alt="IMG_0846" /></a>
+<a href="https://photos.pig-monkey.com/20070406_163118/"><img src="https://images.pig-monkey.com/20070406_163118/800.webp" srcset="https://images.pig-monkey.com/20070406_163118/400.webp 400w, https://images.pig-monkey.com/20070406_163118/800.webp 800w, https://images.pig-monkey.com/20070406_163118/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="IMG_0846"></a>
 
 Heavy duty, loud, and <a href="http://jyte.com/cl/since-watching-firefly-i-have-begun-using-shiny-in-my-everyday-language-2">shiny</a>.
 

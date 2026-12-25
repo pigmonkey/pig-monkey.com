@@ -10,13 +10,13 @@ I prefer to carry clean water rather than sucking straight on the filter. My pre
 
 If I don't want to squeeze the water through, this setup can easily be suspended to make a gravity filtration system. I carry a [Sawyer Cleaning Coupling](https://sawyer.com/products/sawyer-cleaning-coupling/) to attach the bottle to the output of the filter. The bottle will fill in a couple minutes in this setup. Occasionally, when the bottle gets about half full, the flow of water will diminish due to pressure buildup in the bottle. Unscrewing the bottle slightly is enough to burp the excess air out of the bottle and allow the water to continue to flow.
 
-<a href="https://www.flickr.com/photos/pigmonkey/48261989426/in/dateposted/" title="CNOC, Sawyer Squeeze, Smartwater"><img src="https://live.staticflickr.com/65535/48261989426_8ebc9b74de_c.jpg" width="800" height="450" alt="CNOC, Sawyer Squeeze, Smartwater"></a>
+<a href="https://photos.pig-monkey.com/20190529_125039_1/"><img src="https://images.pig-monkey.com/20190529_125039_1/800.webp" srcset="https://images.pig-monkey.com/20190529_125039_1/400.webp 400w, https://images.pig-monkey.com/20190529_125039_1/800.webp 800w, https://images.pig-monkey.com/20190529_125039_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="CNOC, Sawyer Squeeze, Smartwater"></a>
 
 I always carry my vintage [MSR 2L DromLite](https://www.msrgear.com/water/water-storage/dromlite-bags), primarily as storage for additional clean water. I'm unlikely to use it during the day, but having it allows me to camp away from a water source without any stress. With the DromLite, Smartwater bottle, and CNOC Vecto I can carry just under 3 liters of clean water and an additional 2 liters of dirty water. That's plenty for drinking, washing, and cooking between water holes.
 
 To integrate the DromLite into the Sawyer filter, I purchased a [Sawyer Hydration In-Line Adapter](https://sawyer.com/products/sawyer-inline-hydration-pack-adapters/) and dug out an old [MSR Hydration Kit](https://www.msrgear.com/water/hydration-kit) that I had stopped using. I cut the MSR hose so that I was left with the piece that screws onto the DromLite lid and about 10" of hose. Then I jammed half of the Sawyer adapter into the open end of the hose. Now I have a small, lightweight accessory that I can pull out whenever I want to use the DromLite as part of a gravity system.
 
-<a href="https://www.flickr.com/photos/pigmonkey/48261993931/in/dateposted/" title="CNOC, Sawyer Squeeze, DromLite"><img src="https://live.staticflickr.com/65535/48261993931_049a62f0f1_c.jpg" width="800" height="450" alt="CNOC, Sawyer Squeeze, DromLite"></a>
+<a href="https://photos.pig-monkey.com/20190528_172341_1/"><img src="https://images.pig-monkey.com/20190528_172341_1/800.webp" srcset="https://images.pig-monkey.com/20190528_172341_1/400.webp 400w, https://images.pig-monkey.com/20190528_172341_1/800.webp 800w, https://images.pig-monkey.com/20190528_172341_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="CNOC, Sawyer Squeeze, DromLite"></a>
 
 The Squeeze does need to be backflushed every now and then. It comes with a syringe for this, but I never carry it.
 
@@ -24,6 +24,6 @@ The Smartwater bottle threads directly onto the input of the filter, allowing me
 
 I still carry [Aquamira chlorine dioxide](https://www.aquamira.com/products/treatment/) on some trips. My decision is dependent on the type of trip and the expected water sources, but I find myself leaning towards the Sawyer Squeeze more often than not.
 
-<a href="https://www.flickr.com/photos/pigmonkey/48262061477/in/dateposted/" title="CNOC, Sawyer Squeeze, DromLite"><img src="https://live.staticflickr.com/65535/48262061477_510e1ed3fb_c.jpg" width="800" height="450" alt="CNOC, Sawyer Squeeze, DromLite"></a>
+<a href="https://photos.pig-monkey.com/20190528_172404_1/"><img src="https://images.pig-monkey.com/20190528_172404_1/800.webp" srcset="https://images.pig-monkey.com/20190528_172404_1/400.webp 400w, https://images.pig-monkey.com/20190528_172404_1/800.webp 800w, https://images.pig-monkey.com/20190528_172404_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="CNOC, Sawyer Squeeze, DromLite"></a>
 
 The Squeeze runs about [$35](https://www.rei.com/product/103050/sawyer-squeeze-water-filter-system) to [$41](https://www.rei.com/product/103071/sawyer-squeeze-water-filter-plus) depending on which package you go with. Given it's versatility and the claimed unlimited life of the filter element, it's pretty easy for me to justify that expense.

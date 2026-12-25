@@ -4,7 +4,7 @@ Modified: 2012-12-22
 Tags: steampunk, review, magazine, books, apocalypse, survival
 Slug: steampunk
 
-<a href="http://www.flickr.com/photos/pigmonkey/2111197955/" title="Steampunk by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2133/2111197955_7f05c67913_m.jpg" width="189" height="240" alt="Steampunk" style="float: right; margin: 15px 2px 10px 10px;" /></a>
+<a href="https://photos.pig-monkey.com/20071214_173915/"><img src="https://images.pig-monkey.com/20071214_173915/400.webp" srcset="https://images.pig-monkey.com/20071214_173915/400.webp 315w, https://images.pig-monkey.com/20071214_173915/800.webp 631w" sizes="(max-width: 315px) 100vw, 315px" width="315" height="400" alt="Steampunk" style="float: right; margin: 15px 2px 10px 10px;"></a>
 
 Steampunk: a history that wasn't quite. At once both Victorian and Dystopic. A world filled by brass gears, pin-stripe suits, and a steam powered Deus ex Machina.
 

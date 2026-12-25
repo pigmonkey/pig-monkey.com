@@ -6,7 +6,7 @@ I recently purchased a [Smith Overtake](http://www.smithoptics.com/overtake) hel
 
 So the Overtake offers exceptional protection, is comfortable and notable lighter than previous helmets, and it looks pretty good<sup class="footnote-ref" id="fnref:matte"><a rel="footnote" href="#fn:matte" title="see footnote">1</a></sup>. Unfortunately, it was not immediately compatible with my light system.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/19847325339/" title="Overtake"><img src="https://farm1.staticflickr.com/469/19847325339_ba58e55d44_c.jpg" width="800" height="450" alt="Overtake"></a>
+<a href="https://photos.pig-monkey.com/20150726_120920_1/"><img src="https://images.pig-monkey.com/20150726_120920_1/800.webp" srcset="https://images.pig-monkey.com/20150726_120920_1/400.webp 400w, https://images.pig-monkey.com/20150726_120920_1/800.webp 800w, https://images.pig-monkey.com/20150726_120920_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Overtake"></a>
 
 I've been using a [Light & Motion Vis 360+](http://www.lightandmotion.com/choose-your-light/vis-360) for a couple years. Its a great light, offering 360 degree visibility and a nice beam wherever I happen to be looking. And its always with me, so I don't have to worry about removing it from my bike whenever I lock up.
 
@@ -14,7 +14,7 @@ The rear light easily zip-ties to the back of the Overtake. The front light, how
 
 While I was it, I put a piece of loop on the back of the helmet and stuck a ranger eye on it.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/20039265941/" title="Ranger Eye"><img src="https://farm4.staticflickr.com/3803/20039265941_49432b3b25_c.jpg" width="800" height="450" alt="Ranger Eye"></a>
+<a href="https://photos.pig-monkey.com/20150725_162558/"><img src="https://images.pig-monkey.com/20150725_162558/800.webp" srcset="https://images.pig-monkey.com/20150725_162558/400.webp 400w, https://images.pig-monkey.com/20150725_162558/800.webp 800w, https://images.pig-monkey.com/20150725_162558/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Ranger Eye"></a>
 
 <div id="footnotes">
     <h2>Notes</h2>

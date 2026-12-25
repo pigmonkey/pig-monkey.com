@@ -6,7 +6,7 @@ Shortly into my multi-week bike tour last summer I broke one of the MMCX connect
 
 I settled on the [Meze Alba](https://mezeaudio.com/products/alba).
 
-<a href="https://www.flickr.com/photos/pigmonkey/55692409244/in/dateposted/" title="Mobile Audio, MK II"><img src="https://live.staticflickr.com/65535/55692409244_542813fc41_c.jpg" width="800" height="533" alt="Mobile Audio, MK II"/></a>
+<a href="https://photos.pig-monkey.com/20261205_183545/"><img src="https://images.pig-monkey.com/20261205_183545/800.webp" srcset="https://images.pig-monkey.com/20261205_183545/400.webp 400w, https://images.pig-monkey.com/20261205_183545/800.webp 800w, https://images.pig-monkey.com/20261205_183545/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Mobile Audio, MK II"></a>
 
 This decision somewhat defeated my whole module-audio setup, as the Alba are only available with 2-Pin 0.78mm connectors, and all my old cables where MMCX. But cables are cheap, and these IEMs seemed to receive positive reviews anyplace they were reviewed, so I decided to go with them.
 

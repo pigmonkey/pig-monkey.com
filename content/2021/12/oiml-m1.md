@@ -12,6 +12,6 @@ The calibration procedure for the SC-2kg requires 1kg and 2kg weights. I found a
 
 When I received the weights I found that the SC-2kg reported the correct measurement for all 4 calibration weights. I also tried the calibration weights on my [MyWeigh UltraShip Ultra-35](https://myweigh.com/product/ultraship-series/), which is the scale I've had [kicking around since 2009](/2009/06/digital-scale/) for measuring backpacking gear. It only claims to have 2g resolution up to 1kg, and 5g resolution up to 16 kilograms. I found it to be accurate within its claimed resolution.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51770840710/in/dateposted/" title="OIML-M1 Scale Calibration"><img src="https://live.staticflickr.com/65535/51770840710_824ebe621a_c.jpg" width="800" height="533" alt="OIML-M1 Scale Calibration"></a>
+<a href="https://photos.pig-monkey.com/20211223_115950/"><img src="https://images.pig-monkey.com/20211223_115950/800.webp" srcset="https://images.pig-monkey.com/20211223_115950/400.webp 400w, https://images.pig-monkey.com/20211223_115950/800.webp 800w, https://images.pig-monkey.com/20211223_115950/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="OIML-M1 Scale Calibration"></a>
 
 So all of this was for naught. Both of my scales were already accurate and not in need of calibration. But I really enjoy having these OIML calibration weights and knowing that my measurements conform to the standards of the universe.

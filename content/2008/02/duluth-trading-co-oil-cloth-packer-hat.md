@@ -14,7 +14,7 @@ In years past I was a boonie hat man. Mine would be with me where-ever I went. B
 
 Then, a year and a half ago, I tried out <a href="http://www.duluthtrading.com/store/department/mens/mens2/mens_hats/98754.aspx?feature=Product_25">Duluth Trading Co.'s Oil Cloth Packer Hat</a>. It has rarely left my head since.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2269666339/" title="Oil Cloth Packer Hat by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2125/2269666339_3ac44323c4.jpg" width="500" height="147" alt="Oil Cloth Packer Hat" /></a>
+<a href="https://photos.pig-monkey.com/20080216_155820/"><img src="https://images.pig-monkey.com/20080216_155820/800.webp" srcset="https://images.pig-monkey.com/20080216_155820/400.webp 400w, https://images.pig-monkey.com/20080216_155820/800.webp 800w, https://images.pig-monkey.com/20080216_155820/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="235" alt="Oil Cloth Packer Hat"></a>
 
 It is crushable, packable, breathable, water-resistant, and stylish.
 
@@ -30,4 +30,4 @@ One word of warning for any considering the style: random people tell me at leas
 
 - Eddy Joe Cotton, <em>Hobo</em></blockquote>
 
-<a href="http://www.flickr.com/photos/pigmonkey/2269667463/" title="Oil Cloth Packer Hat by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2053/2269667463_5d5497d553.jpg" width="500" height="292" alt="Oil Cloth Packer Hat" /></a>
+<a href="https://photos.pig-monkey.com/20080216_161104/"><img src="https://images.pig-monkey.com/20080216_161104/800.webp" srcset="https://images.pig-monkey.com/20080216_161104/400.webp 400w, https://images.pig-monkey.com/20080216_161104/800.webp 800w, https://images.pig-monkey.com/20080216_161104/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="466" alt="Oil Cloth Packer Hat"></a>

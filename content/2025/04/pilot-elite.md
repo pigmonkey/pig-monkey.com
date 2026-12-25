@@ -14,7 +14,7 @@ But I do really like the form factor of the Kaweco Sport. I wished for a pocket 
 
 So I went searching on eBay for a used one. I looked periodically for a few weeks and nothing turned up for an acceptable price. But the E95S is a modern re-issue of a classic pen called the Elite. Once I figured out that I should search for "Pilot Elite", a plethora of reasonably priced options appeared. This is how I came to purchase my first vintage fountain pen.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54440046986/in/dateposted/" title="Pocket Pens"><img src="https://live.staticflickr.com/65535/54440046986_e0084bcf96_c.jpg" width="800" height="601" alt="Pocket Pens"/></a>
+<a href="https://photos.pig-monkey.com/20250408_135917/"><img src="https://images.pig-monkey.com/20250408_135917/800.webp" srcset="https://images.pig-monkey.com/20250408_135917/400.webp 400w, https://images.pig-monkey.com/20250408_135917/800.webp 800w, https://images.pig-monkey.com/20250408_135917/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="601" alt="Pocket Pens"></a>
 
 The pen is everything I wanted it to be. The Pilot Vanishing Point is still my favorite, but the Elite is a close second.
 
@@ -26,6 +26,6 @@ The code at the base of my nib is `H977`. This means the pen was manufactured in
 
 There are a few Elites on eBay for $30-40. If the pen is that cheap, it is probably one of the steel nib versions that was made in Korea. The Japanese gold nib versions are more expensive, but I found that if you do not care about a few scratches -- which, for a pocket pen, I do not -- there are plenty of attractive options in the $50-75 range. I think that's a great deal for this level of quality. I already want to buy a second.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54440420295/in/dateposted/" title="FMP"><img src="https://live.staticflickr.com/65535/54440420295_60f702e368_c.jpg" width="800" height="601" alt="FMP"/></a>
+<a href="https://photos.pig-monkey.com/20250408_140227/"><img src="https://images.pig-monkey.com/20250408_140227/800.webp" srcset="https://images.pig-monkey.com/20250408_140227/400.webp 400w, https://images.pig-monkey.com/20250408_140227/800.webp 800w, https://images.pig-monkey.com/20250408_140227/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="601" alt="FMP"></a>
 
 It fits in the MA-1, too.

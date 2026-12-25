@@ -12,7 +12,7 @@ PragmaBed offers brackets that allow you to attach a normal head- or foot-board 
 
 The head of the bed has a ratcheting mechanism that allows it to be raised, like a hospitable bed. This is great for lounging -- I've never felt that the functionality offered by a couch justified the real estate required by a couch, but now my bed is a couch -- or when injured. The foot of the bed can also be raised, though not as high as the head. I've never actually raised the foot. I imagine it is useful if you're trying to reduce swelling in your lower legs or feet.
 
-<a href="https://www.flickr.com/photos/pigmonkey/49245665751/in/dateposted/" title="PragmaBed and Storage"><img src="https://live.staticflickr.com/65535/49245665751_270693a4fd_c.jpg" width="800" height="450" alt="PragmaBed and Storage"></a>
+<a href="https://photos.pig-monkey.com/20191219_190159_1/"><img src="https://images.pig-monkey.com/20191219_190159_1/800.webp" srcset="https://images.pig-monkey.com/20191219_190159_1/400.webp 400w, https://images.pig-monkey.com/20191219_190159_1/800.webp 800w, https://images.pig-monkey.com/20191219_190159_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="PragmaBed and Storage"></a>
 
 The legs raise the platform 13" off the ground. I keep four 40-quart [Iris Store and Slide](https://www.irisusainc.com/underbed-sliding-storage-box-40-qt-ss-ub) boxes underneath it. One holds my spare [pillow](/2018/12/pillow/) and [linens](/2019/07/linen/), one holds spare towels, one holds all of my pants, and the last holds specialized out-of-season items and a few miscellaneous items like [hats](/2010/07/the-humble-boonie-hat/).
 

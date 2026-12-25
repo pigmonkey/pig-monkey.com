@@ -18,6 +18,6 @@ I bought these lenses last December and I've removed them from the Rydons in exa
 
 If I was only going to have one pair of lenses, it'd be these. (But I like interchangeable lenses so I keep the brown lenses in my pack too.)
 
-<a href="https://www.flickr.com/photos/pigmonkey/46097942721/in/dateposted/" title="Rudy Rydon ImpactX2 Laser Red: Dark"><img src="https://farm5.staticflickr.com/4843/46097942721_525fb82624_c.jpg" width="800" height="450" alt="Rudy Rydon ImpactX2 Laser Red: Dark"></a>
+<a href="https://photos.pig-monkey.com/20181125_150240/"><img src="https://images.pig-monkey.com/20181125_150240/800.webp" srcset="https://images.pig-monkey.com/20181125_150240/400.webp 400w, https://images.pig-monkey.com/20181125_150240/800.webp 800w, https://images.pig-monkey.com/20181125_150240/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Rudy Rydon ImpactX2 Laser Red: Dark"></a>
 
-<a href="https://www.flickr.com/photos/pigmonkey/46097943091/in/dateposted/" title="Rudy Rydon ImpactX2 Laser Red: Clear"><img src="https://farm5.staticflickr.com/4849/46097943091_6cd15cb635_c.jpg" width="800" height="450" alt="Rudy Rydon ImpactX2 Laser Red: Clear"></a>
+<a href="https://photos.pig-monkey.com/20181128_131412/"><img src="https://images.pig-monkey.com/20181128_131412/800.webp" srcset="https://images.pig-monkey.com/20181128_131412/400.webp 400w, https://images.pig-monkey.com/20181128_131412/800.webp 800w, https://images.pig-monkey.com/20181128_131412/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Rudy Rydon ImpactX2 Laser Red: Clear"></a>

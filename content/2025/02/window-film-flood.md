@@ -12,6 +12,6 @@ I've been using my ZebraLight headlamp for 10 months now and haven't covered the
 
 But I did try using the film to cover the standard throw lens on the Elzetta Alpha. I switched back and forth between that and the flood lens a bit and decided I preferred the standard lens and film combination. Compared to the actual flood lens, it is just a little less floody, with a little more throw and bit more of a spot. I've been rocking that for the past 10 months, and I'm still really happy with it.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54306142169/in/dateposted/" title="Elzetta Standard Throw Lens with D-C-F Milky Window Privacy Film"><img src="https://live.staticflickr.com/65535/54306142169_bf3869a919_c.jpg" width="800" height="600" alt="Elzetta Standard Throw Lens with D-C-F Milky Window Privacy Film"/></a>
+<a href="https://photos.pig-monkey.com/20250203_200726_v1/"><img src="https://images.pig-monkey.com/20250203_200726_v1/800.webp" srcset="https://images.pig-monkey.com/20250203_200726_v1/400.webp 400w, https://images.pig-monkey.com/20250203_200726_v1/800.webp 800w, https://images.pig-monkey.com/20250203_200726_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Elzetta Standard Throw Lens with D-C-F Milky Window Privacy Film"></a>
 
 The moral of the story is that, if given the option, I probably won't buy a flood lens again. Using the film lets me purchase one lens and play in whichever world I want. Also I'm afraid of commitment.

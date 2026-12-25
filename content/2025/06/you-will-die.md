@@ -8,4 +8,4 @@ tags: quote, books
 
 [Emily Wilson](https://en.wikipedia.org/wiki/Emily_Wilson_(classicist)), in the introduction to her [excellent translation of The Iliad](https://bookshop.org/p/books/the-iliad-homer/17147944?ean=9781324001805).
 
-<a href="https://www.flickr.com/photos/pigmonkey/54620494709/in/dateposted/" title="Luncheon"><img src="https://live.staticflickr.com/65535/54620494709_b6887f264c_c.jpg" width="800" height="600" alt="Luncheon"/></a>
+<a href="https://photos.pig-monkey.com/20250628_121024/"><img src="https://images.pig-monkey.com/20250628_121024/800.webp" srcset="https://images.pig-monkey.com/20250628_121024/400.webp 400w, https://images.pig-monkey.com/20250628_121024/800.webp 800w, https://images.pig-monkey.com/20250628_121024/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Luncheon"></a>

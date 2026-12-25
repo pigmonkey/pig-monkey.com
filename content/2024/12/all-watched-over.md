@@ -4,7 +4,7 @@ Tags: llm, quote
 
 I had [They See Your Photos](https://theyseeyourphotos.com/) use the [Google Vision API](https://cloud.google.com/vision) to analyze my most recent selfie.
 
-<a href="https://www.flickr.com/photos/pigmonkey/54081998868/" title="The Pig Monkey in His Natural Habitat"><img src="https://live.staticflickr.com/65535/54081998868_8f57538196_c.jpg" width="800" height="533" alt="The Pig Monkey in His Natural Habitat"/></a>
+<a href="https://photos.pig-monkey.com/20241020_141031/"><img src="https://images.pig-monkey.com/20241020_141031/800.webp" srcset="https://images.pig-monkey.com/20241020_141031/400.webp 400w, https://images.pig-monkey.com/20241020_141031/800.webp 800w, https://images.pig-monkey.com/20241020_141031/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="The Pig Monkey in His Natural Habitat"></a>
 
 > The foreground shows a man relaxing on a portable camping chair next to his touring bicycle. The bike is heavily laden with panniers suggesting a long journey. In the background, there is a dry, scrubby landscape with low-lying vegetation and sparse trees under a clear blue sky. The location appears to be a trail or roadside somewhere in a temperate climate. The overall setting suggests a sense of adventure and self-sufficiency.
 

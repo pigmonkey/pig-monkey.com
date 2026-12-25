@@ -5,4 +5,4 @@ Slug: exploration
 
 I walked around downtown Bellingham today for a few hours.
 
-<a href="http://www.flickr.com/photos/pigmonkey/1866273611/" title="00003 by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2084/1866273611_4c3a85d94a.jpg" width="500" height="375" alt="00003" /></a>
+<a href="https://photos.pig-monkey.com/20051120_151905/"><img src="https://images.pig-monkey.com/20051120_151905/800.webp" srcset="https://images.pig-monkey.com/20051120_151905/400.webp 400w, https://images.pig-monkey.com/20051120_151905/800.webp 800w, https://images.pig-monkey.com/20051120_151905/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="00003"></a>

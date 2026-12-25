@@ -14,7 +14,7 @@ For activities like running, shorter hikes and bicycle rides I tend to err on th
 
 For a longer day-hike, the time between points could be increased to something in the neighborhood of 60 seconds. For a multi-day backpacking trip, a setting of 10 minutes or more would still provide great enough accuracy to make for a useful record of the route. I've found that being able to control these settings really opens up a lot of tracking possibilities that I would otherwise not consider for fear of battery drain.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/20116407608/in/dateposted/" title="GPSLogger"><img src="https://farm1.staticflickr.com/549/20116407608_bafd5c9a3a_c.jpg" width="800" height="534" alt="GPSLogger"></a>
+<a href="https://photos.pig-monkey.com/20150804_070054_1/"><img src="https://images.pig-monkey.com/20150804_070054_1/800.webp" srcset="https://images.pig-monkey.com/20150804_070054_1/400.webp 400w, https://images.pig-monkey.com/20150804_070054_1/800.webp 800w, https://images.pig-monkey.com/20150804_070054_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="GPSLogger"></a>
 
 ## Storing Tracks
 

@@ -4,7 +4,7 @@ Tags: gear, repair, review
 
 A few months ago I accidentally ripped out the top stitches of the pull tab on one of my [Altama OTB boots](/2018/04/otb/), making the already-large loop even larger. Normally repairing this would be a job for the [Speedy Stitcher](http://www.speedystitcher.com/), but I decided to use the excuse to try the [Patagonia Expedition Sewing Kit](https://www.patagonia.com/product/expedition-sewing-kit/12000.html).
 
-<a href="https://www.flickr.com/photos/pigmonkey/46237200491/in/dateposted/" title="Patagonia Expedition Sewing Kit"><img src="https://farm5.staticflickr.com/4876/46237200491_1624eaf0b7_c.jpg" width="800" height="450" alt="Patagonia Expedition Sewing Kit"></a>
+<a href="https://photos.pig-monkey.com/20181129_090955/"><img src="https://images.pig-monkey.com/20181129_090955/800.webp" srcset="https://images.pig-monkey.com/20181129_090955/400.webp 400w, https://images.pig-monkey.com/20181129_090955/800.webp 800w, https://images.pig-monkey.com/20181129_090955/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Patagonia Expedition Sewing Kit"></a>
 
 The Patagonia kit is a reissue of [an old piece of kit by Chouinard Equipment](https://web.archive.org/web/20181130062950/http://www.tamiasoutside.com/2012/01/10/chouinardsewingkit/). Both the old and new versions come with a chuck that is used to hold a machine needle, and a cotter pin which slides through the chuck to provide a handle. The cotter pin is also intended to aid in rethreading draw strings through a channel on a sleeping bag, pack, or jacket hood.
 
@@ -31,7 +31,7 @@ The chuck ships with two collets. One is too large to hold any of the needles I 
 
 One of the annoyances I had when using the Chouinard awl was that the chuck would often slide off the cotter pin when both of my hands were occupied on the other side of the project in creating the lock stitch. To solve this for my version, I simply added an O-ring with a 3mm interior diameter to the cotter pin. This prevents the chuck from sliding off the handle, as well as preventing it from sliding over the part of the cotter pin where I have the thread clove-hitched.
 
-<a href="https://www.flickr.com/photos/pigmonkey/46237202131/in/dateposted/" title="Expedition Awl"><img src="https://farm2.staticflickr.com/1956/46237202131_b0e9f160f5_c.jpg" width="800" height="450" alt="Expedition Awl"></a>
+<a href="https://photos.pig-monkey.com/20181207_213848/"><img src="https://images.pig-monkey.com/20181207_213848/800.webp" srcset="https://images.pig-monkey.com/20181207_213848/400.webp 400w, https://images.pig-monkey.com/20181207_213848/800.webp 800w, https://images.pig-monkey.com/20181207_213848/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Expedition Awl"></a>
 
 This version of the expedition awl -- including modified chuck, cotter pin, and O-ring -- tips the scale at 13 grams. That is 3 grams heavier than Patagonia's reissue, but cheap and easy to make. The chuck is also a bit more compact than Patagonia's.
 
@@ -70,4 +70,4 @@ The kit in its entirety weighs 42 grams. In comparison, the complete Patagonia E
 
 All considered I'm very happy with this kit. The original awl from Chouinard Equipment was a great idea, and Patagonia's reissue is perfectly serviceable. I had fun putting together my own version. It's an extremely low cost investment that provides a lot of functionality and serves to increase my resiliency on any trip of extended length, as well as being useful at home.
 
-<a href="https://www.flickr.com/photos/pigmonkey/44420084490/in/dateposted/" title="Expedition Sewing Kit"><img src="https://farm5.staticflickr.com/4869/44420084490_38fc1d630d_c.jpg" width="800" height="450" alt="Expedition Sewing Kit"></a>
+<a href="https://photos.pig-monkey.com/20181208_174654/"><img src="https://images.pig-monkey.com/20181208_174654/800.webp" srcset="https://images.pig-monkey.com/20181208_174654/400.webp 400w, https://images.pig-monkey.com/20181208_174654/800.webp 800w, https://images.pig-monkey.com/20181208_174654/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Expedition Sewing Kit"></a>

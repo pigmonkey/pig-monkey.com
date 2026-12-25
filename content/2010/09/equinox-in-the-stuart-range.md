@@ -12,25 +12,25 @@ I'm not a big fan of permits. <sup class="footnote-ref" id="fnref:permits"><a re
 
 I arrived at the trailhead near noon, where I met my first setback. The plan was to start out on the Enchantment-area trail to Eightmile lake, take the junction west to Lake Caroline, and head on over Windy Pass, which forms the boundary between the Enchantments and the normal Alpine Lakes Wilderness. I would be in the restricted area for about 6 miles. As I had assumed, day use permits for the Enchantments were available at the trailhead. But normal permits for the Alpine Lakes Wilderness? Of course not! I was slightly perturbed. It wasn't as if I was planning a cross country trip. I was going in on a trail that started here, at this very trailhead, and continued straight through the Enchantments into the Alpine Lakes Wilderness. Why would they not have permits for the Alpine Lakes here? Is the Forest Service operating under the assumption that nobody is going to <em>walk over Windy Pass on the trail that the Forest Service maintains for that very purpose</em>? Must be. No matter. I wouldn't feel right about letting a little thing like legality get in the way of my rambling. I took a day use permit and filled it out for the Enchantment part of the trip. On the back I began to write a note telling them of the plan for my trip, the impracticality of trying to control people moving by foot, and the inanity of this system in particular. I ran out of room, so I tore out a few pieces of paper from my journal and attached them. With my public service done for the day, I hit the trail.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024986660/" title="Alpine Lakes Wilderness by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4086/5024986660_8dbdbd184b_z.jpg" width="640" height="480" alt="Alpine Lakes Wilderness" /></a>
+<a href="https://photos.pig-monkey.com/20100921_131151/"><img src="https://images.pig-monkey.com/20100921_131151/800.webp" srcset="https://images.pig-monkey.com/20100921_131151/400.webp 400w, https://images.pig-monkey.com/20100921_131151/800.webp 800w, https://images.pig-monkey.com/20100921_131151/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Alpine Lakes Wilderness"></a>
 
 I had gotten to the trailhead later than planned, and the permit fiasco set me back a bit further. Since I couldn't legally sleep till I gained Windy Pass, I set a quick pace and was unable to enjoy much of the Enchantments.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024382297/" title="No Fires Above 5,000 ft. by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4107/5024382297_926793f874_z.jpg" width="640" height="480" alt="No Fires Above 5,000 ft." /></a>
+<a href="https://photos.pig-monkey.com/20100921_141619/"><img src="https://images.pig-monkey.com/20100921_141619/800.webp" srcset="https://images.pig-monkey.com/20100921_141619/400.webp 400w, https://images.pig-monkey.com/20100921_141619/800.webp 800w, https://images.pig-monkey.com/20100921_141619/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="No Fires Above 5,000 ft."></a>
 
 I slowed as I neared the pass. The trail climbing up takes a meandering route through the beautiful basin. Most flowers were gone on this, the last full day of summer, but the bright reds and oranges made up for the lack of scented petals.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024392307/" title="Windy Pass Meadow by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4092/5024392307_55d81322bf_z.jpg" width="640" height="480" alt="Windy Pass Meadow" /></a>
+<a href="https://photos.pig-monkey.com/20100921_164608/"><img src="https://images.pig-monkey.com/20100921_164608/800.webp" srcset="https://images.pig-monkey.com/20100921_164608/400.webp 400w, https://images.pig-monkey.com/20100921_164608/800.webp 800w, https://images.pig-monkey.com/20100921_164608/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Windy Pass Meadow"></a>
 
 Just before gaining the pass, I spotted a very busy (and very fat) marmot. He was <a href="http://www.flickr.com/photos/pigmonkey/5024469077/in/set-72157624909720273/">scampering all over the basin</a>, yanking out grass with his mouth. A sure sign of the changing seasons. He was no doubt gathering material for his winter shelter.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5025001662/" title="Marmot at Windy Pass by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4131/5025001662_201a18b629_z.jpg" width="640" height="480" alt="Marmot at Windy Pass" /></a>
+<a href="https://photos.pig-monkey.com/20100921_163640/"><img src="https://images.pig-monkey.com/20100921_163640/800.webp" srcset="https://images.pig-monkey.com/20100921_163640/400.webp 400w, https://images.pig-monkey.com/20100921_163640/800.webp 800w, https://images.pig-monkey.com/20100921_163640/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Marmot at Windy Pass"></a>
 
 I paused at the top of the pass. I was now safely out of the Enchantments and could once again safely sleep wherever I wished. <sup class="footnote-ref" id="fnref:signs"><a rel="footnote" href="#fn:signs" title="see footnote">2</a></sup> It is a comfort.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024395477/" title="Cascade Crest from Windy Pass by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4126/5024395477_553f4a5aa4_z.jpg" width="640" height="480" alt="Cascade Crest from Windy Pass" /></a>
+<a href="https://photos.pig-monkey.com/20100921_165648/"><img src="https://images.pig-monkey.com/20100921_165648/800.webp" srcset="https://images.pig-monkey.com/20100921_165648/400.webp 400w, https://images.pig-monkey.com/20100921_165648/800.webp 800w, https://images.pig-monkey.com/20100921_165648/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Cascade Crest from Windy Pass"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024397039/" title="View from Windy Pass by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4086/5024397039_ffc75105a5_z.jpg" width="640" height="480" alt="View from Windy Pass" /></a>
+<a href="https://photos.pig-monkey.com/20100921_165656/"><img src="https://images.pig-monkey.com/20100921_165656/800.webp" srcset="https://images.pig-monkey.com/20100921_165656/400.webp 400w, https://images.pig-monkey.com/20100921_165656/800.webp 800w, https://images.pig-monkey.com/20100921_165656/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="View from Windy Pass"></a>
 
 The trail on the west side of Windy Pass is starkly different from the east. It takes a much narrower and steeper path, heading directly down. Starting in alpine meadows, it quickly enters into forests that continue for the remainder of the descent. It had been sunny and dry the whole day, but the thick bush was still covered in dew, wetting my pants. I was grateful for my gaiters.
 
@@ -42,17 +42,17 @@ It seemed like a good morning to sleep in, so I did. I crawled out of the bag at
 
 It turns out I was only a mile north of Trout Lake. When I arrived the sun was just climbing over the ridge in the east, melting the frost off the lake's surrounding meadow, filling the air with mist. A fine start to the equinox.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024402227/" title="Morning Frost at Trout Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4087/5024402227_3fec961e7f_z.jpg" width="640" height="480" alt="Morning Frost at Trout Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100922_102448/"><img src="https://images.pig-monkey.com/20100922_102448/800.webp" srcset="https://images.pig-monkey.com/20100922_102448/400.webp 400w, https://images.pig-monkey.com/20100922_102448/800.webp 800w, https://images.pig-monkey.com/20100922_102448/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Morning Frost at Trout Lake"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024404821/" title="Rising Sun at Trout Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4146/5024404821_921c26f52e_z.jpg" width="640" height="480" alt="Rising Sun at Trout Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100922_102453/"><img src="https://images.pig-monkey.com/20100922_102453/800.webp" srcset="https://images.pig-monkey.com/20100922_102453/400.webp 400w, https://images.pig-monkey.com/20100922_102453/800.webp 800w, https://images.pig-monkey.com/20100922_102453/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Rising Sun at Trout Lake"></a>
 
 I attempted to make a breakfast of oatmeal with chia seeds, but accidentally dumped in most of the bag of chia seeds. Breakfast became chia seeds with oatmeal.
 
 With the meal finished and the sun climbing high, it was time for me to continue west. The climb to the top of Jack Ridge offered splendid views of the Trout Creek valley, back towards Windy Pass, and the many peaks of the Alpine Lakes Wilderness.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5025018362/" title="South from Jack Rdige by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4152/5025018362_5ba7500dbe_z.jpg" width="640" height="480" alt="South from Jack Rdige" /></a>
+<a href="https://photos.pig-monkey.com/20100922_112524/"><img src="https://images.pig-monkey.com/20100922_112524/800.webp" srcset="https://images.pig-monkey.com/20100922_112524/400.webp 400w, https://images.pig-monkey.com/20100922_112524/800.webp 800w, https://images.pig-monkey.com/20100922_112524/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="South from Jack Rdige"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024415777/" title="Trout Lake from Jack Ridge by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4111/5024415777_aed3339e1f_z.jpg" width="640" height="480" alt="Trout Lake from Jack Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100922_112504/"><img src="https://images.pig-monkey.com/20100922_112504/800.webp" srcset="https://images.pig-monkey.com/20100922_112504/400.webp 400w, https://images.pig-monkey.com/20100922_112504/800.webp 800w, https://images.pig-monkey.com/20100922_112504/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Trout Lake from Jack Ridge"></a>
 
 At the top of the ridge the obvious tread continued south. Had I looked at my map I would have seen that the real trail turns sharply north before beginning its descent down the opposite side -- but why take out a map when there is fine tread below my feet?
 
@@ -80,19 +80,19 @@ On the other side I exchanged sandals for boots (tying my shoe laces with one st
 
 The trail crossed back to the other side of the creek, then started heading up, aiming for Stuart Pass. It was forested, providing few views of the destination, until a sudden break provided a stunning view of <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Mount_Stuart">Mount Stuart</a>. "Well, shit," I thought. I've seen a lot of mountains, but Stuart is an awesome sight. One of the largest pieces of exposed granite in the States, carved by multiple ice ages, the only way to describe it is rugged. I had a strong temptation to abandon the trail for the mountain, but time -- or, rather, my food supply -- was against me. I continued on up to the pass.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024410123/" title="Stuart Pass by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4084/5024410123_c50aedebb6_z.jpg" width="640" height="480" alt="Stuart Pass" /></a>
+<a href="https://photos.pig-monkey.com/20100923_104710/"><img src="https://images.pig-monkey.com/20100923_104710/800.webp" srcset="https://images.pig-monkey.com/20100923_104710/400.webp 400w, https://images.pig-monkey.com/20100923_104710/800.webp 800w, https://images.pig-monkey.com/20100923_104710/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Stuart Pass"></a>
 
 Stuart pass connects Mount Stuart to neighboring Ingalls Peak, but by the time I reached the top, clouds had rolled in and obscured both mountains. Snow began to fall. I sat down for a congratulatory lunch.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024412027/" title="Mount Stuart by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4131/5024412027_fe0ac02d5f_z.jpg" width="640" height="480" alt="Mount Stuart" /></a>
+<a href="https://photos.pig-monkey.com/20100923_104726/"><img src="https://images.pig-monkey.com/20100923_104726/800.webp" srcset="https://images.pig-monkey.com/20100923_104726/400.webp 400w, https://images.pig-monkey.com/20100923_104726/800.webp 800w, https://images.pig-monkey.com/20100923_104726/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Mount Stuart"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/5025025342/" title="Ingalls Peak by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4150/5025025342_acb59fc16a_z.jpg" width="640" height="480" alt="Ingalls Peak" /></a>
+<a href="https://photos.pig-monkey.com/20100923_104731/"><img src="https://images.pig-monkey.com/20100923_104731/800.webp" srcset="https://images.pig-monkey.com/20100923_104731/400.webp 400w, https://images.pig-monkey.com/20100923_104731/800.webp 800w, https://images.pig-monkey.com/20100923_104731/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Ingalls Peak"></a>
 
 I was nearly out of the wilderness now, with nothing left to do but descend the pass and walk through the 20 mile valley of Ingalls Creek. I thought I would do only a few more miles today, and save the bulk for tomorrow. But after I left the pass the flatness of the terrain deceived me. At 4:00 PM I was only 5 miles from the end. Not wanting to end the trip that early, I stopped at the next likely spot and made camp, settling in for another warm night.
 
 The sun wakened the valley in the morning, a welcome change from yesterday's clouds and rain. I set out a few things to dry while the oats boiled and decided to enjoy a bit more of my book before breaking camp.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024474885/" title="Dawn on Ingalls Creek by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4154/5024474885_6362959c5b_z.jpg" width="640" height="480" alt="Dawn on Ingalls Creek" /></a>
+<a href="https://photos.pig-monkey.com/20100924_090851/"><img src="https://images.pig-monkey.com/20100924_090851/800.webp" srcset="https://images.pig-monkey.com/20100924_090851/400.webp 400w, https://images.pig-monkey.com/20100924_090851/800.webp 800w, https://images.pig-monkey.com/20100924_090851/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Dawn on Ingalls Creek"></a>
 
 The last few miles of trail went quickly. I arrived at the trailhead at noon, but the trip wasn't over: this <em>wasn't</em> the trailhead where I had parked. The trip was a one way hike, not a loop. So I walked out the small road to where it met <a href="https://secure.wikimedia.org/wikipedia/en/wiki/U.S._Route_97">US 97</a> in one mile, stuck out my thumb, and began the second stage of the journey.
 
@@ -112,7 +112,7 @@ Eventually I made out that he lived just a couple miles down the road. He'd just
 
 I had first stuck my thumb out on US 97 two hours ago and was almost at my destination. This last bit was a small, dirt Forest Service road. I doubted if I'd see any cars going in the right direction, but it was only 3 miles and a few thousand feet to the car. I didn't mind the walk.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5024478867/" title="End of the Road by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4125/5024478867_351a28c359_z.jpg" width="640" height="480" alt="End of the Road" /></a>
+<a href="https://photos.pig-monkey.com/20100924_135903/"><img src="https://images.pig-monkey.com/20100924_135903/800.webp" srcset="https://images.pig-monkey.com/20100924_135903/400.webp 400w, https://images.pig-monkey.com/20100924_135903/800.webp 800w, https://images.pig-monkey.com/20100924_135903/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="End of the Road"></a>
 
 A little over halfway I passed a group of guys chopping wood at the side of the road. "That looks like a lot of work," I said. "I think I'll just keep on walking." One of them joked that he'd give me a ride back down if I wanted to help, but I told him my car was at the top of the hill. "I need a ride in the other direction!" The man replied that they were almost done with the wood and he'd give me a ride up there anyway, but I only had another mile to go and was enjoying the walk. I declined.
 

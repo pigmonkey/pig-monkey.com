@@ -4,6 +4,6 @@ tags: bicycle
 
 Bicycle for scale.
 
-<a href="https://www.flickr.com/photos/pigmonkey/36653379766/in/dateposted/" title="Hanger One"><img src="https://farm5.staticflickr.com/4427/36653379766_bbabdc1b7c_c.jpg" width="800" height="450" alt="Hanger One"></a>
+<a href="https://photos.pig-monkey.com/20170819_135801_1/"><img src="https://images.pig-monkey.com/20170819_135801_1/800.webp" srcset="https://images.pig-monkey.com/20170819_135801_1/400.webp 400w, https://images.pig-monkey.com/20170819_135801_1/800.webp 800w, https://images.pig-monkey.com/20170819_135801_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Hanger One"></a>
 
-<a href="https://www.flickr.com/photos/pigmonkey/36653382206/in/dateposted/" title="Ames Research Center"><img src="https://farm5.staticflickr.com/4358/36653382206_a16c077069_c.jpg" width="800" height="450" alt="Ames Research Center"></a>
+<a href="https://photos.pig-monkey.com/20170819_140236_1/"><img src="https://images.pig-monkey.com/20170819_140236_1/800.webp" srcset="https://images.pig-monkey.com/20170819_140236_1/400.webp 400w, https://images.pig-monkey.com/20170819_140236_1/800.webp 800w, https://images.pig-monkey.com/20170819_140236_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Ames Research Center"></a>

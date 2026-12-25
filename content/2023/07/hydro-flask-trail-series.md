@@ -4,7 +4,7 @@ Tags: water, review, gear
 
 I've been using the [Hydro Flask Lightweight Trail Series](https://www.hydroflask.com/shop/bottles-drinkware/trail-series) bottles for about a year and a half. They are the first double-wall insulated stainless steel bottles I've found that are light enough for me to want to carry regularly.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53052974322/in/dateposted/" title="Hydro Flask Lightweight Trail Series"><img src="https://live.staticflickr.com/65535/53052974322_6b12f6f29c_c.jpg" width="800" height="533" alt="Hydro Flask Lightweight Trail Series"/></a>
+<a href="https://photos.pig-monkey.com/20230717_174153/"><img src="https://images.pig-monkey.com/20230717_174153/800.webp" srcset="https://images.pig-monkey.com/20230717_174153/400.webp 400w, https://images.pig-monkey.com/20230717_174153/800.webp 800w, https://images.pig-monkey.com/20230717_174153/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Hydro Flask Lightweight Trail Series"></a>
 
 I first purchased [the 21 oz](https://www.hydroflask.com/21-oz-standard-mouth-trail-series) when I happened to come across it on sale. I liked it enough to purchase [the 24 oz](https://www.hydroflask.com/24-oz-wide-mouth-trail-series) a month later when I had an REI coupon. A couple months after that I purchased [the 32 oz](https://www.hydroflask.com/32-oz-wide-mouth-trail-series) at full price.
 
@@ -26,9 +26,9 @@ The bottles are not available in a raw finish. All three of mine are in the obsi
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/53053746579/in/dateposted/" title="Hydro Flask Lightweight Trail Series: Dents"><img src="https://live.staticflickr.com/65535/53053746579_6ac3cefbb4_w.jpg" width="400" height="267" alt="Hydro Flask Lightweight Trail Series: Dents"/></a>
+        <a href="https://photos.pig-monkey.com/20230717_174328/"><img src="https://images.pig-monkey.com/20230717_174328/400.webp" srcset="https://images.pig-monkey.com/20230717_174328/400.webp 400w, https://images.pig-monkey.com/20230717_174328/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Hydro Flask Lightweight Trail Series: Dents"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/53053563131/in/dateposted/" title="Hydro Flask Lightweight Trail Series: Chipping"><img src="https://live.staticflickr.com/65535/53053563131_c184a4e822_w.jpg" width="400" height="267" alt="Hydro Flask Lightweight Trail Series: Chipping"/></a>
+        <a href="https://photos.pig-monkey.com/20230717_175155/"><img src="https://images.pig-monkey.com/20230717_175155/400.webp" srcset="https://images.pig-monkey.com/20230717_175155/400.webp 400w, https://images.pig-monkey.com/20230717_175155/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Hydro Flask Lightweight Trail Series: Chipping"></a>
     </li>
 </ul>

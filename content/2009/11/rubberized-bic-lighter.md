@@ -8,6 +8,6 @@ Here's a neat trick I picked up from <a href="http://www.youtube.com/watch?v=6hQ
 
 I thought that was a great idea. It gives you a nice, rubberized grip for the BIC and provides a simple way of always carrying waterproof tinder.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4141947730/" title="Rubberized BIC Lighter by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2485/4141947730_2106af8c48.jpg" width="375" height="500" alt="Rubberized BIC Lighter" /></a>
+<a href="https://photos.pig-monkey.com/20091128_140623/"><img src="https://images.pig-monkey.com/20091128_140623/800.webp" srcset="https://images.pig-monkey.com/20091128_140623/400.webp 300w, https://images.pig-monkey.com/20091128_140623/800.webp 600w, https://images.pig-monkey.com/20091128_140623/1600.webp 1200w" sizes="(max-width: 600px) 100vw, 600px" width="600" height="800" alt="Rubberized BIC Lighter"></a>
 
 I've now cut off pieces from a 700x35 bicycle inner-tube and made this modification to all my lighters.

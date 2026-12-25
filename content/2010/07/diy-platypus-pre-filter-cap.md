@@ -12,17 +12,17 @@ As a first attempt to solve this I started to place a bandanna over the opening 
 
 The solution (like more than a few before it) came while browsing the <a href="http://www.backpackinglight.com">BackpackingLight</a> forums.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4790268567/" title="DIY Platypus Pre-Filter Cap by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4136/4790268567_8a73e40bd3.jpg" width="500" height="375" alt="DIY Platypus Pre-Filter Cap" /></a>
+<a href="https://photos.pig-monkey.com/20100710_080541/"><img src="https://images.pig-monkey.com/20100710_080541/800.webp" srcset="https://images.pig-monkey.com/20100710_080541/400.webp 400w, https://images.pig-monkey.com/20100710_080541/800.webp 800w, https://images.pig-monkey.com/20100710_080541/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="DIY Platypus Pre-Filter Cap"></a>
 
 A <a href="http://www.ron-vik.com/filters.aspx">filter washer</a> is a rubber washer with a mesh screen in the middle. Apparently they're used in garden hoses and washing machines to remove sediment. I was able to find them easily in the plumbing section of a local hardware store.
 
 I took an old Platypus cap and drilled out the center of it. Then, with a little Gorilla Glue, glued the filter washer onto the cap. That's all there is to it! The new pre-filter cap weighs 2 grams (0.07 oz) and shouldn't cost much more than $1 to make.
 
 <ul class="thumbs">
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4790264139/" title="DIY Platypus Pre-Filter Cap by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4123/4790264139_4051511b46_m.jpg" width="240" height="180" alt="DIY Platypus Pre-Filter Cap" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4790899198/" title="DIY Platypus Pre-Filter Cap by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4120/4790899198_9c97a88aca_m.jpg" width="240" height="180" alt="DIY Platypus Pre-Filter Cap" /></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100710_080526/"><img src="https://images.pig-monkey.com/20100710_080526/400.webp" srcset="https://images.pig-monkey.com/20100710_080526/400.webp 400w, https://images.pig-monkey.com/20100710_080526/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="DIY Platypus Pre-Filter Cap"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100710_080537/"><img src="https://images.pig-monkey.com/20100710_080537/400.webp" srcset="https://images.pig-monkey.com/20100710_080537/400.webp 400w, https://images.pig-monkey.com/20100710_080537/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="DIY Platypus Pre-Filter Cap"></a></li>
 </ul>
 
 The downside to the pre-filter cap is that it does noticeably decrease the flow rate of the water. To fill the Platypus, I use a scoop made out of an older Platypus bottle with the top cut off. Without the pre-filter cap, it takes all of 30 seconds to fill the Platypus bottle. With the pre-filter cap, it takes something more like 2 minutes to fill up the bottle. I have to pour the water out of the scoop much more slowly. Because of this I'll sometimes forgo using the pre-filter cap if the water looks very clean, but the majority of the time I do use the cap. It's become a permanent addition to my pack.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4790270607/" title="DIY Platypus Pre-Filter Cap by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4135/4790270607_7428bf911f.jpg" width="500" height="375" alt="DIY Platypus Pre-Filter Cap" /></a>
+<a href="https://photos.pig-monkey.com/20100710_080641/"><img src="https://images.pig-monkey.com/20100710_080641/800.webp" srcset="https://images.pig-monkey.com/20100710_080641/400.webp 400w, https://images.pig-monkey.com/20100710_080641/800.webp 800w, https://images.pig-monkey.com/20100710_080641/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="DIY Platypus Pre-Filter Cap"></a>

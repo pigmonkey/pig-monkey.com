@@ -8,6 +8,6 @@ The weekend before last my digital camera failed miserably during an attempted b
 
 And what image should I snap to test out the new device? Well, if there's one thing I've learned from my short time on Flickr, it's that all the cool kids take <a href="http://www.flickr.com/search/?q=moleskine&w=all">pictures of their Moleskine journals</a>. I thought I'd succumb to the meme and join the crowd.
 
-<a href="http://www.flickr.com/photos/pigmonkey/2109204241/" title="Blank Pages by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2364/2109204241_e5e2b9799c.jpg" width="500" height="375" alt="Blank Pages" /></a>
+<a href="https://photos.pig-monkey.com/20071213_172842/"><img src="https://images.pig-monkey.com/20071213_172842/800.webp" srcset="https://images.pig-monkey.com/20071213_172842/400.webp 400w, https://images.pig-monkey.com/20071213_172842/800.webp 800w, https://images.pig-monkey.com/20071213_172842/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Blank Pages"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/2109978558/" title="Journal by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2329/2109978558_fbf91c5ef2.jpg" width="500" height="375" alt="Journal" /></a>
+<a href="https://photos.pig-monkey.com/20071213_172727/"><img src="https://images.pig-monkey.com/20071213_172727/800.webp" srcset="https://images.pig-monkey.com/20071213_172727/400.webp 400w, https://images.pig-monkey.com/20071213_172727/800.webp 800w, https://images.pig-monkey.com/20071213_172727/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Journal"></a>

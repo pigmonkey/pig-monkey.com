@@ -6,77 +6,77 @@ Slug: the-goat-rocks-and-the-mountain-man
 
 The <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Goat_Rocks">Goat Rocks</a> are an alpine wonderland situated between Mount Adams and Mount Rainier. The result of volcanic explosions and glacial carving, the area is high and rugged; the way mountains are supposed to be.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935702633/" title="IMG_5916 by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4117/4935702633_1a879621d6_z.jpg" width="640" height="480" alt="IMG_5916" /></a>
+<a href="https://photos.pig-monkey.com/20100825_133811/"><img src="https://images.pig-monkey.com/20100825_133811/800.webp" srcset="https://images.pig-monkey.com/20100825_133811/400.webp 400w, https://images.pig-monkey.com/20100825_133811/800.webp 800w, https://images.pig-monkey.com/20100825_133811/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="IMG_5916"></a>
 
 My entry into the area was via the Packwood Lake Trailhead. It's a popular trailhead, leading to the equally popular day-hiking destination of <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Packwood_Lake">Packwood Lake</a>. The hike is about 4.5 miles to the lake along flat and well maintained trail.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935714679/" title="Packwood Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4074/4935714679_73455283db_z.jpg" width="640" height="480" alt="Packwood Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100825_151052/"><img src="https://images.pig-monkey.com/20100825_151052/800.webp" srcset="https://images.pig-monkey.com/20100825_151052/400.webp 400w, https://images.pig-monkey.com/20100825_151052/800.webp 800w, https://images.pig-monkey.com/20100825_151052/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Packwood Lake"></a>
 
 <!--more-->
 
-At over 1.5 miles long, the lake itself is fairly large. Near the head of the lake are three different structures: <a href="http://www.flickr.com/photos/pigmonkey/4936301796/in/set-72157624828322294/">a guard station</a> (guarding what from what, I wonder?), an old <a href="http://www.flickr.com/photos/pigmonkey/4936309020/in/set-72157624828322294/">ranger station</a>, and, down the drainage a way, <a href="http://www.flickr.com/photos/pigmonkey/4936314666/in/set-72157624828322294/">a dam for generating electricity</a>. The lake itself is not in the <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Goat_Rocks_Wilderness">wilderness</a> area, but surrounded by it.
+At over 1.5 miles long, the lake itself is fairly large. Near the head of the lake are three different structures: <a href="https://photos.pig-monkey.com/20100825_150927/">a guard station</a> (guarding what from what, I wonder?), an old <a href="https://photos.pig-monkey.com/20100825_151209/">ranger station</a>, and, down the drainage a way, <a href="https://photos.pig-monkey.com/20100825_153125/">a dam for generating electricity</a>. The lake itself is not in the <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Goat_Rocks_Wilderness">wilderness</a> area, but surrounded by it.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935721701/" title="Packwood Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4123/4935721701_9a4b3457ee_z.jpg" width="640" height="480" alt="Packwood Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100825_153110/"><img src="https://images.pig-monkey.com/20100825_153110/800.webp" srcset="https://images.pig-monkey.com/20100825_153110/400.webp 400w, https://images.pig-monkey.com/20100825_153110/800.webp 800w, https://images.pig-monkey.com/20100825_153110/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Packwood Lake"></a>
 
 I stopped at Packwood Lake to munch on a bit of trail mix, then donned my pack and began the climb along the northern ridge. My destination for the day was Lost Lake, another 3.5 miles from Packwood. It's a steep walk, gaining about 2,000 feet in 2 miles. Near the top the trail breaks out of the trees into a pleasant meadow.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936321326/" title="Lunch Stop by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4095/4936321326_2253ce4a33_z.jpg" width="640" height="480" alt="Lunch Stop" /></a>
+<a href="https://photos.pig-monkey.com/20100825_171226/"><img src="https://images.pig-monkey.com/20100825_171226/800.webp" srcset="https://images.pig-monkey.com/20100825_171226/400.webp 400w, https://images.pig-monkey.com/20100825_171226/800.webp 800w, https://images.pig-monkey.com/20100825_171226/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Lunch Stop"></a>
 
 I hadn't eaten much yet during the day, so I stopped in the meadow for a late lunch.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935732947/" title="In the Goat Rocks by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4123/4935732947_dfcd6ac398_z.jpg" width="640" height="480" alt="In the Goat Rocks" /></a>
+<a href="https://photos.pig-monkey.com/20100825_171233/"><img src="https://images.pig-monkey.com/20100825_171233/800.webp" srcset="https://images.pig-monkey.com/20100825_171233/400.webp 400w, https://images.pig-monkey.com/20100825_171233/800.webp 800w, https://images.pig-monkey.com/20100825_171233/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="In the Goat Rocks"></a>
 
 I arrived at Lost Lake near 7 PM. There was one small group with horses near the eastern end of the lake. At the northwest shore I found a nice and secluded spot. I could still hear the horses whinnying occasionally, so I figured that they would act as my bear detection system for the night.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935742665/" title="Camp at Lost Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4141/4935742665_0995d50597_z.jpg" width="640" height="480" alt="Camp at Lost Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100825_192014/"><img src="https://images.pig-monkey.com/20100825_192014/800.webp" srcset="https://images.pig-monkey.com/20100825_192014/400.webp 400w, https://images.pig-monkey.com/20100825_192014/800.webp 800w, https://images.pig-monkey.com/20100825_192014/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Camp at Lost Lake"></a>
 
 After pitching the tarp I gathered a bit of wood for the fire, cooked dinner, and settled in to watch the sunset.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936337570/" title="Evening at Lost Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4094/4936337570_6c8093a321_z.jpg" width="640" height="480" alt="Evening at Lost Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100825_195428/"><img src="https://images.pig-monkey.com/20100825_195428/800.webp" srcset="https://images.pig-monkey.com/20100825_195428/400.webp 400w, https://images.pig-monkey.com/20100825_195428/800.webp 800w, https://images.pig-monkey.com/20100825_195428/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Evening at Lost Lake"></a>
 
 It was a full moon and another clear night. My headlamp wasn't necessary to find the bushes when I got up around 2 AM to make water. Before going back to bed, I wandered around a bit, playing in the moon shadows and watching the reflections on the lake.
 
 There was no rush the following morning. I took my time enjoying the oats and watching the sunrise. When I decided to go, it took only a few minutes to break camp.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935750229/" title="Sunrise at Lost Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4143/4935750229_31aa0a1ca4_z.jpg" width="640" height="480" alt="Sunrise at Lost Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100826_071231/"><img src="https://images.pig-monkey.com/20100826_071231/800.webp" srcset="https://images.pig-monkey.com/20100826_071231/400.webp 400w, https://images.pig-monkey.com/20100826_071231/800.webp 800w, https://images.pig-monkey.com/20100826_071231/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Sunrise at Lost Lake"></a>
 
 The plan for the day was to walk along Coyote Ridge to Packwood Saddle, then up to Elk Pass where I would get onto the PCT and head south aways. The trail along Coyote Ridge went through trees, and sometimes across steep, narrow and rocky ridges. Good mountain trail.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936355224/" title="Good Trail by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4142/4936355224_58416b3c59_z.jpg" width="640" height="480" alt="Good Trail" /></a>
+<a href="https://photos.pig-monkey.com/20100826_101002/"><img src="https://images.pig-monkey.com/20100826_101002/800.webp" srcset="https://images.pig-monkey.com/20100826_101002/400.webp 400w, https://images.pig-monkey.com/20100826_101002/800.webp 800w, https://images.pig-monkey.com/20100826_101002/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Good Trail"></a>
 
 It occasionally offered views to the north, south and west.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935755441/" title="Rainier from Coyote Ridge by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4117/4935755441_88eee964f5_z.jpg" width="640" height="480" alt="Rainier from Coyote Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100826_094044/"><img src="https://images.pig-monkey.com/20100826_094044/800.webp" srcset="https://images.pig-monkey.com/20100826_094044/400.webp 400w, https://images.pig-monkey.com/20100826_094044/800.webp 800w, https://images.pig-monkey.com/20100826_094044/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Rainier from Coyote Ridge"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935761485/" title="Toward Egg Bute, Old Snowy Mountain, and Johnson Peak by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4142/4935761485_e5009c36ed_z.jpg" width="640" height="480" alt="Toward Egg Bute, Old Snowy Mountain, and Johnson Peak" /></a>
+<a href="https://photos.pig-monkey.com/20100826_095558/"><img src="https://images.pig-monkey.com/20100826_095558/800.webp" srcset="https://images.pig-monkey.com/20100826_095558/400.webp 400w, https://images.pig-monkey.com/20100826_095558/800.webp 800w, https://images.pig-monkey.com/20100826_095558/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Toward Egg Bute, Old Snowy Mountain, and Johnson Peak"></a>
 
 The day had dawned clear, but clouds were slowly rolling in. By the time I got to the exposed ridge at the southern end of Coyote Ridge, the sky had filled up and strong winds were blowing in from the west. I'd debated packing it beforehand, but now I was glad to have a wind shirt with me.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935770947/" title="Portrait at Coyote Ridge by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4122/4935770947_5e2ec776f0_z.jpg" width="640" height="480" alt="Portrait at Coyote Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100826_114525/"><img src="https://images.pig-monkey.com/20100826_114525/800.webp" srcset="https://images.pig-monkey.com/20100826_114525/400.webp 400w, https://images.pig-monkey.com/20100826_114525/800.webp 800w, https://images.pig-monkey.com/20100826_114525/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Portrait at Coyote Ridge"></a>
 
 From this part of the trail I could look further south to Egg Butte, Old Snowy Mountain, and Johnson Peak. This is where the trail would lead me after climbing up to Elk Pass. But the tops were all in clouds. I could tell there would be no visibility up there. Near Old Snowy Mountain I would have to traverse the tops of two glaciers, and the trail often went along steep ledges. I would have preferred the ability to see where I was going.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936359774/" title="Coyote Ridge by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4097/4936359774_dc4af0fd24_z.jpg" width="640" height="480" alt="Coyote Ridge" /></a>
+<a href="https://photos.pig-monkey.com/20100826_105124/"><img src="https://images.pig-monkey.com/20100826_105124/800.webp" srcset="https://images.pig-monkey.com/20100826_105124/400.webp 400w, https://images.pig-monkey.com/20100826_105124/800.webp 800w, https://images.pig-monkey.com/20100826_105124/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Coyote Ridge"></a>
 
 At Packwood Saddle I stopped for a lunch break and to ponder the situation. I waited for near an hour, but the clouds were only getting thicker. The decision was made that it wouldn't be safe for me to continue to get higher. Instead, I would cut over to the Upper Lake Creek Trail and head back down to Packwood Lake.
 
 From the saddle the trail descends steeply along a forested ridge before reaching the Upper Lake Creek at the bottom. The creek itself is a small, meandering affair that drains glaciers in the high country. I can't imagine that it ever gets enough water to fill the entire gravel bar -- if it did, it would be quite the torrent. I think it's more likely that the wide area was caused largely by avalanches.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4935777109/" title="Gravel Bar and Meandering Creek by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4121/4935777109_8778cd688c_z.jpg" width="640" height="480" alt="Gravel Bar and Meandering Creek" /></a>
+<a href="https://photos.pig-monkey.com/20100826_142647/"><img src="https://images.pig-monkey.com/20100826_142647/800.webp" srcset="https://images.pig-monkey.com/20100826_142647/400.webp 400w, https://images.pig-monkey.com/20100826_142647/800.webp 800w, https://images.pig-monkey.com/20100826_142647/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Gravel Bar and Meandering Creek"></a>
 
 The trail washed out about halfway down the creek, forcing me to balance over a few thin, slippery logs to the gravel on the other side of the water. From the gravel I turned around to look back up the drainage. The clouds had indeed come in lower and thicker. I could no longer see even the saddle I had descended from an hour earlier.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936369622/" title="Johnson Peak Hidden By Clouds by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4081/4936369622_befca92745_z.jpg" width="640" height="480" alt="Johnson Peak Hidden By Clouds" /></a>
+<a href="https://photos.pig-monkey.com/20100826_143516/"><img src="https://images.pig-monkey.com/20100826_143516/800.webp" srcset="https://images.pig-monkey.com/20100826_143516/400.webp 400w, https://images.pig-monkey.com/20100826_143516/800.webp 800w, https://images.pig-monkey.com/20100826_143516/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Johnson Peak Hidden By Clouds"></a>
 
 It was near 5 PM when I arrived at the southeast head of Packwood Lake. There was a spot along the shore that looked like a good camp, so I dropped my pack and gathered wood for a fire.
 
 The wind had followed me down. It blew strong gusts across the water, causing white caps and blowing my fire all over the place. I kept it small and low so as to not start any unwanted blazes. Once or twice the sun peaked out, but clouds dominated the sky.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936385244/" title="Storm at Packwood Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4078/4936385244_39ce5bf310_z.jpg" width="640" height="480" alt="Storm at Packwood Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100826_175827/"><img src="https://images.pig-monkey.com/20100826_175827/800.webp" srcset="https://images.pig-monkey.com/20100826_175827/400.webp 400w, https://images.pig-monkey.com/20100826_175827/800.webp 800w, https://images.pig-monkey.com/20100826_175827/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Storm at Packwood Lake"></a>
 
 Sitting around in the wind for a few hours takes a mental toll. I was glad to retreat to the shelter of the tarp just after the sun went down. When pitched properly, I sometimes think it would take a hurricane to blow that thing away.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4936381086/" title="Camp at Packwood Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4100/4936381086_88282ec1da_z.jpg" width="640" height="480" alt="Camp at Packwood Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100826_171421/"><img src="https://images.pig-monkey.com/20100826_171421/800.webp" srcset="https://images.pig-monkey.com/20100826_171421/400.webp 400w, https://images.pig-monkey.com/20100826_171421/800.webp 800w, https://images.pig-monkey.com/20100826_171421/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Camp at Packwood Lake"></a>
 
 The wind blew the rest of the night, but didn't bother me. I was woken once before dawn by an owl who saw fit to hoot away in a tree above my camp.
 

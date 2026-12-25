@@ -6,7 +6,7 @@ Slug: the-new-stickpic
 
 This past summer, I <a href="http://pig-monkey.com/2009/07/07/the-stickpic/">reviewed</a> the <a href="http://thestickpic.com/">StickPic</a>, which Rodney Java, the inventor, was kind enough to send me. Last week Rodney sent me one of his new and slightly improved StickPic models.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4253241548/" title="StickPic Comparison by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2690/4253241548_47087539f7.jpg" width="500" height="375" alt="StickPic Comparison" /></a>
+<a href="https://photos.pig-monkey.com/20100106_162343/"><img src="https://images.pig-monkey.com/20100106_162343/800.webp" srcset="https://images.pig-monkey.com/20100106_162343/400.webp 400w, https://images.pig-monkey.com/20100106_162343/800.webp 800w, https://images.pig-monkey.com/20100106_162343/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="StickPic Comparison"></a>
 
 The first change is in how the markings are applied to the StickPic. According to Rodney,
 <blockquote>We now have a new machine shop producing the StickPic who cnc engraves our name and model numbers. In the past, we used a metal die stamp and stamped every StickPic by hand. This produced inconsistent results.</blockquote>
@@ -16,7 +16,7 @@ The difference is noticeable. In the old model, pictured on the left, you can se
 The next immediately noticeable difference is the nut:
 <blockquote>A new 8 star jam nut is now used which allows the user, while wearing gloves, to easily attach the StickPic to the camera.</blockquote>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4252474091/" title="StickPic Comparison by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4056/4252474091_17af6a09c5.jpg" width="500" height="375" alt="StickPic Comparison" /></a>
+<a href="https://photos.pig-monkey.com/20100106_162536/"><img src="https://images.pig-monkey.com/20100106_162536/800.webp" srcset="https://images.pig-monkey.com/20100106_162536/400.webp 400w, https://images.pig-monkey.com/20100106_162536/800.webp 800w, https://images.pig-monkey.com/20100106_162536/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="StickPic Comparison"></a>
 
 This is certainly a more significant change than the engraving. I find that it makes the StickPic easier to both attach and deattach even when not wearing gloves. The new nut is not only easier to grab, but it also <a href="http://www.flickr.com/photos/pigmonkey/4252450963/">spins more freely</a> than <a href="http://www.flickr.com/photos/pigmonkey/4252469419/">the old</a>.
 
@@ -24,8 +24,8 @@ The third and final change is the hole itself:
 <blockquote>The through hole on the new model is also slightly tapered to ensure it stays on the trekking pole more securely; it wedges in a little better.</blockquote>
 
 <ul class="thumbs">
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4253247742/" title="StickPic Comparison by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4035/4253247742_1c897ef6fe_m.jpg" width="240" height="180" alt="StickPic Comparison" /></a></li>
-	<li><a href="http://www.flickr.com/photos/pigmonkey/4252475373/" title="StickPic Comparison by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4042/4252475373_84fca1a3f7_m.jpg" width="240" height="180" alt="StickPic Comparison" /></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100106_162803/"><img src="https://images.pig-monkey.com/20100106_162803/400.webp" srcset="https://images.pig-monkey.com/20100106_162803/400.webp 400w, https://images.pig-monkey.com/20100106_162803/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="StickPic Comparison"></a></li>
+	<li><a href="https://photos.pig-monkey.com/20100106_162755/"><img src="https://images.pig-monkey.com/20100106_162755/400.webp" srcset="https://images.pig-monkey.com/20100106_162755/400.webp 400w, https://images.pig-monkey.com/20100106_162755/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="300" alt="StickPic Comparison"></a></li>
 </ul>
 
 You can see in the photos that the new Stickpic slides much further down the tip of the pole than does the old one. I'm not sure how much this contributes to security: I installed both StickPics on either one of my poles and shook them around violently. Neither came off. Granted, I didn't have the extra weight of a camera attached to either StickPic. But I've also never had my camera fall off the pole during normal use with the old StickPic.

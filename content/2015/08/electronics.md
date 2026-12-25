@@ -4,13 +4,13 @@ Tags: gear, edc
 
 I carry a selection of tools to support the electronic devices that I utilize throughout the day. This electronic support package is part of my level 2 EDC, which means it is carried in my bag. Specifically, the items are stored in a [GPP1](http://store.tripleaughtdesign.com/GPP1-Pouch) pouch attached to my [Litespeed](http://store.tripleaughtdesign.com/FAST-Pack-Litespeed). The pouch is a little larger than it needs to be for what I carry, and if size and weight constraints were more of a concern, the package could be further paired down without too great a loss in capability by removing some of the less frequently used items, but I find this selection works pretty well for my daily life.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/19589596453/in/dateposted/" title="GPP1"><img src="https://farm1.staticflickr.com/357/19589596453_9f93ac2827_c.jpg" width="800" height="450" alt="GPP1"></a>
+<a href="https://photos.pig-monkey.com/20150801_131815_1/"><img src="https://images.pig-monkey.com/20150801_131815_1/800.webp" srcset="https://images.pig-monkey.com/20150801_131815_1/400.webp 400w, https://images.pig-monkey.com/20150801_131815_1/800.webp 800w, https://images.pig-monkey.com/20150801_131815_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="GPP1"></a>
 
 The electronic devices that this package supports are primarily my [phone](http://www.sonymobile.com/gb/products/phones/xperia-z3-compact/), [helmet light](/2015/07/overtake/), and the [flashlight](http://www.elzetta.com/elzetta-alpha-1-cell-light-model-b323.html) on my belt<sup class="footnote-ref" id="fnref:kindle"><a rel="footnote" href="#fn:kindle" title="see footnote">1</a></sup>. While these items serve multiple purposes, they tend to fall into the category of critical safety devices. As such, it is important to have the accessories needed to support their regular use.
 
 I do carry a laptop between home and work, and to a lesser extent some of the items in this package support that, but for the most part the things needed to support the laptop (power adapter, peripherals, etc) live at both home and work. They're not items that I carry.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/20202378802/in/dateposted/" title="Electronic Support Package"><img src="https://farm1.staticflickr.com/429/20202378802_07775cc368_c.jpg" width="800" height="450" alt="Electronic Support Package"></a>
+<a href="https://photos.pig-monkey.com/20150729_084026_2/"><img src="https://images.pig-monkey.com/20150729_084026_2/800.webp" srcset="https://images.pig-monkey.com/20150729_084026_2/400.webp 400w, https://images.pig-monkey.com/20150729_084026_2/800.webp 800w, https://images.pig-monkey.com/20150729_084026_2/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Electronic Support Package"></a>
 
 ## Battery Pack
 
@@ -45,7 +45,7 @@ The Westone earphones came in a small hard-sided container that screws shut, pro
 
 It also looks like a tactical chew can, which amuses me<sup class="footnote-ref" id="fnref:can"><a rel="footnote" href="#fn:can" title="see footnote">2</a></sup>.
 
-<a data-flickr-embed="true" href="https://www.flickr.com/photos/pigmonkey/19587911744/in/dateposted/" title="Electronic Support Package"><img src="https://farm1.staticflickr.com/560/19587911744_4680302543_c.jpg" width="800" height="450" alt="Electronic Support Package"></a>
+<a href="https://photos.pig-monkey.com/20150729_084321_1/"><img src="https://images.pig-monkey.com/20150729_084321_1/800.webp" srcset="https://images.pig-monkey.com/20150729_084321_1/400.webp 400w, https://images.pig-monkey.com/20150729_084321_1/800.webp 800w, https://images.pig-monkey.com/20150729_084321_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Electronic Support Package"></a>
 
 ### Micro USB Cable
 

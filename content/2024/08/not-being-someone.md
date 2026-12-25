@@ -6,4 +6,4 @@ tags: quote, books, influencer
 
 Simone de Beauvoir, [The Mandarins](https://en.wikipedia.org/wiki/The_Mandarins)
 
-<a href="https://www.flickr.com/photos/pigmonkey/53898707394/in/dateposted/" title="Luncheon with Simone"><img src="https://live.staticflickr.com/65535/53898707394_a83e3e5274_c.jpg" width="800" height="600" alt="Luncheon with Simone"/></a>
+<a href="https://photos.pig-monkey.com/20240731_121111_v1/"><img src="https://images.pig-monkey.com/20240731_121111_v1/800.webp" srcset="https://images.pig-monkey.com/20240731_121111_v1/400.webp 400w, https://images.pig-monkey.com/20240731_121111_v1/800.webp 800w, https://images.pig-monkey.com/20240731_121111_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Luncheon with Simone"></a>

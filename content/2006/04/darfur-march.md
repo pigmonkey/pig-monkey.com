@@ -7,4 +7,4 @@ I went to the Darfur march today. It started off with a few speakers at Westlake
 
 There were only a hundred or so people during the speeches, but that number seemed to grow after we started marching.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157602924518537/">Pictures here</a>.
+<a href="https://photos.pig-monkey.com/albums/save-dafur/">Pictures here</a>.

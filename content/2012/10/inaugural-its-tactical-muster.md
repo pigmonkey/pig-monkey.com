@@ -8,15 +8,15 @@ The inaugural [ITS Tactical Muster](http://www.itstactical.com/centcom/its-infor
 
 [Mike](https://twitter.com/mikepetrucci), [Eric](https://twitter.com/CENTCOMSurvivor) and myself all flew in to Dallas-Forth Worth on Tuesday. We met up with Bryan, Kelly and [Matt Gambrell](https://twitter.com/mcgambrell) at the ITS offices and loaded up all the gear needed for the week.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8140418788/" title="Hitching the Trailer by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8196/8140418788_e663f58062_c.jpg" width="800" height="534" alt="Hitching the Trailer"></a>
+<a href="https://photos.pig-monkey.com/20121023_133143/"><img src="https://images.pig-monkey.com/20121023_133143/800.webp" srcset="https://images.pig-monkey.com/20121023_133143/400.webp 400w, https://images.pig-monkey.com/20121023_133143/800.webp 800w, https://images.pig-monkey.com/20121023_133143/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Hitching the Trailer"></a>
 
 The six of us drove out to [Lake Mineral Wells State Park](http://www.tpwd.state.tx.us/state-parks/lake-mineral-wells) to begin the setup and finalize our class preparations. We had rented a building for our kitchen and indoor classroom. We also had our own private ring of camp sites, far from where any other campers would be.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8140422978/" title="Ghost Hunters by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8336/8140422978_c6d851075d_c.jpg" width="800" height="534" alt="Ghost Hunters"></a>
+<a href="https://photos.pig-monkey.com/20121023_150341_1/"><img src="https://images.pig-monkey.com/20121023_150341_1/800.webp" srcset="https://images.pig-monkey.com/20121023_150341_1/400.webp 400w, https://images.pig-monkey.com/20121023_150341_1/800.webp 800w, https://images.pig-monkey.com/20121023_150341_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Ghost Hunters"></a>
 
 The following day, Matt Fiddler of [SerePick](http://www.serepick.com/) and Nathan Morrison of [Morrison Industries](http://morrisonindustries.com/) and [The Morrison System](http://www.morrisonsystem.com/) arrived and assisted with our setup. One of the projects that needed to be completed that day was the building of a POW camp -- something that I had suggested as part of the FTX that the students would be surprised with on Saturday night.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8140428916/" title="POW Camp: Under Construction by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8474/8140428916_96ac35f666_c.jpg" width="800" height="534" alt="POW Camp: Under Construction"></a>
+<a href="https://photos.pig-monkey.com/20121024_111430/"><img src="https://images.pig-monkey.com/20121024_111430/800.webp" srcset="https://images.pig-monkey.com/20121024_111430/400.webp 400w, https://images.pig-monkey.com/20121024_111430/800.webp 800w, https://images.pig-monkey.com/20121024_111430/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="POW Camp: Under Construction"></a>
 
 On Thursday the students arrived, along with [Caleb Causey](http://lonestarmedics.com/), our final instructor. From there on it was a flurry of activity. I didn't take many photos.
 
@@ -26,11 +26,11 @@ Saturday began with Nate teaching a basic rappelling class. During the downtime 
 
 Most of us only had a few hours of sleep that night. Sunday got off to a slow start. The day's only class was Caleb Causey's medical course. Afterwards we gave out awards, wrapped-up the event, and said our goodbyes.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8140410027/" title="Stop the Bleeding by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8049/8140410027_e340be3a5b_c.jpg" width="800" height="534" alt="Stop the Bleeding"></a>
+<a href="https://photos.pig-monkey.com/20121028_073112/"><img src="https://images.pig-monkey.com/20121028_073112/800.webp" srcset="https://images.pig-monkey.com/20121028_073112/400.webp 400w, https://images.pig-monkey.com/20121028_073112/800.webp 800w, https://images.pig-monkey.com/20121028_073112/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Stop the Bleeding"></a>
 
 Matt Gambrell, who is the artist responsible for the ITS patch and t-shirt designs, is also a cook. He served as chef for the Muster, waking up early to dish up three amazing meals per day. We jokingly referred to the event as an eating experience with a few classes thrown in between meals.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8140392549/" title="Prepping the Kitchen by Pig Monkey, on Flickr"><img src="https://farm9.staticflickr.com/8054/8140392549_51fb31f78c_c.jpg" width="800" height="534" alt="Prepping the Kitchen"></a>
+<a href="https://photos.pig-monkey.com/20121023_154753/"><img src="https://images.pig-monkey.com/20121023_154753/800.webp" srcset="https://images.pig-monkey.com/20121023_154753/400.webp 400w, https://images.pig-monkey.com/20121023_154753/800.webp 800w, https://images.pig-monkey.com/20121023_154753/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="Prepping the Kitchen"></a>
 
 Despite being involved with ITS for over two years, this was my first time meeting the rest of the crew. I enjoyed meeting them all and building our relationships. The other instructors -- Nate, Matt and Caleb -- are all experts in their fields. I learned something in all of their classes and it was an honor to be included in their company. It was frustrating for all of us to need to compress our subjects into a 4-hour block, but everyone succeeded and the combined total of training that we were able to pull off in two-and-a-half days of instruction was amazing. The students, too, were top notch. Before the event I was anxious about what kind of people would attend. I had no reason to be. Some of them turned out to be readers of this blog (clearly they are gentlemen of good taste). We all enjoyed quality conversation.
 

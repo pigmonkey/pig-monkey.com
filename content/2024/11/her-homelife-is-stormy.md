@@ -12,10 +12,10 @@ I prefer to interpret this as if he could have put up with the affairs, the coke
 
 <ul class="thumbs">
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/54167458485/in/dateposted/" title="Portrait de Mrs. Bush, Tamara de Lempicka"><img src="https://live.staticflickr.com/65535/54167458485_c482415f2f.jpg" width="377" height="500" alt="Portrait de Mrs. Bush, Tamara de Lempicka"/></a>
+        <a href="https://photos.pig-monkey.com/20241123_122137_v1/"><img src="https://images.pig-monkey.com/20241123_122137_v1/800.webp" srcset="https://images.pig-monkey.com/20241123_122137_v1/400.webp 302w, https://images.pig-monkey.com/20241123_122137_v1/800.webp 603w, https://images.pig-monkey.com/20241123_122137_v1/1600.webp 1206w" sizes="(max-width: 603px) 100vw, 603px" width="603" height="800" alt="Portrait de Mrs. Bush, Tamara de Lempicka"></a>
     </li>
     <li>
-        <a href="https://www.flickr.com/photos/pigmonkey/54167005486/in/dateposted/" title="Young Woman in Green, Tamara de Lempicka"><img src="https://live.staticflickr.com/65535/54167005486_8c4d052e1c.jpg" width="375" height="500" alt="Young Woman in Green, Tamara de Lempicka"/></a>
+        <a href="https://photos.pig-monkey.com/20241123_121838_v1/"><img src="https://images.pig-monkey.com/20241123_121838_v1/800.webp" srcset="https://images.pig-monkey.com/20241123_121838_v1/400.webp 300w, https://images.pig-monkey.com/20241123_121838_v1/800.webp 600w, https://images.pig-monkey.com/20241123_121838_v1/1600.webp 1200w" sizes="(max-width: 600px) 100vw, 600px" width="600" height="800" alt="Young Woman in Green, Tamara de Lempicka"></a>
     </li>
 </ul>
 

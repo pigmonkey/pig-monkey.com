@@ -11,4 +11,4 @@ After about 1.5 miles cross-country, I decided to turn around, having made it al
 
 The views from the crest rivaled that of Alta; I was able to hang my feet over the jagged, immense cliff on the eastern side while stopping for a snack. The attempt was not wasted. Some day I'll make my way back.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157603095227826/" title="Photo Sharing"><img src="http://farm3.static.flickr.com/2103/1974662368_07807efcee.jpg" width="500" height="375" alt="Mt. Silliman" /></a>
+<a href="https://photos.pig-monkey.com/albums/mt.-silliman/"><img src="https://images.pig-monkey.com/20070815_130303/800.webp" srcset="https://images.pig-monkey.com/20070815_130303/400.webp 400w, https://images.pig-monkey.com/20070815_130303/800.webp 800w, https://images.pig-monkey.com/20070815_130303/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Mt. Silliman"></a>

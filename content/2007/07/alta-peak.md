@@ -9,4 +9,4 @@ Today, I drove myself down to the Lodgepole area, with intention of taking a jau
 
 I did make it to the 11,204 feet summit and the views (this being my first time in the high Sierra) were stunning, despite the haze of pollution from the West.
 
-For your enjoyment are some <a href="http://www.flickr.com/photos/pigmonkey/sets/72157603096287137/">pictures and videos</a> taken along the way (any chattering in the background of the videos is my radio).
+For your enjoyment are some <a href="https://photos.pig-monkey.com/albums/alta-peak/">pictures and videos</a> taken along the way (any chattering in the background of the videos is my radio).

@@ -6,7 +6,7 @@ Over the years I've developed a small toiletry kit that satisfies the needs for 
 
 If I know I'm going to be gone overnight, I'll grab another MLD cube that I keep packed with [a toothbrush](/2020/01/toothbrush-maintenance/), a small bottle of [toothpowder](/2020/11/ecodent/), and floss. If I know I'm going to be gone multiple days, I'll add a bar of soap and shaving supplies. The following is just what I find it worthwhile to carry in my backpack everyday.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51625212997/in/dateposted/" title="EDC Toiletry Kit"><img src="https://live.staticflickr.com/65535/51625212997_e5c132c834_c.jpg" width="800" height="533" alt="EDC Toiletry Kit"></a>
+<a href="https://photos.pig-monkey.com/20211024_124903/"><img src="https://images.pig-monkey.com/20211024_124903/800.webp" srcset="https://images.pig-monkey.com/20211024_124903/400.webp 400w, https://images.pig-monkey.com/20211024_124903/800.webp 800w, https://images.pig-monkey.com/20211024_124903/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="EDC Toiletry Kit"></a>
 
 ## Hand Sanitizer
 
@@ -50,4 +50,4 @@ As previously discussed, [I carry 2.5" Westcott Titanium Scissors](/2019/09/west
 
 I carry the [titanium version](https://countycomm.com/products/tweezers-tick-splinter-removal?variant=28469711750) of [Uncle Bill's Sliver Grippers](http://www.slivergripper.net/). Tweezers are something I almost never use, but when I need them there is no substitute. The titanium offers no functional advantage over the stainless steel variant, but titanium is cool.
 
-<a href="https://www.flickr.com/photos/pigmonkey/51625207412/in/dateposted/" title="EDC Toiletry Kit"><img src="https://live.staticflickr.com/65535/51625207412_1fdd395c03_c.jpg" width="800" height="533" alt="EDC Toiletry Kit"></a>
+<a href="https://photos.pig-monkey.com/20211024_124323_v1/"><img src="https://images.pig-monkey.com/20211024_124323_v1/800.webp" srcset="https://images.pig-monkey.com/20211024_124323_v1/400.webp 400w, https://images.pig-monkey.com/20211024_124323_v1/800.webp 800w, https://images.pig-monkey.com/20211024_124323_v1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="EDC Toiletry Kit"></a>

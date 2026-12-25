@@ -49,4 +49,4 @@ I drove back to the dorms to get Wade and Jordon up. After they packed, we drove
 <b>Saturday</b>
 We explored Astoria a bit more, then Wade and I got back on the road again. We headed north on 101 for a while, headed East to Olympia, then got back on i-5 and went home, arriving at about 7pm.
 
-<a href="http://www.flickr.com/photos/pigmonkey/sets/72157602951042625/">Photos here</a>.
+<a href="https://photos.pig-monkey.com/albums/spring-break-2006/">Photos here</a>.

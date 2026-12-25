@@ -4,7 +4,7 @@ Tags: gear, bicycle
 
 I broke the drive-side crank on my [New Albion XDT crankset](http://newalbioncycles.com/xdt-crankset). I have strong legs.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53582460936/in/dateposted/" title="New Albion XDT Crank Break"><img src="https://live.staticflickr.com/65535/53582460936_9b706fdb27_c.jpg" width="800" height="533" alt="New Albion XDT Crank Break"/></a>
+<a href="https://photos.pig-monkey.com/20240310_114727/"><img src="https://images.pig-monkey.com/20240310_114727/800.webp" srcset="https://images.pig-monkey.com/20240310_114727/400.webp 400w, https://images.pig-monkey.com/20240310_114727/800.webp 800w, https://images.pig-monkey.com/20240310_114727/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="New Albion XDT Crank Break"></a>
 
 The crankset was only 5 years old. I don't track distance, so I don't know what sort of mileage it had -- more than 10,000 miles and less than 100,000, on a healthy mixture of pavement and dirt -- but it is certainly too new for these sorts of shenanigans.
 
@@ -18,7 +18,7 @@ I bought their [full triple crankset](https://www.rivbike.com/products/silver-cr
 
 The Silver seems to have a slightly wider [Q factor](https://en.wikipedia.org/wiki/Q_factor_(bicycles)) than a Sugino or any of its clones. I run a [Phil Wood bottom bracket](https://phil-wood-co.myshopify.com/collections/square-taper-bottom-brackets/products/stainless-steel-square-taper-bottom-bracket-jis-taper-1?variant=559186325) with a 113mm spindle, just like God intended. After slapping on the Silver, I was getting some chain rub on the big chainring when in the two outermost sprockets on the cassette. I was able to adjust the derailleur to account for this, but that makes me think that a couple millimeter shorter spindle would be needed to maintain the same Q factor as I had before. The difference is minor enough that I don't notice it when actually pedalling. It rides great. And it looks pretty good too.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53582687643/in/dateposted/" title="Rivendell Silver Crank"><img src="https://live.staticflickr.com/65535/53582687643_a87aa2efc0_c.jpg" width="800" height="533" alt="Rivendell Silver Crank"/></a>
+<a href="https://photos.pig-monkey.com/20240309_133229/"><img src="https://images.pig-monkey.com/20240309_133229/800.webp" srcset="https://images.pig-monkey.com/20240309_133229/400.webp 400w, https://images.pig-monkey.com/20240309_133229/800.webp 800w, https://images.pig-monkey.com/20240309_133229/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Rivendell Silver Crank"></a>
 
 The other options that turned up in my search all disappointed in one way or another.
 
@@ -32,4 +32,4 @@ If I had been displeased with the Silver, I would have purchased a [Spa Cycles T
 
 But as it is I'm very happy with the Silver cranks. If you need a well designed and well built square taper triple crank -- and who doesn't -- I'd say just buy one of those and be done with it. I see no reason why the cranks shouldn't last me forever. When I need new chainrings, if I don't want to go with the 44x34x24 gearing from Rivendell, I'll probably buy the [Spécialités T.A.](https://specialites-ta.com/) rings that [Spa Cycles sells](https://spacycles.co.uk/m8b0s113p0/Drivetrain/Chainrings-TA). (I'm pretty anal about [staying on top of chain wear](/2020/03/measuring-chain-wear/), so it may be a while.)
 
-<a href="https://www.flickr.com/photos/pigmonkey/53582465971/in/dateposted/" title="Battery McIndoe"><img src="https://live.staticflickr.com/65535/53582465971_90ac97c3df_c.jpg" width="800" height="533" alt="Battery McIndoe"/></a>
+<a href="https://photos.pig-monkey.com/20240309_133723/"><img src="https://images.pig-monkey.com/20240309_133723/800.webp" srcset="https://images.pig-monkey.com/20240309_133723/400.webp 400w, https://images.pig-monkey.com/20240309_133723/800.webp 800w, https://images.pig-monkey.com/20240309_133723/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Battery McIndoe"></a>

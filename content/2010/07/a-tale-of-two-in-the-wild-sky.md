@@ -8,13 +8,13 @@ Having been <a href="http://pig-monkey.com/2010/07/20/a-few-days-in-the-glacier-
 
 We settled on heading into the <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Wild_Sky_Wilderness">Wild Sky Wilderness</a>. I would lead him <a href="http://pig-monkey.com/2009/09/25/wild-sky/">back to Eagle Lake</a>, where we would spend the first night. The next day we would climb the ridge of Townsend Mountain, descend down the opposite side, and make our way to Sunset Lake for our second night. From there, we would hike out on the third day.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844195800/" title="Avagdu Prepares to Filter Water by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4111/4844195800_b8a2e142a4.jpg" width="500" height="375" alt="Avagdu Prepares to Filter Water" /></a>
+<a href="https://photos.pig-monkey.com/20100726_132050/"><img src="https://images.pig-monkey.com/20100726_132050/800.webp" srcset="https://images.pig-monkey.com/20100726_132050/400.webp 400w, https://images.pig-monkey.com/20100726_132050/800.webp 800w, https://images.pig-monkey.com/20100726_132050/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu Prepares to Filter Water"></a>
 
 <!--more-->
 
 When we arrived at the trailhead in the early afternoon it was hot -- somewhere in the upper 80 degrees Fahrenheit. Too hot for hauling around a pack, but luckily the short, flat hike to the first destination of Barclay Lake was mostly in the shade. From there we would head up, and I hoped the higher elevations would be cooler.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843582259/" title="Mount Baring by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4084/4843582259_c3c73bdd85.jpg" width="500" height="375" alt="Mount Baring" /></a>
+<a href="https://photos.pig-monkey.com/20100726_134623/"><img src="https://images.pig-monkey.com/20100726_134623/800.webp" srcset="https://images.pig-monkey.com/20100726_134623/400.webp 400w, https://images.pig-monkey.com/20100726_134623/800.webp 800w, https://images.pig-monkey.com/20100726_134623/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Mount Baring"></a>
 
 I've traveled to Eagle Lake via Barclay Lake a half dozen or so times, but the sight of the steep north face of Mount Baring jutting up from the lake basin never fails to impress. On the drive over I had told Avagdu that only yesterday <a href="http://seattletimes.nwsource.com/html/localnews/2012459596_base28m.html">a base-jumper had died leaping off Baring when her parachute failed to open</a>. The death is tragic, but still, I felt, like Ed, the need to congratulate her taste.
 
@@ -22,29 +22,29 @@ I've traveled to Eagle Lake via Barclay Lake a half dozen or so times, but the s
 
 - <a href="https://secure.wikimedia.org/wikipedia/en/wiki/Edward_Abbey">Edward Abbey</a>, Desert Solitaire</blockquote>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843588925/" title="Trail Marker by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4087/4843588925_15c3607649.jpg" width="500" height="375" alt="Trail Marker" /></a>
+<a href="https://photos.pig-monkey.com/20100726_144437/"><img src="https://images.pig-monkey.com/20100726_144437/800.webp" srcset="https://images.pig-monkey.com/20100726_144437/400.webp 400w, https://images.pig-monkey.com/20100726_144437/800.webp 800w, https://images.pig-monkey.com/20100726_144437/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Trail Marker"></a>
 
 At Barclay Lake, the official trail ends. We turned north and headed up the steep slope to Stone Lake, which sits in a small saddle at the top of the ridge. The first half of the route is through forest. It's a popular route, so a trail made by the many feet of travelers is vaguely visible. The way is also marked by occasional flagging, which I always have a difficult time spotting on the way up. (On the way down, sticking to the route is easy.)
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843602381/" title="Avagdu Records the Trail by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4108/4843602381_849988a7e5.jpg" width="500" height="375" alt="Avagdu Records the Trail" /></a>
+<a href="https://photos.pig-monkey.com/20100726_154606/"><img src="https://images.pig-monkey.com/20100726_154606/800.webp" srcset="https://images.pig-monkey.com/20100726_154606/400.webp 400w, https://images.pig-monkey.com/20100726_154606/800.webp 800w, https://images.pig-monkey.com/20100726_154606/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu Records the Trail"></a>
 
 After breaking out of the trees we entered the boulder field. Here the route is marked by cairns, but at this point the way is obvious enough that the markers aren't really needed -- at least, the way is obvious enough to me after having ascended and descended the field a few times before!
 
 At Stone Lake we stopped for a breather. We had gained enough elevation that the temperature was no longer uncomfortably hot, but still pleasant. While waiting for Avagdu to reach the lake, I ate an apple that I had been carrying.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843605049/" title="Paradise Meadow and Merchant Peak by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4110/4843605049_ce441fc6a9.jpg" width="500" height="375" alt="Paradise Meadow and Merchant Peak" /></a>
+<a href="https://photos.pig-monkey.com/20100726_162549/"><img src="https://images.pig-monkey.com/20100726_162549/800.webp" srcset="https://images.pig-monkey.com/20100726_162549/400.webp 400w, https://images.pig-monkey.com/20100726_162549/800.webp 800w, https://images.pig-monkey.com/20100726_162549/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Paradise Meadow and Merchant Peak"></a>
 
 From Stone Lake it was only a short 15 minute walk through Paradise Meadow to our day's destination of Eagle Lake. I warned Avagdu that the meadow would be extremely muddy, but in fact it was surprisingly dry. I had been in the area earlier in the year and later in the year, but never had I visited in late July, so clearly my predictions were off.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844231836/" title="Avagdu Contemplates How to Stay Dry by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4107/4844231836_60f7a55c54.jpg" width="500" height="375" alt="Avagdu Contemplates How to Stay Dry" /></a>
+<a href="https://photos.pig-monkey.com/20100726_162950/"><img src="https://images.pig-monkey.com/20100726_162950/800.webp" srcset="https://images.pig-monkey.com/20100726_162950/400.webp 400w, https://images.pig-monkey.com/20100726_162950/800.webp 800w, https://images.pig-monkey.com/20100726_162950/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu Contemplates How to Stay Dry"></a>
 
 I enjoyed the pleasant walk through green grass, trying to avoid the occasional mud patch, and jumping over the creek as it meandered through the meadow. We spotted a few frogs jumping around, and one or two small trout in the creek.
 
 As we approached Eagle Lake I saw a tent in the clearing on the edge of the lake at the south side of the creek. There was no one there, so we ventured over to the cabin to see if anyone was about. At the cabin was a family of three fishing the lake. They had spent the previous night at the lake and were planning on one more at the same site before heading out in the morrow. There had been no luck fishing, which surprised me as you usually can barely throw a rock into the lake without hitting a trout. We talked about Townsend and what lay on the other side before I suggested Avagdu take a look inside the cabin.
 
-It's a neat place. I don't enjoy spending the night inside: it's small and dark and smelly and the mice always want to share the bed -- much better to spend the night under the stars -- but I enjoy visiting. The cabin looked to be in good repair and was cleaner than the last time I visited (in early February of this year). One new addition that caught my eye was a small inner tube tucked away in the corner. I had visions of floating about the lake, followed by visions of being extremely cold. But the latter was not enough to deter me. I knew that I could not echo <a href="https://twitter.com/SHAQ/statuses/1405672066">the timeless lament of Shaquille O'Neal</a> (particularly since I had used that quote as my email signature for the better part of a year and even had the piece of zen wisdom inscribed on <a href="http://www.flickr.com/photos/pigmonkey/3868768303/">a bright yellow pin</a>).
+It's a neat place. I don't enjoy spending the night inside: it's small and dark and smelly and the mice always want to share the bed -- much better to spend the night under the stars -- but I enjoy visiting. The cabin looked to be in good repair and was cleaner than the last time I visited (in early February of this year). One new addition that caught my eye was a small inner tube tucked away in the corner. I had visions of floating about the lake, followed by visions of being extremely cold. But the latter was not enough to deter me. I knew that I could not echo <a href="https://twitter.com/SHAQ/statuses/1405672066">the timeless lament of Shaquille O'Neal</a> (particularly since I had used that quote as my email signature for the better part of a year and even had the piece of zen wisdom inscribed on <a href="https://photos.pig-monkey.com/20090829_132546/">a bright yellow pin</a>).
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843618119/" title="First Night Camp by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4088/4843618119_497cd78fd6.jpg" width="500" height="375" alt="First Night Camp" /></a>
+<a href="https://photos.pig-monkey.com/20100726_173327/"><img src="https://images.pig-monkey.com/20100726_173327/800.webp" srcset="https://images.pig-monkey.com/20100726_173327/400.webp 400w, https://images.pig-monkey.com/20100726_173327/800.webp 800w, https://images.pig-monkey.com/20100726_173327/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="First Night Camp"></a>
 
 We left the cabin to go make camp. My preferred site was on the opposite side of the creek that drains the lake. There was one clear, flat spot that I usually used for my tarp, but no other spot that was ideal for Avagdu. Since I intended to pitch the tarp in an elevated manner, we decided that there would be plenty of room for both of us to sleep below it. The chance of rain that night was slight, anyways.
 
@@ -56,7 +56,7 @@ As Avagdu swam, I slowly attempted to follow, but it was difficult to propel the
 
 We figured out how the spin-cast reel worked and, after only a couple tips, Avagdu was casting out to the lake. I gave it a couple shots as well, but neither of us had any bites.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843628339/" title="Eagle Lake and Merchant Peak by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4092/4843628339_6b0081604e.jpg" width="500" height="375" alt="Eagle Lake and Merchant Peak" /></a>
+<a href="https://photos.pig-monkey.com/20100727_092641/"><img src="https://images.pig-monkey.com/20100727_092641/800.webp" srcset="https://images.pig-monkey.com/20100727_092641/400.webp 400w, https://images.pig-monkey.com/20100727_092641/800.webp 800w, https://images.pig-monkey.com/20100727_092641/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Eagle Lake and Merchant Peak"></a>
 
 Soon the sun fell beneath the peak of Merchant. Though there were still many hours till dark, neither of us wished to be standing around wet without the direct warmth of the sun. We walked back to camp.
 
@@ -66,7 +66,7 @@ We both wanted a fire to dry our things. Easy to gather wood was scarce in the a
 
 As the sun set the bugs came out in force. They bothered me a bit, but were bearable. Avagdu, however, they loved. He couldn't go more than a minute without waving his hands around and slapping himself. I had packed along a bottle of a natural insect repellent that I was skeptical of, but wished to test further. After trying it out, Avagdu concurred with my conclusion that the repellent worked great for ten or fifteen minutes, but then failed. Still, we had the smoke of the fire to protect us.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843621631/" title="Preparing to Leave by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4126/4843621631_6a73417a7d.jpg" width="500" height="375" alt="Preparing to Leave" /></a>
+<a href="https://photos.pig-monkey.com/20100727_090441/"><img src="https://images.pig-monkey.com/20100727_090441/800.webp" srcset="https://images.pig-monkey.com/20100727_090441/400.webp 400w, https://images.pig-monkey.com/20100727_090441/800.webp 800w, https://images.pig-monkey.com/20100727_090441/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Preparing to Leave"></a>
 
 The following day we rose around 7 AM, breakfasted, and broke camp. Shouldering our packs, we headed for the ridge of Townsend Mountain that lay along the north side of the lake.
 
@@ -74,13 +74,13 @@ The first part of the route was through thick bush, but this quickly led to an e
 
 After the talus it was back into the bush. I enjoy off-trail travel, but the trouble is that when making my own way, I have a tendency to always go straight up and make nary a switchback. A defect in my character, perhaps. No matter. Switchbacks are luxuries, not necessities.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843637915/" title="Merchant Peak from Townsend by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4112/4843637915_96701d26fe.jpg" width="500" height="375" alt="Merchant Peak from Townsend" /></a>
+<a href="https://photos.pig-monkey.com/20100727_103208/"><img src="https://images.pig-monkey.com/20100727_103208/800.webp" srcset="https://images.pig-monkey.com/20100727_103208/400.webp 400w, https://images.pig-monkey.com/20100727_103208/800.webp 800w, https://images.pig-monkey.com/20100727_103208/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Merchant Peak from Townsend"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843636423/" title="Looking East to Steven's Pass from Townsend by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4085/4843636423_e19f9d2186.jpg" width="500" height="375" alt="Looking East to Steven's Pass from Townsend" /></a>
+<a href="https://photos.pig-monkey.com/20100727_103144/"><img src="https://images.pig-monkey.com/20100727_103144/800.webp" srcset="https://images.pig-monkey.com/20100727_103144/400.webp 400w, https://images.pig-monkey.com/20100727_103144/800.webp 800w, https://images.pig-monkey.com/20100727_103144/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Looking East to Steven's Pass from Townsend"></a>
 
 Breaking through the bush we entered an open area of rock. This was a little over halfway up the mountain. We stopped for a breather and to enjoy the view.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844257784/" title="Cairn on Townsend by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4148/4844257784_dda0676558.jpg" width="500" height="375" alt="Cairn on Townsend" /></a>
+<a href="https://photos.pig-monkey.com/20100727_105510/"><img src="https://images.pig-monkey.com/20100727_105510/800.webp" srcset="https://images.pig-monkey.com/20100727_105510/400.webp 400w, https://images.pig-monkey.com/20100727_105510/800.webp 800w, https://images.pig-monkey.com/20100727_105510/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Cairn on Townsend"></a>
 
 Observing the face of the mountain from below I had pointed out this large face of rock to Avagdu, saying "See that rock? We don't want to go up it, so we'll just hug the edge and make our way around. We'll come above it and then have only a short skip to the top." A good plan. But near the rock on which we sat I spotted a cairn, and another beyond it. This seemed to suggest that there was a safe route across the field. Okay, I said to myself. I had never been up here before, so thought to trust to the judgment of my predecessors on the mountain. We donned our packs, and I led Avagdu off in the direction of the markers.
 
@@ -124,21 +124,21 @@ The bushes were thick. I poked around a bit and, not finding anything, climbed b
 
 I knew that my internal frustration toward Avagdu was unjustified. I was supposed to be the experienced one who was leading this little venture. I could only blame myself for anything that occurred. It pointed at my own mental exhaustion. We both needed to sit down, hydrate, and eat something. In the distance below us I could spot the rock that we rested on as soon as we had broken out of the tree line on the way up. I took off for that.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843644105/" title="Avagdu Descends Townsend by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4083/4843644105_8e179477b7.jpg" width="500" height="375" alt="Avagdu Descends Townsend" /></a>
+<a href="https://photos.pig-monkey.com/20100727_134511/"><img src="https://images.pig-monkey.com/20100727_134511/800.webp" srcset="https://images.pig-monkey.com/20100727_134511/400.webp 400w, https://images.pig-monkey.com/20100727_134511/800.webp 800w, https://images.pig-monkey.com/20100727_134511/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu Descends Townsend"></a>
 
 From there it was only an hour's easy climb back down to the lake, so I didn't have any problem draining my last liter of water. After drinking, I threw down a Clif Bar. Feeling much better after that, I yelled out a bit of guidance to Avagdu, who was a little ways behind me but doing a good job of making his way down. As he approached, he teased me, saying my problem was that I confused backpacking with mountaineering. I smiled, but replied honestly that in my book they were the same thing. I couldn't spot a difference. Later, I reminded him that before heading out I had told him that this would be an easy, mellow trip. "I'm a man of my word," I said.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844265364/" title="Avagdu Descends Townsend by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4088/4844265364_568d6231ac.jpg" width="500" height="375" alt="Avagdu Descends Townsend" /></a>
+<a href="https://photos.pig-monkey.com/20100727_150214/"><img src="https://images.pig-monkey.com/20100727_150214/800.webp" srcset="https://images.pig-monkey.com/20100727_150214/400.webp 400w, https://images.pig-monkey.com/20100727_150214/800.webp 800w, https://images.pig-monkey.com/20100727_150214/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Avagdu Descends Townsend"></a>
 
 After Avagdu had drank and eaten something, I led the way back down. I broke off from the marked route after a few hundred feet, favoring what looked like a more direct path. It went through a bit thicker bush, but I still think it ended up being a quicker descent.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844268992/" title="Second Camp by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4132/4844268992_c9f80627a1.jpg" width="500" height="375" alt="Second Camp" /></a>
+<a href="https://photos.pig-monkey.com/20100727_153203/"><img src="https://images.pig-monkey.com/20100727_153203/800.webp" srcset="https://images.pig-monkey.com/20100727_153203/400.webp 400w, https://images.pig-monkey.com/20100727_153203/800.webp 800w, https://images.pig-monkey.com/20100727_153203/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Second Camp"></a>
 
 Since the family of three had gone, we decided to make camp in the larger clearing opposite the creek from where we had camped the previous night. I quickly threw up my tarp, filled up my water containers, gathered some firewood, and cooked an early dinner while Avagdu was still pitching his own tarp. It was about 5 PM. We were both glad to be back at the lake, and I had my mind set on that inner tube and fishing rod again. After Avagdu pitched his tarp, he helped to gather a bit more wood before filtering water for himself. I had finished my rice before he started to cook his own meal, but I waited around for a bit to get a little digestion happening before getting into the lake.
 
 When I jumped on the tube, the cold water was invigorating and refreshing. I kicked around the lake a little bit while Avagdu ate his meal. Eventually I tired of that and thought I would see what I could do about getting some line wet.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843664275/" title="Reflection and Driftwood in Eagle Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4148/4843664275_f70ff587e6.jpg" width="500" height="375" alt="Reflection and Driftwood in Eagle Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100728_082350/"><img src="https://images.pig-monkey.com/20100728_082350/800.webp" srcset="https://images.pig-monkey.com/20100728_082350/400.webp 400w, https://images.pig-monkey.com/20100728_082350/800.webp 800w, https://images.pig-monkey.com/20100728_082350/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Reflection and Driftwood in Eagle Lake"></a>
 
 On the second or third cast I noticed a small trout investigating my scavenged lure, but he wouldn't bite. I tried to get the next cast in that general area and, by luck, succeeded. As soon as it hit, I felt the bite and started to reel it in. But the line snapped and the little guy made off with my hook. I have no idea what type of line was in the reel or what its age or condition was, but it also might have been the fault of my knot. I tried casting a few more times with a couple of the different hooks and lures that I had in my pocket kit, but had no luck. All the fish were jumping for the bugs on top of the water, but none but the one who had taken my lure seemed interested in anything under the surface. A fly rod would probably have been the weapon of choice.
 
@@ -150,9 +150,9 @@ The rest of the evening was spent talking around the fire. There had been a few 
 
 I awoke once at 2 AM to get up and pee. The fire was still burning brightly.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844287062/" title="Smoke in the Trees by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4108/4844287062_844f885903.jpg" width="500" height="375" alt="Smoke in the Trees" /></a>
+<a href="https://photos.pig-monkey.com/20100728_082824/"><img src="https://images.pig-monkey.com/20100728_082824/800.webp" srcset="https://images.pig-monkey.com/20100728_082824/400.webp 400w, https://images.pig-monkey.com/20100728_082824/800.webp 800w, https://images.pig-monkey.com/20100728_082824/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Smoke in the Trees"></a>
 
-<a href="http://www.flickr.com/photos/pigmonkey/4844300614/" title="Stone Lake by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4125/4844300614_28e3cf3151.jpg" width="500" height="375" alt="Stone Lake" /></a>
+<a href="https://photos.pig-monkey.com/20100728_115224/"><img src="https://images.pig-monkey.com/20100728_115224/800.webp" srcset="https://images.pig-monkey.com/20100728_115224/400.webp 400w, https://images.pig-monkey.com/20100728_115224/800.webp 800w, https://images.pig-monkey.com/20100728_115224/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Stone Lake"></a>
 
 Next morning I slept in, awakening at 8 AM to find Avagdu already tending the fire and cooking breakfast. We had a slow morning, eating, talking, and packing. Late in the morning we left Eagle Lake and returned through Paradise Meadow to Stone Lake. Then, it was an easy hike back down to Barclay Lake.
 
@@ -160,12 +160,12 @@ It was the hottest day of the trip. When we reached Barclay Lake I took off my s
 
 Avagdu had a bus to catch late that afternoon, so I set a 4 mph pace. We reached the trailhead in good time and, after refreshing ourselves, traded the safety of mountains for the hazards of urbanity.
 
-<a href="http://www.flickr.com/photos/pigmonkey/4843691347/" title="Leaving the Wilderness by Pig Monkey, on Flickr"><img src="http://farm5.static.flickr.com/4104/4843691347_5b468f3e1a.jpg" width="500" height="375" alt="Leaving the Wilderness" /></a>
+<a href="https://photos.pig-monkey.com/20100728_124914/"><img src="https://images.pig-monkey.com/20100728_124914/800.webp" srcset="https://images.pig-monkey.com/20100728_124914/400.webp 400w, https://images.pig-monkey.com/20100728_124914/800.webp 800w, https://images.pig-monkey.com/20100728_124914/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Leaving the Wilderness"></a>
 
 <blockquote>We are vagabonds of a peculiar type. Our chief pleasure is in roving about the mountains. Each of us has a month's wages -- forty-five dollars -- and consequently we feel wealthy. Our lives are free from care, therefore we have but to enjoy ourselves.
 
 - Pat Quayle, <a href="http://books.google.com/books?id=3ZAQBxiR3VQC&lpg=PA31&ots=SEKxWFhyNi&dq=Pat%20Quayle%20yellowstone&pg=PA31#v=onepage&q=Pat%20Quayle%20yellowstone&f=false">quoted in Gary Ferguson's Walking Down the Wild</a></blockquote>
 
-(More photos are <a href="http://www.flickr.com/photos/pigmonkey/sets/72157624616634070/">on Flickr</a>. Avagdu's photos are <a href="http://www.flickr.com/photos/forgottendepths/sets/72157624487540733/">also available</a>, along with <a href="http://smf.rantradio.com/index.php?topic=2785.0">his write-up</a>.)
+(More photos are <a href="https://photos.pig-monkey.com/albums/misadventures-in-wild-sky/">on my photo site</a>. Avagdu's photos are <a href="http://www.flickr.com/photos/forgottendepths/sets/72157624487540733/">also available</a>, along with <a href="http://smf.rantradio.com/index.php?topic=2785.0">his write-up</a>.)
 
 <p class="added">Avagdu's video of the trip <a href="http://blip.tv/file/4056712">is now available</a>.</p>

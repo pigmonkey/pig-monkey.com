@@ -4,7 +4,7 @@ Tags: media
 
 In 2018 I went to the [San Francisco premier](https://www.hustwit.com/events/sf-rams) of [Rams](https://www.hustwit.com/rams/) at [The Castro Theatre](http://castrotheatre.com/).
 
-<a href="https://www.flickr.com/photos/pigmonkey/49359974232/in/dateposted/" title="Rams Premier at The Castro"><img src="https://live.staticflickr.com/65535/49359974232_25136f4bfd_c.jpg" width="800" height="725" alt="Rams Premier at The Castro"></a>
+<a href="https://photos.pig-monkey.com/20181002_185934_1/"><img src="https://images.pig-monkey.com/20181002_185934_1/800.webp" srcset="https://images.pig-monkey.com/20181002_185934_1/400.webp 400w, https://images.pig-monkey.com/20181002_185934_1/800.webp 800w, https://images.pig-monkey.com/20181002_185934_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="725" alt="Rams Premier at The Castro"></a>
 
 I'd previously seen [the](https://www.hustwit.com/helvetica) [other](https://www.hustwit.com/objectified) [documentaries](https://www.hustwit.com/urbanized) made by [Gary Hustwist](https://www.hustwit.com/about), but had not found them to be especially relevant to my interests. Rams, however, I greatly enjoyed. On the whole I think that German industrial design is best industrial design, both functionally and aesthetically. I was familiar with many of the designs of [Deiter Rams](https://en.wikipedia.org/wiki/Dieter_Rams) that the documentary highlights, but seeing all the objects together in Rams' home -- not as a museum display, but as practical tools for living -- really drives home his skill and vision.
 

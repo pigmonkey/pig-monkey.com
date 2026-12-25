@@ -12,7 +12,7 @@ I first learned about lanolin from <a href="http://pig-monkey.com/2008/12/18/wes
 
 For an extra treatment, Jenne recommended dissolving a small amount of Lansinoh's pure lanolin in hot water before adding the Eucalan.
 
-<a href="http://www.flickr.com/photos/pigmonkey/5460161078/" title="Lanolizing Wool by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5296/5460161078_af778ef46a_z.jpg" width="640" height="480" alt="Lanolizing Wool" /></a>
+<a href="https://photos.pig-monkey.com/20110219_124814/"><img src="https://images.pig-monkey.com/20110219_124814/800.webp" srcset="https://images.pig-monkey.com/20110219_124814/400.webp 400w, https://images.pig-monkey.com/20110219_124814/800.webp 800w, https://images.pig-monkey.com/20110219_124814/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Lanolizing Wool"></a>
 
 <!--more-->
 
@@ -36,4 +36,4 @@ I've since washed my West German wool pants, West German wool knickers, Italian 
 	<li>Lay flat to dry for 24 &#8211; 48 hours</li>
 </ol>
 
-<a href="http://www.flickr.com/photos/pigmonkey/5459555823/" title="Lanolizing Wool by Pig Monkey, on Flickr"><img src="http://farm6.static.flickr.com/5171/5459555823_955b942290_z.jpg" width="640" height="480" alt="Lanolizing Wool" /></a>
+<a href="https://photos.pig-monkey.com/20110219_124825/"><img src="https://images.pig-monkey.com/20110219_124825/800.webp" srcset="https://images.pig-monkey.com/20110219_124825/400.webp 400w, https://images.pig-monkey.com/20110219_124825/800.webp 800w, https://images.pig-monkey.com/20110219_124825/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Lanolizing Wool"></a>

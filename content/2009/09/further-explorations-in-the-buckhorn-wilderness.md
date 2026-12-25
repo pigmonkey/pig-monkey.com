@@ -8,7 +8,7 @@ Last week I planned a loop through (and around) the <a href="http://www.fs.fed.u
 
 I entered the forest at the same trail head as before and climbed the same trail up to Marmot Pass.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3924064096/" title="Marmot Pass by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2436/3924064096_9fa6af356a.jpg" width="500" height="375" alt="Marmot Pass" /></a>
+<a href="https://photos.pig-monkey.com/20090912_151747/"><img src="https://images.pig-monkey.com/20090912_151747/800.webp" srcset="https://images.pig-monkey.com/20090912_151747/400.webp 400w, https://images.pig-monkey.com/20090912_151747/800.webp 800w, https://images.pig-monkey.com/20090912_151747/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Marmot Pass"></a>
 
 I had arrived at the trail head later than intended, so it was already late-afternoon by the time I had made the climb to the top. My intended camp for the night, Home Lake, was another 5 miles (and 1,000 feet down, then 1,000 feet up) away, which I thought I could still easily make before dusk.
 
@@ -22,15 +22,15 @@ As it turned out, I encountered no person along the trail that day and arrived a
 
 Waking with the sun, I quickly broke my small camp and started on the trail back to Boulder Camp, from where I would take another trail that would continue my loop. Halfway back, I stopped at a waterfall for water and a small breakfast. Mid-morning found me back at Boulder Camp.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3923285185/" title="Mid-Morning at Boulder Camp by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3448/3923285185_0eb9d6fe15.jpg" width="500" height="375" alt="Mid-Morning at Boulder Camp" /></a>
+<a href="https://photos.pig-monkey.com/20090913_101643/"><img src="https://images.pig-monkey.com/20090913_101643/800.webp" srcset="https://images.pig-monkey.com/20090913_101643/400.webp 400w, https://images.pig-monkey.com/20090913_101643/800.webp 800w, https://images.pig-monkey.com/20090913_101643/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Mid-Morning at Boulder Camp"></a>
 
 The rest of the morning was consumed by walking along the trail down into the valley carved by the upper reaches of the Dungeness River. Shortly after noon I arrived at a fine spot along the river with a rocky beach and an open field beyond. With no other demands on my time, I cooled my feet in river, fixed a lunch, and napped under the bright sun.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3923296133/" title="Dungeness River at Camp Handy by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2525/3923296133_cf9b46216e.jpg" width="500" height="375" alt="Dungeness River at Camp Handy" /></a>
+<a href="https://photos.pig-monkey.com/20090913_114640/"><img src="https://images.pig-monkey.com/20090913_114640/800.webp" srcset="https://images.pig-monkey.com/20090913_114640/400.webp 400w, https://images.pig-monkey.com/20090913_114640/800.webp 800w, https://images.pig-monkey.com/20090913_114640/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Dungeness River at Camp Handy"></a>
 
 I had no planned campsite that night, intending instead to simply stop wherever I happened to be when the sun set. The rest of the day's walk was easy going, not gaining or losing much elevation, along a trail and, at the end, a bit of an old Forest Service road. At the end of the dirt road I picked up the trail that would complete the loop. Soon thereafter I came upon a clearing and a shelter on the side of the trail.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3923361819/" title="Shelter near Copper Creek by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3488/3923361819_852002aba2.jpg" width="500" height="375" alt="Shelter near Copper Creek" /></a>
+<a href="https://photos.pig-monkey.com/20090913_163440/"><img src="https://images.pig-monkey.com/20090913_163440/800.webp" srcset="https://images.pig-monkey.com/20090913_163440/400.webp 400w, https://images.pig-monkey.com/20090913_163440/800.webp 800w, https://images.pig-monkey.com/20090913_163440/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Shelter near Copper Creek"></a>
 
 The day was close to its end. I decided to camp near the shelter for the night. As the sun set, the sky slowly filled up with clouds, hinting at the possibility of rain that night. I decided I would place my pad and bag in front of the shelter, so as to enjoy once again what stars shone through the breaks in the clouds, but have a retreat close by in case rain did fall.
 
@@ -64,12 +64,12 @@ The main trail climbed high to the top of ridges, well above tree line, where th
 
 Giving up on the trail, which became only more and more faint as I went on, I marked what looked to be Marmot Pass and made my way towards it. The distance was not great, but it was steep. For some nonsensical reason, whenever I make my way cross country, I always choose a line as straight as possible, avoiding any switchbacks. It makes for a shorter overall distance, but a much more difficult climb. I did not much mind, as the views of the alpine environment made up for the difficulty of the hike.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3923377923/" title="Looking South by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2504/3923377923_dfb24ceebb.jpg" width="500" height="375" alt="Looking South" /></a>
+<a href="https://photos.pig-monkey.com/20090914_141131/"><img src="https://images.pig-monkey.com/20090914_141131/800.webp" srcset="https://images.pig-monkey.com/20090914_141131/400.webp 400w, https://images.pig-monkey.com/20090914_141131/800.webp 800w, https://images.pig-monkey.com/20090914_141131/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Looking South"></a>
 
-Below me, I could see to one side the <a href="http://www.flickr.com/photos/pigmonkey/3923371479/in/set-72157622379867926/">fog over the Dungeness River valley</a> that I had walked in the day before. On the other side, I could look back and see <a href="http://www.flickr.com/photos/pigmonkey/3923373361/in/set-72157622379867926/">clouds over the valley that I had lost my way in</a>.
+Below me, I could see to one side the <a href="https://photos.pig-monkey.com/20090914_134232/">fog over the Dungeness River valley</a> that I had walked in the day before. On the other side, I could look back and see <a href="https://photos.pig-monkey.com/20090914_134258/">clouds over the valley that I had lost my way in</a>.
 
 Climbing ever higher, I finally reached what I had thought would be the pass and my way out. I looked around and muttered to myself that this looked suspiciously like Buckhorn Mountain. In fact, I decided, it <em>was</em> Buckhorn Moutain. I had no intention of coming up here this trip and so had climbed a good thousand feet higher than I needed to. Oops. I looked down to the pass, and, with a sigh, began my descent.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3924165588/" title="Looking Down to Marmot Pass by Pig Monkey, on Flickr"><img src="http://farm3.static.flickr.com/2478/3924165588_ae34f0ea19.jpg" width="500" height="375" alt="Looking Down to Marmot Pass" /></a>
+<a href="https://photos.pig-monkey.com/20090914_141646/"><img src="https://images.pig-monkey.com/20090914_141646/800.webp" srcset="https://images.pig-monkey.com/20090914_141646/400.webp 400w, https://images.pig-monkey.com/20090914_141646/800.webp 800w, https://images.pig-monkey.com/20090914_141646/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Looking Down to Marmot Pass"></a>
 
-Below me, I could see that the way down to the trail head, along with most the rest of the region, was <a href="http://www.flickr.com/photos/pigmonkey/3924167886/in/set-72157622379867926/">covered by cloud</a>. I marched on and, despite the day's misadventures, found the end of the trail just before the sun began to set on the third day.
+Below me, I could see that the way down to the trail head, along with most the rest of the region, was <a href="https://photos.pig-monkey.com/20090914_141703/">covered by cloud</a>. I marched on and, despite the day's misadventures, found the end of the trail just before the sun began to set on the third day.

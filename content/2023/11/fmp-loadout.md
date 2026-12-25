@@ -10,7 +10,7 @@ My [Field Message Pad](/2012/11/field-message-pad/) is currently loaded with:
 * [Zebra Onamae Mackee](https://www.jetpens.com/Zebra-Onamae-Mackee-Double-Sided-Name-Marker-Fine-Extra-Fine-Twin-Tip-Black-Ink/pd/10841). I used to carry a Sharpie. Then I decided to check if the Japanese had invented a better Sharpie. It turns out the answer is yes, they have.
 * [CountyComm Titanium 15CM Ruler](https://countycomm.com/products/copy-of-original-titanium-precision-6-inch-15cm-ruler-with-decimal-chart). For many years I carried the [General Tools 300/1](https://generaltools.com/industrial-precision-6-in-flexible-steel-ruler), but mine became bowed. This is a titanium knock-off of the same. The matte finish makes it harder to read, but I use this more as a straight edge than a measuring device. The bowed-ness of the General Tools stainless version is annoying in that application. The titanium version has been in my kit for 3 years and so far it is still straight and flat.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53358963349/in/dateposted/" title="FMP Human Input Devices"><img src="https://live.staticflickr.com/65535/53358963349_e891573b80_c.jpg" width="800" height="533" alt="FMP Human Input Devices"/></a>
+<a href="https://photos.pig-monkey.com/20231126_150953/"><img src="https://images.pig-monkey.com/20231126_150953/800.webp" srcset="https://images.pig-monkey.com/20231126_150953/400.webp 400w, https://images.pig-monkey.com/20231126_150953/800.webp 800w, https://images.pig-monkey.com/20231126_150953/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="FMP Human Input Devices"></a>
 
 A [14mm binder clip](https://www.amazon.com/Officemate-Binder-Clips-Black-99010/dp/B009X9ZADQ) secures used pages, allowing the pad to quickly be flipped to a blank (or currently in progress) page.
 
@@ -18,4 +18,4 @@ I still primarily use the [Rhodia A6](https://rhodiapads.com/collections_spiral_
 
 When expecting inclement conditions, I drop the fountain pen and the Rhodia, and install a [Rite in the Rain *46](https://www.riteintherain.com/4x6-top-spiral-notebook). But given my druthers, it's all fountain pen all the time.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53358629161/in/dateposted/" title="FMP Load-Out"><img src="https://live.staticflickr.com/65535/53358629161_c523d68dd6_c.jpg" width="800" height="533" alt="FMP Load-Out"/></a>
+<a href="https://photos.pig-monkey.com/20231126_150740/"><img src="https://images.pig-monkey.com/20231126_150740/800.webp" srcset="https://images.pig-monkey.com/20231126_150740/400.webp 400w, https://images.pig-monkey.com/20231126_150740/800.webp 800w, https://images.pig-monkey.com/20231126_150740/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="FMP Load-Out"></a>

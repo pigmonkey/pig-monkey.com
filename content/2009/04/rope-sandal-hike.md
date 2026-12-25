@@ -4,11 +4,11 @@ Modified: 2012-09-15
 Tags: the road, quote, review, feet, footwear, survival, gear
 Slug: rope-sandal-hike
 
-Today was forecast to be 65 degrees Fahrenheit and sunny. Of course, that meant I had to go on a hike. To celebrate the weather, I decided to do the hike in my <a href="http://nomadicstate.com/store/index.php?main_page=product_info&cPath=1&products_id=2">Nomadic State of Mind JC rope sandals</a>, which I've <a href="http://www.flickr.com/photos/pigmonkey/2661446887/">previously mentioned elsewhere</a>.
+Today was forecast to be 65 degrees Fahrenheit and sunny. Of course, that meant I had to go on a hike. To celebrate the weather, I decided to do the hike in my <a href="http://nomadicstate.com/store/index.php?main_page=product_info&cPath=1&products_id=2">Nomadic State of Mind JC rope sandals</a>, which I've <a href="https://photos.pig-monkey.com/20080628_011547/">previously mentioned elsewhere</a>.
 
 I was given the sandals a few years ago and always toss them in my pack when traveling in warmer climates. They're light enough to not weight down the pack, and function as excellent camp shoes at the end of the day. I've never done any serious hiking with them though, and I wanted to see how capable they (and I) were.
 
-<a href="http://www.flickr.com/photos/pigmonkey/3415902709/" title="Nomadic State of Mind by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3590/3415902709_74e80dd5bc.jpg" width="500" height="375" alt="Nomadic State of Mind" /></a>
+<a href="https://photos.pig-monkey.com/20090405_113829/"><img src="https://images.pig-monkey.com/20090405_113829/800.webp" srcset="https://images.pig-monkey.com/20090405_113829/400.webp 400w, https://images.pig-monkey.com/20090405_113829/800.webp 800w, https://images.pig-monkey.com/20090405_113829/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Nomadic State of Mind"></a>
 
 <!--more-->
 
@@ -46,7 +46,7 @@ I decided to bring the Kifaru E&E instead of my normal <a href="http://pig-monke
 <li><a href="http://www.amazon.com/o/ASIN/0807014192">Nature and Walking, Emerson and Thoreau</a></li>
 </ul>
 
-<a href="http://www.flickr.com/photos/pigmonkey/3415903695/" title="Nomadic State of Mind by Pig Monkey, on Flickr"><img src="http://farm4.static.flickr.com/3398/3415903695_fec4e29929.jpg" width="500" height="375" alt="Nomadic State of Mind" /></a>
+<a href="https://photos.pig-monkey.com/20090405_115928/"><img src="https://images.pig-monkey.com/20090405_115928/800.webp" srcset="https://images.pig-monkey.com/20090405_115928/400.webp 400w, https://images.pig-monkey.com/20090405_115928/800.webp 800w, https://images.pig-monkey.com/20090405_115928/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Nomadic State of Mind"></a>
 
 
 

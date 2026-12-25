@@ -6,7 +6,7 @@ Instant [miso](https://en.wikipedia.org/wiki/Miso_soup) is appropriate for wilde
 
 When I want miso on the go, I'll prepare a serving using the same ingredients I'd use to make miso at home. This seems like an obvious solution, but it hadn't occurred to me until I saw it on [Just One Cookbook](https://www.justonecookbook.com/homemade-instant-miso-soup/). The author of that recipe stores the mixture in the container that she plans to eat the soup out of. I didn't want to carry around a container that large, and I already keep a mug at work for my daily [Standard Issue Oatmeal](/2017/07/oatmeal/) and [kukicha](/2018/12/kukicha/). Instead, I store the ingredients in a [Sistema Klip It 1520](https://sistemaplastics.com/products/klip-it-rectangular/200ml-rectangle) -- the same container I use for my [oatmeal capsules](/2019/02/oatmeal-capsule/).
 
-<a href="https://www.flickr.com/photos/pigmonkey/48628138037/in/dateposted/" title="Mobile Miso Capsule"><img src="https://live.staticflickr.com/65535/48628138037_405f904563_c.jpg" width="800" height="450" alt="Mobile Miso Capsule"></a>
+<a href="https://photos.pig-monkey.com/20190729_221456_1/"><img src="https://images.pig-monkey.com/20190729_221456_1/800.webp" srcset="https://images.pig-monkey.com/20190729_221456_1/400.webp 400w, https://images.pig-monkey.com/20190729_221456_1/800.webp 800w, https://images.pig-monkey.com/20190729_221456_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="Mobile Miso Capsule"></a>
 
 My Mobile Miso Capsule contains:
 

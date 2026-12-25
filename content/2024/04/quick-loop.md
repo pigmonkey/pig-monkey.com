@@ -10,6 +10,6 @@ The Quick Loop is based on the same idea as a [Cuban mop](https://www.remodelist
 
 My floors are all either ceramic tile or Redwood. I primarily [load the Quick Loop](https://www.youtube.com/watch?v=KEDj6zZXYNE) with [automotive microfiber towels](https://www.chemicalguys.com/products/professional-grade-microfiber-towel-6-pack) that measure 16" x 24". Any towel of roughly those dimensions works fine. I use the microfiber towel dry, but spray the floor with [diluted Bronner's Sal Suds](/2019/07/cleaner/) and then mop that up.
 
-<a href="https://www.flickr.com/photos/pigmonkey/53892690884/in/dateposted/" title="Quick Loop Mop"><img src="https://live.staticflickr.com/65535/53892690884_2c003f9b79_c.jpg" width="800" height="533" alt="Quick Loop Mop"/></a>
+<a href="https://photos.pig-monkey.com/20240730_094720/"><img src="https://images.pig-monkey.com/20240730_094720/800.webp" srcset="https://images.pig-monkey.com/20240730_094720/400.webp 400w, https://images.pig-monkey.com/20240730_094720/800.webp 800w, https://images.pig-monkey.com/20240730_094720/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="533" alt="Quick Loop Mop"></a>
 
 I have yet to [tango with it](https://www.youtube.com/watch?v=OAHO8oqf6Z4).

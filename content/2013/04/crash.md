@@ -8,9 +8,9 @@ I crashed my bike this morning. I landed on my chest and skidded a few feet on t
 
 The [Defeet Wool Duragloves](/2012/12/defeet-wool-duragloves/) also handed themselves admirably. The right-hand glove is fine. The left-hand glove has a hole in the palm. I expect this low amount of damage is due to the 40% Cordura composition. I would not expect 100% wool gloves to hold up as well.
 
-<a href="http://www.flickr.com/photos/pigmonkey/8635347130/" title="HPG Snubby Kit Bag Damage by Pig Monkey, on Flickr"><img src="http://farm9.staticflickr.com/8121/8635347130_759b481ccd_c.jpg" width="800" height="534" alt="HPG Snubby Kit Bag Damage"></a>
+<a href="https://photos.pig-monkey.com/20130409_090319/"><img src="https://images.pig-monkey.com/20130409_090319/800.webp" srcset="https://images.pig-monkey.com/20130409_090319/400.webp 400w, https://images.pig-monkey.com/20130409_090319/800.webp 800w, https://images.pig-monkey.com/20130409_090319/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="534" alt="HPG Snubby Kit Bag Damage"></a>
 
 <ul class="thumbs">
-<li><a href="http://www.flickr.com/photos/pigmonkey/8634239615/" title="HPG Snubby Kit Bag Damage by Pig Monkey, on Flickr"><img src="http://farm9.staticflickr.com/8396/8634239615_0e01680870_n.jpg" width="320" height="213" alt="HPG Snubby Kit Bag Damage"></a></li>
-<li><a href="http://www.flickr.com/photos/pigmonkey/8635346492/" title="Defeet Wool Duragloves Damage by Pig Monkey, on Flickr"><img src="http://farm9.staticflickr.com/8394/8635346492_7019351b4c_n.jpg" width="320" height="213" alt="Defeet Wool Duragloves Damage"></a></li>
+<li><a href="https://photos.pig-monkey.com/20130409_090405_1/"><img src="https://images.pig-monkey.com/20130409_090405_1/400.webp" srcset="https://images.pig-monkey.com/20130409_090405_1/400.webp 400w, https://images.pig-monkey.com/20130409_090405_1/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="HPG Snubby Kit Bag Damage"></a></li>
+<li><a href="https://photos.pig-monkey.com/20130409_090547/"><img src="https://images.pig-monkey.com/20130409_090547/400.webp" srcset="https://images.pig-monkey.com/20130409_090547/400.webp 400w, https://images.pig-monkey.com/20130409_090547/800.webp 800w" sizes="(max-width: 400px) 100vw, 400px" width="400" height="267" alt="Defeet Wool Duragloves Damage"></a></li>
 </ul>

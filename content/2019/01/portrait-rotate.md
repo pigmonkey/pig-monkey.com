@@ -8,4 +8,4 @@ It's the wrong size. The E Ink display is greyscale. Zooming and panning are dis
 
 Adding an [autorandr profile](https://github.com/pigmonkey/dotfiles/commit/25f88620930f3962db73a984a55b3c51e9cab647) for this makes it easy to jump to portrait mode. This is useful for reading any long-form content on the X260. Typing (or mousing) on the rotated device is difficult, so I'll sometimes plug in my external keyboard if I want to do more than just page through a document.
 
-<a href="https://www.flickr.com/photos/pigmonkey/46570367582/in/dateposted/" title="X260 Portrait Mode"><img src="https://farm8.staticflickr.com/7871/46570367582_efa665e74c_c.jpg" width="800" height="450" alt="X260 Portrait Mode"></a>
+<a href="https://photos.pig-monkey.com/20190105_140715_1/"><img src="https://images.pig-monkey.com/20190105_140715_1/800.webp" srcset="https://images.pig-monkey.com/20190105_140715_1/400.webp 400w, https://images.pig-monkey.com/20190105_140715_1/800.webp 800w, https://images.pig-monkey.com/20190105_140715_1/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="450" alt="X260 Portrait Mode"></a>
