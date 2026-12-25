@@ -1,5 +1,6 @@
 Title: Flattening Water Stones
 Date: 2017-07-15
+Modified: 2017-07-15
 tags: knife
 
 I've been sharpening my knives on the same Japanese water stones for a dozen years now. Despite my best intentions, I do not always use the full length of the stones. Somewhere in the back of my mind I have always been concerned about dishing the stones. Last month I took a [sharpening class at Bernal Cutlery](http://bernalcutlery.com/classes), which was the first hands-on instruction I've ever had in the subject. One of the things I learned was that there are other stones that can be used to flatten sharpening stones.
