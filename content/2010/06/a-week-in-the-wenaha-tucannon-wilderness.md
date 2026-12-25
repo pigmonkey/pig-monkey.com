@@ -46,7 +46,7 @@ Another few miles down the trail and I finally arrived at the confluence of Melt
 
 Monday morning it was raining. It was to be a short day -- I had only about 7 miles to go -- so I decided I would wait it out. The rain fell for a good while as I killed time in the tarp.
 
-<object type="application/x-shockwave-flash" width="400" height="300" data="http://www.flickr.com/apps/video/stewart.swf?v=71377" classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"> <param name="flashvars" value="intl_lang=en-us&photo_secret=ff255beeac&photo_id=4692168842"></param> <param name="movie" value="http://www.flickr.com/apps/video/stewart.swf?v=71377"></param> <param name="bgcolor" value="#000000"></param> <param name="allowFullScreen" value="true"></param><embed type="application/x-shockwave-flash" src="http://www.flickr.com/apps/video/stewart.swf?v=71377" bgcolor="#000000" allowfullscreen="true" flashvars="intl_lang=en-us&photo_secret=ff255beeac&photo_id=4692168842" height="300" width="400"></embed></object>
+<video controls preload="none" loading="lazy" src="https://images.pig-monkey.com/20100607_082246/video.mp4" poster="https://images.pig-monkey.com/20100607_082246/800.webp" width="640" height="480" aria-label="Waiting Out the Rain"><a href="https://photos.pig-monkey.com/20100607_082246/">Waiting Out the Rain</a></video>
 
 Finally it stopped and I got out of bed, hitting the trail near 11AM. Just a few steps down the trail I had my first water crossing of the trip. I had to get to the other side of Melton Creek just north of where it joins with Crooked Creek. The water was cold, but only about knee deep. Another mile down the trail was another crossing, so I just left my sandals on and my shoes hanging around my neck.
 

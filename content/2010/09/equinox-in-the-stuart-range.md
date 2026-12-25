@@ -22,7 +22,7 @@ I slowed as I neared the pass. The trail climbing up takes a meandering route th
 
 <a href="https://photos.pig-monkey.com/20100921_164608/"><img src="https://images.pig-monkey.com/20100921_164608/800.webp" srcset="https://images.pig-monkey.com/20100921_164608/400.webp 400w, https://images.pig-monkey.com/20100921_164608/800.webp 800w, https://images.pig-monkey.com/20100921_164608/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Windy Pass Meadow"></a>
 
-Just before gaining the pass, I spotted a very busy (and very fat) marmot. He was <a href="http://www.flickr.com/photos/pigmonkey/5024469077/in/set-72157624909720273/">scampering all over the basin</a>, yanking out grass with his mouth. A sure sign of the changing seasons. He was no doubt gathering material for his winter shelter.
+Just before gaining the pass, I spotted a very busy (and very fat) marmot. He was <a href="https://photos.pig-monkey.com/20100921_163645/">scampering all over the basin</a>, yanking out grass with his mouth. A sure sign of the changing seasons. He was no doubt gathering material for his winter shelter.
 
 <a href="https://photos.pig-monkey.com/20100921_163640/"><img src="https://images.pig-monkey.com/20100921_163640/800.webp" srcset="https://images.pig-monkey.com/20100921_163640/400.webp 400w, https://images.pig-monkey.com/20100921_163640/800.webp 800w, https://images.pig-monkey.com/20100921_163640/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="Marmot at Windy Pass"></a>
 

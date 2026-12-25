@@ -18,7 +18,7 @@ The next immediately noticeable difference is the nut:
 
 <a href="https://photos.pig-monkey.com/20100106_162536/"><img src="https://images.pig-monkey.com/20100106_162536/800.webp" srcset="https://images.pig-monkey.com/20100106_162536/400.webp 400w, https://images.pig-monkey.com/20100106_162536/800.webp 800w, https://images.pig-monkey.com/20100106_162536/1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px" width="800" height="600" alt="StickPic Comparison"></a>
 
-This is certainly a more significant change than the engraving. I find that it makes the StickPic easier to both attach and deattach even when not wearing gloves. The new nut is not only easier to grab, but it also <a href="http://www.flickr.com/photos/pigmonkey/4252450963/">spins more freely</a> than <a href="http://www.flickr.com/photos/pigmonkey/4252469419/">the old</a>.
+This is certainly a more significant change than the engraving. I find that it makes the StickPic easier to both attach and deattach even when not wearing gloves. The new nut is not only easier to grab, but it also <a href="https://photos.pig-monkey.com/20100106_163152/">spins more freely</a> than <a href="https://photos.pig-monkey.com/20100106_163212/">the old</a>.
 
 The third and final change is the hole itself:
 <blockquote>The through hole on the new model is also slightly tapered to ensure it stays on the trekking pole more securely; it wedges in a little better.</blockquote>

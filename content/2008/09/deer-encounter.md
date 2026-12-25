@@ -10,7 +10,7 @@ A few steps later, as I came above the rock overhang that my spot sits on, I was
 
 <!--more-->
 
-<object style="margin: 0 auto; display: block;" type="application/x-shockwave-flash" width="400" height="300" data="http://www.flickr.com/apps/video/stewart.swf?v=60247" classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"> <param name="flashvars" value="intl_lang=en-us&amp;photo_secret=4b202bf2a8&amp;photo_id=2883805580"></param> <param name="movie" value="http://www.flickr.com/apps/video/stewart.swf?v=60247"></param> <param name="bgcolor" value="#000000"></param> <param name="allowFullScreen" value="true"></param><embed type="application/x-shockwave-flash" src="http://www.flickr.com/apps/video/stewart.swf?v=60247" bgcolor="#000000" allowfullscreen="true" flashvars="intl_lang=en-us&amp;photo_secret=4b202bf2a8&amp;photo_id=2883805580" height="300" width="400"></embed></object>
+<video controls preload="none" loading="lazy" src="https://images.pig-monkey.com/20080923_102948/video.mp4" poster="https://images.pig-monkey.com/20080923_102948/800.webp" width="320" height="240" aria-label="Deer stalking"><a href="https://photos.pig-monkey.com/20080923_102948/">Deer stalking</a></video>
 
 I froze, partly out of surprise, and stood still, not staring at the deer, but keeping my peripheral vision trained on him. He looked in my direction, but continued munching and didn't seem terribly concerned. I can't imagine that he didn't see or hear me, but the wind was favoring me by blowing downhill onto my face. Without my scent to alarm him, he must have decided that I was little more than an interesting stump.
 
@@ -18,7 +18,7 @@ When he turned his back to me, I slowly dropped my pack and went prone, thinking
 
 I stalked the deer for 15 minutes, not getting much closer than I was when he first surprised me, but doing my best to maintain the distance as he moved. Within the first couple minutes he led me to 2 other deer slightly further up the hill which I had neglected to spot previously.
 
-<object style="margin: 0 auto; display: block;" type="application/x-shockwave-flash" width="400" height="300" data="http://www.flickr.com/apps/video/stewart.swf?v=60247" classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"> <param name="flashvars" value="intl_lang=en-us&amp;photo_secret=0b7dcabb0d&amp;photo_id=2883860908"></param> <param name="movie" value="http://www.flickr.com/apps/video/stewart.swf?v=60247"></param> <param name="bgcolor" value="#000000"></param> <param name="allowFullScreen" value="true"></param><embed type="application/x-shockwave-flash" src="http://www.flickr.com/apps/video/stewart.swf?v=60247" bgcolor="#000000" allowfullscreen="true" flashvars="intl_lang=en-us&amp;photo_secret=0b7dcabb0d&amp;photo_id=2883860908" height="300" width="400"></embed></object>
+<video controls preload="none" loading="lazy" src="https://images.pig-monkey.com/20080923_103305/video.mp4" poster="https://images.pig-monkey.com/20080923_103305/800.webp" width="320" height="240" aria-label="Deer stalking"><a href="https://photos.pig-monkey.com/20080923_103305/">Deer stalking</a></video>
 
 Stalking humans is much easier!
 
